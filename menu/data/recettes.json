@@ -1,0 +1,2282 @@
+[
+ {
+  "id": "chili-con-carne",
+  "nom": "Chili con carne",
+  "emoji": "🌶️",
+  "proteine": "boeuf",
+  "tags": [
+   "mijote",
+   "reconfort",
+   "epice",
+   "lunch"
+  ],
+  "temps": 45,
+  "portions": 6,
+  "cout_portion": 2.75,
+  "ingredients": [
+   {
+    "nom": "500 g de bœuf haché mi-maigre",
+    "cles": [
+     "boeuf hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "2 boîtes de haricots rouges",
+    "cles": [
+     "haricots rouges"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates en dés (796 ml)",
+    "cles": [
+     "tomates en des",
+     "tomates en conserve"
+    ]
+   },
+   {
+    "nom": "1 oignon, 2 gousses d'ail",
+    "cles": [
+     "oignon"
+    ]
+   },
+   {
+    "nom": "1 poivron",
+    "cles": [
+     "poivron"
+    ]
+   },
+   {
+    "nom": "2 c. à soupe d'assaisonnement à chili, 1 c. à thé de cumin",
+    "cles": []
+   }
+  ],
+  "etapes": [
+   "Faire revenir l'oignon, l'ail et le poivron dans un peu d'huile, puis ajouter le bœuf et le défaire jusqu'à ce qu'il soit doré.",
+   "Ajouter les épices, les tomates et les haricots rincés. Saler, poivrer.",
+   "Mijoter 30 min à feu doux à découvert. Servir avec du riz, des nachos ou du pain de maïs."
+  ]
+ },
+ {
+  "id": "pate-chinois",
+  "nom": "Pâté chinois",
+  "emoji": "🥧",
+  "proteine": "boeuf",
+  "tags": [
+   "reconfort",
+   "quebecois",
+   "lunch"
+  ],
+  "temps": 50,
+  "portions": 6,
+  "cout_portion": 2.5,
+  "ingredients": [
+   {
+    "nom": "500 g de bœuf haché",
+    "cles": [
+     "boeuf hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1,2 kg de pommes de terre",
+    "cles": [
+     "pommes de terre",
+     "patates"
+    ],
+    "sauf": [
+     "douce"
+    ]
+   },
+   {
+    "nom": "1 boîte de maïs en crème + 1 boîte de maïs en grains",
+    "cles": [
+     "mais en creme",
+     "mais en grains"
+    ]
+   },
+   {
+    "nom": "1 oignon",
+    "cles": [
+     "oignon"
+    ]
+   },
+   {
+    "nom": "1/2 tasse de lait, 2 c. à soupe de beurre",
+    "cles": [
+     "beurre",
+     "lait"
+    ]
+   }
+  ],
+  "etapes": [
+   "Cuire les pommes de terre à l'eau salée 20 min, puis les réduire en purée avec le beurre et le lait.",
+   "Pendant ce temps, dorer l'oignon et le bœuf, saler, poivrer.",
+   "Dans un plat : le steak, le blé d'Inde (les deux boîtes mélangées), puis la purée. Paprika sur le dessus.",
+   "Cuire 25 min à 190 °C (375 °F). Ketchup aux fruits optionnel mais recommandé."
+  ]
+ },
+ {
+  "id": "spaghetti-viande",
+  "nom": "Spaghetti sauce à la viande",
+  "emoji": "🍝",
+  "proteine": "boeuf",
+  "tags": [
+   "reconfort",
+   "mijote",
+   "lunch"
+  ],
+  "temps": 60,
+  "portions": 8,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "500 g de bœuf haché (ou moitié porc)",
+    "cles": [
+     "boeuf hache",
+     "porc hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "900 g de spaghetti",
+    "cles": [
+     "spaghetti",
+     "pates alimentaires"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates broyées + 1 boîte de pâte de tomates",
+    "cles": [
+     "tomates broyees",
+     "pate de tomates"
+    ]
+   },
+   {
+    "nom": "2 carottes, 2 branches de céleri, 1 oignon",
+    "cles": [
+     "carotte",
+     "celeri",
+     "oignon"
+    ]
+   },
+   {
+    "nom": "Ail, origan, basilic",
+    "cles": []
+   }
+  ],
+  "etapes": [
+   "Hacher finement oignon, carottes et céleri; les faire suer 5 min dans l'huile avec l'ail.",
+   "Ajouter la viande et la défaire. Ajouter tomates, pâte de tomates, 1 tasse d'eau et les herbes.",
+   "Mijoter au moins 40 min, à couvert partiellement. Servir sur les pâtes. La sauce se congèle très bien."
+  ]
+ },
+ {
+  "id": "poulet-au-beurre",
+  "nom": "Poulet au beurre express",
+  "emoji": "🍛",
+  "proteine": "poulet",
+  "tags": [
+   "monde",
+   "reconfort",
+   "lunch"
+  ],
+  "temps": 35,
+  "portions": 4,
+  "cout_portion": 3.25,
+  "ingredients": [
+   {
+    "nom": "700 g de hauts de cuisse de poulet désossés",
+    "cles": [
+     "hauts de cuisse",
+     "cuisses de poulet",
+     "poulet"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 boîte de tomates broyées",
+    "cles": [
+     "tomates broyees"
+    ]
+   },
+   {
+    "nom": "1/2 tasse de crème 15 %",
+    "cles": [
+     "creme"
+    ],
+    "sauf": [
+     "sure"
+    ]
+   },
+   {
+    "nom": "1 oignon, ail, gingembre",
+    "cles": [
+     "oignon",
+     "gingembre"
+    ]
+   },
+   {
+    "nom": "2 c. à soupe de garam masala, 2 c. à soupe de beurre",
+    "cles": [
+     "beurre"
+    ]
+   },
+   {
+    "nom": "Riz basmati",
+    "cles": [
+     "riz"
+    ]
+   }
+  ],
+  "etapes": [
+   "Couper le poulet en cubes, le saisir dans le beurre et réserver.",
+   "Dans la même poêle, faire revenir oignon, ail et gingembre, ajouter le garam masala 1 min.",
+   "Ajouter les tomates, mijoter 10 min, puis la crème et le poulet. Cuire 10 min de plus. Servir avec le riz."
+  ]
+ },
+ {
+  "id": "cuisses-citron-ail",
+  "nom": "Cuisses de poulet citron-ail et patates au four",
+  "emoji": "🍋",
+  "proteine": "poulet",
+  "tags": [
+   "four",
+   "reconfort"
+  ],
+  "temps": 55,
+  "portions": 4,
+  "cout_portion": 2.75,
+  "ingredients": [
+   {
+    "nom": "4 cuisses de poulet entières",
+    "cles": [
+     "cuisses de poulet",
+     "poulet"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 kg de pommes de terre grelots ou en quartiers",
+    "cles": [
+     "pommes de terre",
+     "patates",
+     "grelots"
+    ],
+    "sauf": [
+     "douce"
+    ]
+   },
+   {
+    "nom": "1 citron, 1 tête d'ail",
+    "cles": [
+     "citron"
+    ]
+   },
+   {
+    "nom": "Huile, thym, paprika",
+    "cles": []
+   }
+  ],
+  "etapes": [
+   "Préchauffer le four à 220 °C (425 °F). Mélanger les patates avec huile, sel, poivre et thym sur une plaque.",
+   "Frotter le poulet avec le jus de citron, l'ail écrasé et le paprika; le poser sur les patates avec les gousses d'ail restantes.",
+   "Cuire 45 min, jusqu'à ce que la peau soit croustillante. Arroser du jus de cuisson avant de servir."
+  ]
+ },
+ {
+  "id": "saute-poulet-legumes",
+  "nom": "Sauté de poulet aux légumes",
+  "emoji": "🥦",
+  "proteine": "poulet",
+  "tags": [
+   "rapide",
+   "monde"
+  ],
+  "temps": 25,
+  "portions": 4,
+  "cout_portion": 3.0,
+  "ingredients": [
+   {
+    "nom": "500 g de poitrine ou hauts de cuisse de poulet",
+    "cles": [
+     "poitrines de poulet",
+     "hauts de cuisse",
+     "poulet"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 brocoli",
+    "cles": [
+     "brocoli"
+    ]
+   },
+   {
+    "nom": "1 poivron, 1 carotte",
+    "cles": [
+     "poivron",
+     "carotte"
+    ]
+   },
+   {
+    "nom": "3 c. à soupe de sauce soya, 1 c. à soupe de miel, 1 c. à thé de fécule",
+    "cles": [
+     "miel"
+    ]
+   },
+   {
+    "nom": "Ail, gingembre, riz",
+    "cles": [
+     "riz",
+     "gingembre"
+    ]
+   }
+  ],
+  "etapes": [
+   "Mélanger sauce soya, miel, fécule, ail, gingembre et 1/4 tasse d'eau.",
+   "Saisir le poulet en lanières à feu vif, réserver. Sauter les légumes 4 à 5 min.",
+   "Remettre le poulet, verser la sauce, laisser épaissir 1 min. Servir sur du riz."
+  ]
+ },
+ {
+  "id": "fajitas-poulet",
+  "nom": "Fajitas au poulet",
+  "emoji": "🌯",
+  "proteine": "poulet",
+  "tags": [
+   "rapide",
+   "monde",
+   "epice"
+  ],
+  "temps": 25,
+  "portions": 4,
+  "cout_portion": 3.25,
+  "ingredients": [
+   {
+    "nom": "500 g de poitrines de poulet",
+    "cles": [
+     "poitrines de poulet",
+     "poulet"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "3 poivrons de couleur",
+    "cles": [
+     "poivron"
+    ]
+   },
+   {
+    "nom": "1 oignon rouge",
+    "cles": [
+     "oignon"
+    ]
+   },
+   {
+    "nom": "8 tortillas",
+    "cles": [
+     "tortilla"
+    ]
+   },
+   {
+    "nom": "Crème sure, salsa, fromage râpé",
+    "cles": [
+     "creme sure",
+     "salsa",
+     "fromage"
+    ]
+   },
+   {
+    "nom": "Cumin, paprika, chili, lime",
+    "cles": [
+     "lime"
+    ]
+   }
+  ],
+  "etapes": [
+   "Trancher le poulet, les poivrons et l'oignon en lanières.",
+   "Saisir le poulet avec les épices dans une poêle très chaude, ajouter les légumes et cuire 6 à 8 min.",
+   "Arroser de lime et servir dans les tortillas chaudes avec les garnitures."
+  ]
+ },
+ {
+  "id": "soupe-poulet-nouilles",
+  "nom": "Soupe-repas poulet et nouilles",
+  "emoji": "🍜",
+  "proteine": "poulet",
+  "tags": [
+   "reconfort",
+   "lunch",
+   "mijote"
+  ],
+  "temps": 40,
+  "portions": 6,
+  "cout_portion": 2.0,
+  "ingredients": [
+   {
+    "nom": "500 g de hauts de cuisse de poulet",
+    "cles": [
+     "hauts de cuisse",
+     "cuisses de poulet",
+     "poulet"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "3 carottes, 3 branches de céleri, 1 oignon",
+    "cles": [
+     "carotte",
+     "celeri",
+     "oignon"
+    ]
+   },
+   {
+    "nom": "2 L de bouillon de poulet",
+    "cles": [
+     "bouillon"
+    ]
+   },
+   {
+    "nom": "2 tasses de nouilles aux œufs",
+    "cles": [
+     "nouilles"
+    ]
+   },
+   {
+    "nom": "Thym, laurier, persil",
+    "cles": [
+     "persil"
+    ]
+   }
+  ],
+  "etapes": [
+   "Faire suer les légumes en dés 5 min. Ajouter le bouillon, le poulet entier, le thym et le laurier.",
+   "Mijoter 25 min, retirer le poulet et l'effilocher.",
+   "Ajouter les nouilles, cuire 7 min, remettre le poulet. Persil frais au service."
+  ]
+ },
+ {
+  "id": "dal-lentilles",
+  "nom": "Dal de lentilles corail au lait de coco",
+  "emoji": "🥥",
+  "proteine": "vege",
+  "tags": [
+   "monde",
+   "rapide",
+   "lunch",
+   "vegetalien"
+  ],
+  "temps": 30,
+  "portions": 4,
+  "cout_portion": 1.75,
+  "ingredients": [
+   {
+    "nom": "1 1/2 tasse de lentilles corail",
+    "cles": [
+     "lentilles"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 boîte de lait de coco",
+    "cles": [
+     "lait de coco"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates en dés",
+    "cles": [
+     "tomates en des"
+    ]
+   },
+   {
+    "nom": "2 tasses d'épinards",
+    "cles": [
+     "epinards"
+    ]
+   },
+   {
+    "nom": "1 oignon, ail, gingembre, cari, curcuma",
+    "cles": [
+     "oignon",
+     "gingembre"
+    ]
+   },
+   {
+    "nom": "Riz ou naans",
+    "cles": [
+     "riz",
+     "naan"
+    ]
+   }
+  ],
+  "etapes": [
+   "Revenir l'oignon, l'ail, le gingembre et les épices 3 min.",
+   "Ajouter lentilles rincées, tomates, lait de coco et 2 tasses d'eau. Mijoter 20 min en remuant.",
+   "Incorporer les épinards à la fin. Servir avec riz ou naans et un filet de lime."
+  ]
+ },
+ {
+  "id": "curry-pois-chiches",
+  "nom": "Curry de pois chiches et patate douce",
+  "emoji": "🍠",
+  "proteine": "vege",
+  "tags": [
+   "monde",
+   "lunch",
+   "vegetalien"
+  ],
+  "temps": 35,
+  "portions": 4,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "2 boîtes de pois chiches",
+    "cles": [
+     "pois chiches"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 grosse patate douce",
+    "cles": [
+     "patates douces",
+     "patate douce"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 boîte de lait de coco",
+    "cles": [
+     "lait de coco"
+    ]
+   },
+   {
+    "nom": "2 tasses d'épinards ou de chou kale",
+    "cles": [
+     "epinards",
+     "kale"
+    ]
+   },
+   {
+    "nom": "1 oignon, 2 c. à soupe de pâte de cari",
+    "cles": [
+     "oignon"
+    ]
+   },
+   {
+    "nom": "Riz",
+    "cles": [
+     "riz"
+    ]
+   }
+  ],
+  "etapes": [
+   "Revenir l'oignon avec la pâte de cari 3 min.",
+   "Ajouter la patate douce en cubes, les pois chiches, le lait de coco et 1/2 tasse d'eau. Mijoter 20 min.",
+   "Ajouter les épinards, rectifier le sel. Servir sur du riz."
+  ]
+ },
+ {
+  "id": "shakshuka",
+  "nom": "Shakshuka",
+  "emoji": "🍳",
+  "proteine": "oeufs",
+  "tags": [
+   "rapide",
+   "monde",
+   "epice"
+  ],
+  "temps": 25,
+  "portions": 3,
+  "cout_portion": 2.0,
+  "ingredients": [
+   {
+    "nom": "6 œufs",
+    "cles": [
+     "oeufs"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 boîte de tomates broyées",
+    "cles": [
+     "tomates broyees"
+    ]
+   },
+   {
+    "nom": "1 poivron rouge, 1 oignon",
+    "cles": [
+     "poivron",
+     "oignon"
+    ]
+   },
+   {
+    "nom": "Cumin, paprika fumé, flocons de piment",
+    "cles": []
+   },
+   {
+    "nom": "Feta (optionnel) et pain croûté",
+    "cles": [
+     "feta",
+     "pain"
+    ]
+   }
+  ],
+  "etapes": [
+   "Faire revenir oignon et poivron 8 min, ajouter l'ail et les épices.",
+   "Verser les tomates, mijoter 10 min. Creuser 6 puits et y casser les œufs.",
+   "Couvrir et cuire 6 à 8 min, jaunes encore coulants. Émietter la feta et servir avec le pain."
+  ]
+ },
+ {
+  "id": "frittata-patates",
+  "nom": "Frittata patates, épinards et cheddar",
+  "emoji": "🥚",
+  "proteine": "oeufs",
+  "tags": [
+   "rapide",
+   "lunch"
+  ],
+  "temps": 30,
+  "portions": 4,
+  "cout_portion": 1.75,
+  "ingredients": [
+   {
+    "nom": "8 œufs",
+    "cles": [
+     "oeufs"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "3 pommes de terre cuites",
+    "cles": [
+     "pommes de terre",
+     "patates"
+    ],
+    "sauf": [
+     "douce"
+    ]
+   },
+   {
+    "nom": "2 tasses d'épinards",
+    "cles": [
+     "epinards"
+    ]
+   },
+   {
+    "nom": "1 tasse de cheddar râpé",
+    "cles": [
+     "cheddar",
+     "fromage"
+    ]
+   },
+   {
+    "nom": "1 oignon",
+    "cles": [
+     "oignon"
+    ]
+   }
+  ],
+  "etapes": [
+   "Dorer l'oignon et les patates en cubes dans une poêle allant au four. Ajouter les épinards.",
+   "Battre les œufs avec sel, poivre et la moitié du fromage; verser dans la poêle.",
+   "Cuire 5 min sur le feu, parsemer le reste du fromage et finir 10 min au four à 190 °C (375 °F)."
+  ]
+ },
+ {
+  "id": "riz-frit",
+  "nom": "Riz frit aux œufs et jambon",
+  "emoji": "🍚",
+  "proteine": "oeufs",
+  "tags": [
+   "rapide",
+   "monde",
+   "anti-gaspi"
+  ],
+  "temps": 20,
+  "portions": 4,
+  "cout_portion": 1.75,
+  "ingredients": [
+   {
+    "nom": "4 tasses de riz cuit (idéalement de la veille)",
+    "cles": [
+     "riz"
+    ]
+   },
+   {
+    "nom": "4 œufs",
+    "cles": [
+     "oeufs"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "200 g de jambon en dés (optionnel)",
+    "cles": [
+     "jambon"
+    ]
+   },
+   {
+    "nom": "1 tasse de petits pois et carottes surgelés",
+    "cles": [
+     "petits pois",
+     "legumes surgeles",
+     "carotte"
+    ]
+   },
+   {
+    "nom": "3 oignons verts, sauce soya, huile de sésame",
+    "cles": [
+     "oignons verts"
+    ]
+   }
+  ],
+  "etapes": [
+   "Brouiller les œufs dans un wok bien chaud, réserver.",
+   "Sauter le jambon et les légumes 3 min, ajouter le riz et le faire griller en remuant.",
+   "Remettre les œufs, assaisonner de soya et d'huile de sésame, garnir d'oignons verts."
+  ]
+ },
+ {
+  "id": "porc-effiloche",
+  "nom": "Porc effiloché à la mijoteuse et salade de chou",
+  "emoji": "🍔",
+  "proteine": "porc",
+  "tags": [
+   "mijoteuse",
+   "reconfort",
+   "lunch"
+  ],
+  "temps": 480,
+  "portions": 8,
+  "cout_portion": 2.75,
+  "ingredients": [
+   {
+    "nom": "1,5 kg d'épaule (soc) de porc",
+    "cles": [
+     "epaule de porc",
+     "soc de porc",
+     "roti de porc",
+     "porc"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 tasse de sauce BBQ",
+    "cles": [
+     "sauce bbq",
+     "sauce barbecue"
+    ]
+   },
+   {
+    "nom": "1 oignon",
+    "cles": [
+     "oignon"
+    ]
+   },
+   {
+    "nom": "8 pains à hamburger",
+    "cles": [
+     "pains a hamburger",
+     "pains kaiser"
+    ]
+   },
+   {
+    "nom": "1/2 chou vert + 2 carottes, mayo, vinaigre",
+    "cles": [
+     "chou",
+     "carotte"
+    ],
+    "sauf": [
+     "fleur"
+    ]
+   }
+  ],
+  "etapes": [
+   "Frotter le porc avec sel, paprika et cassonade; le déposer sur l'oignon tranché dans la mijoteuse avec la moitié de la sauce BBQ.",
+   "Cuire 8 h à faible ou 5 h à élevé, puis effilocher à la fourchette et mélanger avec le reste de sauce.",
+   "Salade de chou : chou et carottes râpés, mayo, un trait de vinaigre, sel, sucre. Servir dans les pains."
+  ]
+ },
+ {
+  "id": "cotelettes-erable",
+  "nom": "Côtelettes de porc à l'érable et patates douces",
+  "emoji": "🍁",
+  "proteine": "porc",
+  "tags": [
+   "quebecois",
+   "four"
+  ],
+  "temps": 40,
+  "portions": 4,
+  "cout_portion": 3.25,
+  "ingredients": [
+   {
+    "nom": "4 côtelettes de porc",
+    "cles": [
+     "cotelettes de porc",
+     "cotelettes"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "2 patates douces",
+    "cles": [
+     "patates douces",
+     "patate douce"
+    ]
+   },
+   {
+    "nom": "3 c. à soupe de sirop d'érable, 1 c. à soupe de moutarde de Dijon",
+    "cles": [
+     "sirop d erable",
+     "moutarde"
+    ]
+   },
+   {
+    "nom": "Haricots verts",
+    "cles": [
+     "haricots verts"
+    ]
+   }
+  ],
+  "etapes": [
+   "Rôtir les patates douces en quartiers 30 min à 220 °C (425 °F).",
+   "Saisir les côtelettes 3 min de chaque côté, badigeonner du mélange érable-moutarde et finir 8 min au four.",
+   "Servir avec les haricots verts vapeur."
+  ]
+ },
+ {
+  "id": "saute-porc-brocoli",
+  "nom": "Nouilles sautées au porc, ail et brocoli",
+  "emoji": "🥢",
+  "proteine": "porc",
+  "tags": [
+   "rapide",
+   "monde"
+  ],
+  "temps": 25,
+  "portions": 4,
+  "cout_portion": 2.75,
+  "ingredients": [
+   {
+    "nom": "450 g de filet de porc ou porc haché",
+    "cles": [
+     "filet de porc",
+     "porc hache",
+     "porc"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 gros brocoli",
+    "cles": [
+     "brocoli"
+    ]
+   },
+   {
+    "nom": "350 g de nouilles (lo mein, udon ou spaghetti)",
+    "cles": [
+     "nouilles",
+     "spaghetti"
+    ]
+   },
+   {
+    "nom": "4 gousses d'ail, sauce soya, sauce aux huîtres, cassonade",
+    "cles": [
+     "sauce aux huitres"
+    ]
+   }
+  ],
+  "etapes": [
+   "Cuire les nouilles, ajouter le brocoli dans l'eau la dernière minute, égoutter.",
+   "Saisir le porc en fines lanières avec l'ail à feu vif.",
+   "Ajouter nouilles, brocoli, 3 c. à soupe de soya, 2 de sauce aux huîtres et 1 de cassonade. Sauter 2 min."
+  ]
+ },
+ {
+  "id": "saucisses-lentilles",
+  "nom": "Saucisses, lentilles et carottes mijotées",
+  "emoji": "🌭",
+  "proteine": "porc",
+  "tags": [
+   "mijote",
+   "reconfort",
+   "lunch"
+  ],
+  "temps": 45,
+  "portions": 4,
+  "cout_portion": 2.5,
+  "ingredients": [
+   {
+    "nom": "6 saucisses (Toulouse, italiennes ou porc)",
+    "cles": [
+     "saucisses"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 1/2 tasse de lentilles vertes ou brunes",
+    "cles": [
+     "lentilles"
+    ]
+   },
+   {
+    "nom": "3 carottes, 1 oignon, 2 branches de céleri",
+    "cles": [
+     "carotte",
+     "oignon",
+     "celeri"
+    ]
+   },
+   {
+    "nom": "1 L de bouillon, thym, laurier, moutarde",
+    "cles": [
+     "bouillon"
+    ]
+   }
+  ],
+  "etapes": [
+   "Dorer les saucisses, les couper en tronçons et réserver.",
+   "Faire suer les légumes, ajouter lentilles, bouillon et herbes. Mijoter 25 min.",
+   "Remettre les saucisses, cuire 10 min. Finir avec une cuillère de moutarde."
+  ]
+ },
+ {
+  "id": "pates-saucisses-poivrons",
+  "nom": "Pâtes saucisses italiennes et poivrons",
+  "emoji": "🫑",
+  "proteine": "porc",
+  "tags": [
+   "rapide",
+   "reconfort"
+  ],
+  "temps": 25,
+  "portions": 4,
+  "cout_portion": 2.5,
+  "ingredients": [
+   {
+    "nom": "4 saucisses italiennes",
+    "cles": [
+     "saucisses italiennes",
+     "saucisses"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "450 g de pennes",
+    "cles": [
+     "penne",
+     "pates alimentaires"
+    ]
+   },
+   {
+    "nom": "2 poivrons, 1 oignon",
+    "cles": [
+     "poivron",
+     "oignon"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates en dés",
+    "cles": [
+     "tomates en des"
+    ]
+   },
+   {
+    "nom": "Parmesan",
+    "cles": [
+     "parmesan"
+    ]
+   }
+  ],
+  "etapes": [
+   "Retirer la chair des saucisses et la dorer en morceaux.",
+   "Ajouter poivrons et oignon en lanières, cuire 5 min, puis les tomates; mijoter 10 min.",
+   "Mélanger aux pâtes cuites avec un peu d'eau de cuisson. Parmesan au service."
+  ]
+ },
+ {
+  "id": "tacos-boeuf",
+  "nom": "Tacos au bœuf haché",
+  "emoji": "🌮",
+  "proteine": "boeuf",
+  "tags": [
+   "rapide",
+   "monde"
+  ],
+  "temps": 20,
+  "portions": 4,
+  "cout_portion": 3.0,
+  "ingredients": [
+   {
+    "nom": "500 g de bœuf haché",
+    "cles": [
+     "boeuf hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "8 tortillas ou coquilles à tacos",
+    "cles": [
+     "tortilla",
+     "tacos"
+    ]
+   },
+   {
+    "nom": "Laitue, 2 tomates, 1 avocat",
+    "cles": [
+     "laitue",
+     "tomates",
+     "avocat"
+    ]
+   },
+   {
+    "nom": "Cheddar râpé, crème sure, salsa",
+    "cles": [
+     "cheddar",
+     "creme sure",
+     "salsa"
+    ]
+   },
+   {
+    "nom": "Cumin, chili, paprika, ail en poudre",
+    "cles": []
+   }
+  ],
+  "etapes": [
+   "Dorer le bœuf, ajouter les épices et 1/3 tasse d'eau, laisser réduire 5 min.",
+   "Préparer les garnitures pendant ce temps.",
+   "Chacun monte ses tacos à table."
+  ]
+ },
+ {
+  "id": "boulettes-sauce-tomate",
+  "nom": "Boulettes de viande sauce tomate",
+  "emoji": "🧆",
+  "proteine": "boeuf",
+  "tags": [
+   "reconfort",
+   "lunch"
+  ],
+  "temps": 45,
+  "portions": 5,
+  "cout_portion": 2.5,
+  "ingredients": [
+   {
+    "nom": "700 g de bœuf haché (ou mélange bœuf-porc)",
+    "cles": [
+     "boeuf hache",
+     "porc hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 œuf, 1/2 tasse de chapelure, 1/4 tasse de parmesan",
+    "cles": [
+     "chapelure",
+     "parmesan"
+    ]
+   },
+   {
+    "nom": "1 pot de sauce tomate (650 ml) ou tomates broyées",
+    "cles": [
+     "sauce tomate",
+     "sauce pour pates",
+     "tomates broyees"
+    ]
+   },
+   {
+    "nom": "Pâtes, riz ou sous-marins",
+    "cles": [
+     "pates alimentaires",
+     "pains sous marin"
+    ]
+   }
+  ],
+  "etapes": [
+   "Mélanger viande, œuf, chapelure, parmesan, ail, sel et poivre; façonner 25 boulettes.",
+   "Les dorer à la poêle (ou 15 min au four à 200 °C / 400 °F).",
+   "Mijoter 15 min dans la sauce. Servir sur des pâtes ou en sous-marin gratiné."
+  ]
+ },
+ {
+  "id": "hamburger-steak",
+  "nom": "Hamburger steak sauce aux oignons et purée",
+  "emoji": "🧅",
+  "proteine": "boeuf",
+  "tags": [
+   "reconfort",
+   "quebecois"
+  ],
+  "temps": 35,
+  "portions": 4,
+  "cout_portion": 2.75,
+  "ingredients": [
+   {
+    "nom": "600 g de bœuf haché",
+    "cles": [
+     "boeuf hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "2 gros oignons",
+    "cles": [
+     "oignon"
+    ]
+   },
+   {
+    "nom": "1 kg de pommes de terre",
+    "cles": [
+     "pommes de terre",
+     "patates"
+    ],
+    "sauf": [
+     "douce"
+    ]
+   },
+   {
+    "nom": "1 tasse de bouillon de bœuf, 1 c. à soupe de farine, sauce Worcestershire",
+    "cles": [
+     "bouillon"
+    ]
+   },
+   {
+    "nom": "Petits pois ou haricots verts",
+    "cles": [
+     "petits pois",
+     "haricots verts"
+    ]
+   }
+  ],
+  "etapes": [
+   "Faire une purée avec les pommes de terre, du beurre et du lait.",
+   "Façonner 4 galettes épaisses, les cuire 4 min de chaque côté, réserver.",
+   "Dans la poêle, caraméliser les oignons, saupoudrer de farine, mouiller au bouillon et au Worcestershire. Remettre les galettes 5 min."
+  ]
+ },
+ {
+  "id": "ragout-boeuf",
+  "nom": "Ragoût de bœuf aux légumes racines",
+  "emoji": "🍲",
+  "proteine": "boeuf",
+  "tags": [
+   "mijote",
+   "reconfort",
+   "lunch",
+   "mijoteuse"
+  ],
+  "temps": 150,
+  "portions": 6,
+  "cout_portion": 3.5,
+  "ingredients": [
+   {
+    "nom": "900 g de cubes de bœuf à ragoût",
+    "cles": [
+     "cubes de boeuf",
+     "boeuf a ragout",
+     "boeuf en cubes",
+     "palette de boeuf"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "4 carottes, 1 navet (rutabaga), 4 pommes de terre",
+    "cles": [
+     "carotte",
+     "navet",
+     "rutabaga",
+     "pommes de terre"
+    ],
+    "sauf": [
+     "douce"
+    ]
+   },
+   {
+    "nom": "2 oignons, 2 c. à soupe de pâte de tomates",
+    "cles": [
+     "oignon",
+     "pate de tomates"
+    ]
+   },
+   {
+    "nom": "1 L de bouillon de bœuf, 3 c. à soupe de farine, thym, laurier",
+    "cles": [
+     "bouillon"
+    ]
+   }
+  ],
+  "etapes": [
+   "Enrober le bœuf de farine et le dorer en plusieurs fois dans une cocotte.",
+   "Ajouter oignons et pâte de tomates, puis le bouillon et les herbes. Mijoter 1 h à couvert (ou 8 h à la mijoteuse).",
+   "Ajouter les légumes en gros morceaux et cuire encore 45 min, jusqu'à ce que tout soit tendre."
+  ]
+ },
+ {
+  "id": "bol-saumon-teriyaki",
+  "nom": "Bol de saumon teriyaki",
+  "emoji": "🐟",
+  "proteine": "poisson",
+  "tags": [
+   "rapide",
+   "monde"
+  ],
+  "temps": 25,
+  "portions": 4,
+  "cout_portion": 4.5,
+  "ingredients": [
+   {
+    "nom": "500 g de filets de saumon",
+    "cles": [
+     "saumon"
+    ],
+    "principal": true,
+    "sauf": [
+     "conserve",
+     "fume"
+    ]
+   },
+   {
+    "nom": "2 tasses de riz",
+    "cles": [
+     "riz"
+    ]
+   },
+   {
+    "nom": "1 concombre, 2 carottes, 1 avocat",
+    "cles": [
+     "concombre",
+     "carotte",
+     "avocat"
+    ]
+   },
+   {
+    "nom": "1/3 tasse de sauce teriyaki, graines de sésame",
+    "cles": [
+     "sauce teriyaki"
+    ]
+   }
+  ],
+  "etapes": [
+   "Cuire le riz. Couper le saumon en cubes et les laquer à la poêle avec la sauce teriyaki, 6 à 8 min.",
+   "Trancher concombre et avocat, râper les carottes.",
+   "Monter les bols : riz, saumon, légumes, sésame et un filet de mayo épicée si désiré."
+  ]
+ },
+ {
+  "id": "poisson-croustillant",
+  "nom": "Poisson blanc croustillant et riz citronné",
+  "emoji": "🐠",
+  "proteine": "poisson",
+  "tags": [
+   "rapide",
+   "four"
+  ],
+  "temps": 25,
+  "portions": 4,
+  "cout_portion": 3.5,
+  "ingredients": [
+   {
+    "nom": "4 filets de poisson blanc (tilapia, aiglefin, morue, goberge)",
+    "cles": [
+     "tilapia",
+     "aiglefin",
+     "morue",
+     "goberge",
+     "sole",
+     "poisson blanc"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 tasse de chapelure panko, 2 c. à soupe de mayo",
+    "cles": [
+     "chapelure",
+     "panko",
+     "mayonnaise"
+    ]
+   },
+   {
+    "nom": "Riz, 1 citron",
+    "cles": [
+     "riz",
+     "citron"
+    ]
+   },
+   {
+    "nom": "Brocoli ou haricots verts",
+    "cles": [
+     "brocoli",
+     "haricots verts"
+    ]
+   }
+  ],
+  "etapes": [
+   "Préchauffer le four à 220 °C (425 °F). Badigeonner le poisson de mayo, presser dans la chapelure assaisonnée.",
+   "Cuire 12 à 15 min sur une plaque huilée.",
+   "Servir avec le riz arrosé de jus et de zeste de citron et le légume vapeur."
+  ]
+ },
+ {
+  "id": "pates-thon",
+  "nom": "Pâtes au thon, tomates et câpres",
+  "emoji": "🥫",
+  "proteine": "poisson",
+  "tags": [
+   "rapide",
+   "garde-manger"
+  ],
+  "temps": 20,
+  "portions": 4,
+  "cout_portion": 1.75,
+  "ingredients": [
+   {
+    "nom": "2 boîtes de thon",
+    "cles": [
+     "thon"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "450 g de spaghetti ou linguine",
+    "cles": [
+     "spaghetti",
+     "linguine",
+     "pates alimentaires"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates en dés",
+    "cles": [
+     "tomates en des"
+    ]
+   },
+   {
+    "nom": "2 c. à soupe de câpres, ail, flocons de piment, persil",
+    "cles": [
+     "persil"
+    ]
+   }
+  ],
+  "etapes": [
+   "Cuire les pâtes.",
+   "Dans l'huile d'olive, faire revenir l'ail et le piment, ajouter tomates et câpres, mijoter 8 min.",
+   "Ajouter le thon égoutté en morceaux, puis les pâtes et un peu d'eau de cuisson. Persil au service."
+  ]
+ },
+ {
+  "id": "pate-saumon",
+  "nom": "Pâté au saumon à l'ancienne",
+  "emoji": "🥔",
+  "proteine": "poisson",
+  "tags": [
+   "quebecois",
+   "reconfort",
+   "garde-manger"
+  ],
+  "temps": 60,
+  "portions": 6,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "2 boîtes de saumon (213 g)",
+    "cles": [
+     "saumon en conserve",
+     "saumon"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "4 pommes de terre",
+    "cles": [
+     "pommes de terre",
+     "patates"
+    ],
+    "sauf": [
+     "douce"
+    ]
+   },
+   {
+    "nom": "1 oignon, 1/4 tasse de lait, beurre",
+    "cles": [
+     "oignon",
+     "lait",
+     "beurre"
+    ]
+   },
+   {
+    "nom": "2 abaisses de pâte à tarte",
+    "cles": [
+     "pate a tarte",
+     "abaisses"
+    ]
+   }
+  ],
+  "etapes": [
+   "Cuire les patates et les écraser avec le beurre, le lait et l'oignon revenu.",
+   "Incorporer le saumon égoutté et émietté, saler, poivrer, ajouter un peu d'aneth si vous en avez.",
+   "Garnir l'abaisse, couvrir de la seconde, faire des incisions. Cuire 40 min à 200 °C (400 °F). Sauce aux œufs optionnelle."
+  ]
+ },
+ {
+  "id": "minestrone",
+  "nom": "Minestrone généreux",
+  "emoji": "🥣",
+  "proteine": "vege",
+  "tags": [
+   "mijote",
+   "lunch",
+   "vegetalien",
+   "anti-gaspi"
+  ],
+  "temps": 45,
+  "portions": 8,
+  "cout_portion": 1.5,
+  "ingredients": [
+   {
+    "nom": "1 boîte de haricots blancs ou rouges",
+    "cles": [
+     "haricots blancs",
+     "haricots rouges",
+     "haricots romano"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "2 carottes, 2 branches de céleri, 1 oignon, 1 courgette",
+    "cles": [
+     "carotte",
+     "celeri",
+     "oignon",
+     "courgette"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates en dés, 1,5 L de bouillon de légumes",
+    "cles": [
+     "tomates en des",
+     "bouillon"
+    ]
+   },
+   {
+    "nom": "1 tasse de petites pâtes, 2 tasses de chou ou d'épinards",
+    "cles": [
+     "chou",
+     "epinards"
+    ],
+    "sauf": [
+     "fleur"
+    ]
+   }
+  ],
+  "etapes": [
+   "Faire suer les légumes en dés 8 min avec l'ail.",
+   "Ajouter tomates, bouillon et haricots rincés, mijoter 20 min.",
+   "Ajouter les pâtes et le chou, cuire 10 min. Parmesan et pesto au service si désiré."
+  ]
+ },
+ {
+  "id": "mac-fromage",
+  "nom": "Macaroni au fromage maison et brocoli",
+  "emoji": "🧀",
+  "proteine": "vege",
+  "tags": [
+   "reconfort",
+   "four"
+  ],
+  "temps": 35,
+  "portions": 5,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "450 g de macaroni",
+    "cles": [
+     "macaroni",
+     "pates alimentaires"
+    ]
+   },
+   {
+    "nom": "300 g de cheddar fort râpé",
+    "cles": [
+     "cheddar",
+     "fromage"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "3 tasses de lait, 1/4 tasse de beurre, 1/4 tasse de farine",
+    "cles": [
+     "lait",
+     "beurre"
+    ]
+   },
+   {
+    "nom": "1 brocoli",
+    "cles": [
+     "brocoli"
+    ]
+   },
+   {
+    "nom": "Moutarde sèche, chapelure",
+    "cles": [
+     "chapelure"
+    ]
+   }
+  ],
+  "etapes": [
+   "Cuire les macaronis avec le brocoli en petits bouquets les 2 dernières minutes.",
+   "Béchamel : fondre le beurre, ajouter la farine, puis le lait en fouettant. Hors du feu, ajouter le fromage et la moutarde.",
+   "Mélanger, verser dans un plat, chapelure dessus, gratiner 15 min à 200 °C (400 °F)."
+  ]
+ },
+ {
+  "id": "quesadillas-haricots",
+  "nom": "Quesadillas haricots noirs et maïs",
+  "emoji": "🫓",
+  "proteine": "vege",
+  "tags": [
+   "rapide",
+   "monde"
+  ],
+  "temps": 20,
+  "portions": 4,
+  "cout_portion": 2.0,
+  "ingredients": [
+   {
+    "nom": "1 boîte de haricots noirs",
+    "cles": [
+     "haricots noirs"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 tasse de maïs en grains",
+    "cles": [
+     "mais en grains",
+     "mais"
+    ]
+   },
+   {
+    "nom": "8 tortillas",
+    "cles": [
+     "tortilla"
+    ]
+   },
+   {
+    "nom": "2 tasses de fromage râpé (Monterey Jack ou cheddar)",
+    "cles": [
+     "fromage",
+     "cheddar"
+    ]
+   },
+   {
+    "nom": "Salsa, crème sure, coriandre",
+    "cles": [
+     "salsa",
+     "creme sure",
+     "coriandre"
+    ]
+   }
+  ],
+  "etapes": [
+   "Écraser grossièrement les haricots avec cumin, sel et un peu de salsa; ajouter le maïs.",
+   "Garnir une demi-tortilla de haricots et de fromage, replier.",
+   "Dorer 2 à 3 min par côté dans une poêle sèche. Couper en pointes et servir avec salsa et crème sure."
+  ]
+ },
+ {
+  "id": "pizzas-pita",
+  "nom": "Pizzas sur pitas",
+  "emoji": "🍕",
+  "proteine": "vege",
+  "tags": [
+   "rapide",
+   "four",
+   "anti-gaspi"
+  ],
+  "temps": 20,
+  "portions": 4,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "4 pitas ou naans",
+    "cles": [
+     "pita",
+     "naan"
+    ]
+   },
+   {
+    "nom": "1 tasse de sauce à pizza ou tomates broyées",
+    "cles": [
+     "sauce a pizza",
+     "tomates broyees"
+    ]
+   },
+   {
+    "nom": "2 tasses de mozzarella râpée",
+    "cles": [
+     "mozzarella",
+     "fromage"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "Poivron, champignons, oignon rouge (ou pepperoni)",
+    "cles": [
+     "poivron",
+     "champignons",
+     "pepperoni"
+    ]
+   }
+  ],
+  "etapes": [
+   "Préchauffer le four à 220 °C (425 °F).",
+   "Étaler la sauce sur les pitas, garnir de légumes et de fromage.",
+   "Cuire 10 à 12 min directement sur la grille ou sur une plaque."
+  ]
+ },
+ {
+  "id": "pain-chou-roule",
+  "nom": "Cigares au chou paresseux",
+  "emoji": "🥬",
+  "proteine": "boeuf",
+  "tags": [
+   "four",
+   "reconfort",
+   "lunch"
+  ],
+  "temps": 60,
+  "portions": 6,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "500 g de bœuf haché",
+    "cles": [
+     "boeuf hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1/2 chou vert",
+    "cles": [
+     "chou"
+    ],
+    "principal": true,
+    "sauf": [
+     "fleur"
+    ]
+   },
+   {
+    "nom": "1 tasse de riz non cuit",
+    "cles": [
+     "riz"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates broyées + 1 boîte de soupe aux tomates",
+    "cles": [
+     "tomates broyees",
+     "soupe aux tomates"
+    ]
+   },
+   {
+    "nom": "1 oignon",
+    "cles": [
+     "oignon"
+    ]
+   }
+  ],
+  "etapes": [
+   "Dorer le bœuf et l'oignon, assaisonner.",
+   "Dans un grand plat, mélanger le chou émincé, le bœuf, le riz cru, les tomates, la soupe et 1 1/2 tasse d'eau.",
+   "Couvrir de papier d'aluminium et cuire 50 min à 180 °C (350 °F), en remuant à mi-cuisson."
+  ]
+ },
+ {
+  "id": "pad-thai",
+  "nom": "Pad thaï au poulet",
+  "emoji": "🥜",
+  "proteine": "poulet",
+  "tags": [
+   "monde",
+   "rapide"
+  ],
+  "temps": 30,
+  "portions": 4,
+  "cout_portion": 3.25,
+  "ingredients": [
+   {
+    "nom": "400 g de poulet en lanières",
+    "cles": [
+     "poitrines de poulet",
+     "hauts de cuisse",
+     "poulet"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "250 g de nouilles de riz",
+    "cles": [
+     "nouilles de riz",
+     "nouilles"
+    ]
+   },
+   {
+    "nom": "2 œufs, 2 tasses de fèves germées, 3 oignons verts",
+    "cles": [
+     "oeufs",
+     "feves germees",
+     "oignons verts"
+    ]
+   },
+   {
+    "nom": "3 c. à soupe de sauce de poisson, 3 de cassonade, 2 de jus de lime, 1 de sriracha",
+    "cles": [
+     "lime"
+    ]
+   },
+   {
+    "nom": "1/3 tasse d'arachides hachées",
+    "cles": [
+     "arachides"
+    ]
+   }
+  ],
+  "etapes": [
+   "Faire tremper les nouilles dans l'eau chaude 10 min. Mélanger les ingrédients de la sauce.",
+   "Saisir le poulet, pousser sur le côté et brouiller les œufs.",
+   "Ajouter nouilles et sauce, sauter 2 min, puis fèves germées et oignons verts. Garnir d'arachides et de lime."
+  ]
+ },
+ {
+  "id": "bol-dinde-patate-douce",
+  "nom": "Bol dinde hachée, patate douce et haricots noirs",
+  "emoji": "🦃",
+  "proteine": "dinde",
+  "tags": [
+   "lunch",
+   "epice"
+  ],
+  "temps": 35,
+  "portions": 4,
+  "cout_portion": 3.0,
+  "ingredients": [
+   {
+    "nom": "450 g de dinde hachée",
+    "cles": [
+     "dinde hachee",
+     "dinde"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "2 patates douces",
+    "cles": [
+     "patates douces",
+     "patate douce"
+    ]
+   },
+   {
+    "nom": "1 boîte de haricots noirs",
+    "cles": [
+     "haricots noirs"
+    ]
+   },
+   {
+    "nom": "1 tasse de maïs, salsa, 1 avocat",
+    "cles": [
+     "mais",
+     "salsa",
+     "avocat"
+    ]
+   },
+   {
+    "nom": "Riz ou quinoa",
+    "cles": [
+     "riz",
+     "quinoa"
+    ]
+   }
+  ],
+  "etapes": [
+   "Rôtir la patate douce en cubes 25 min à 220 °C (425 °F) avec huile et paprika.",
+   "Dorer la dinde avec cumin, chili et ail; ajouter haricots et maïs, réchauffer.",
+   "Monter les bols sur riz ou quinoa, avec avocat et salsa."
+  ]
+ },
+ {
+  "id": "gnocchis-courge",
+  "nom": "Gnocchis poêlés, courge et sauge",
+  "emoji": "🎃",
+  "proteine": "vege",
+  "tags": [
+   "rapide",
+   "reconfort"
+  ],
+  "temps": 30,
+  "portions": 4,
+  "cout_portion": 2.75,
+  "ingredients": [
+   {
+    "nom": "2 paquets de gnocchis (500 g)",
+    "cles": [
+     "gnocchi"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 petite courge musquée",
+    "cles": [
+     "courge"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "3 tasses d'épinards",
+    "cles": [
+     "epinards"
+    ]
+   },
+   {
+    "nom": "3 c. à soupe de beurre, sauge, parmesan",
+    "cles": [
+     "beurre",
+     "parmesan"
+    ]
+   }
+  ],
+  "etapes": [
+   "Couper la courge en petits dés et la rôtir à la poêle 12 min à couvert, puis à découvert.",
+   "Ajouter les gnocchis directement dans la poêle avec le beurre et la sauge, dorer 6 à 8 min.",
+   "Incorporer les épinards jusqu'à ce qu'ils tombent. Parmesan et poivre au service."
+  ]
+ },
+ {
+  "id": "creme-courge-grilled-cheese",
+  "nom": "Crème de courge et grilled cheese",
+  "emoji": "🥪",
+  "proteine": "vege",
+  "tags": [
+   "reconfort",
+   "lunch"
+  ],
+  "temps": 40,
+  "portions": 4,
+  "cout_portion": 2.0,
+  "ingredients": [
+   {
+    "nom": "1 courge musquée",
+    "cles": [
+     "courge"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 oignon, 2 carottes, 1 L de bouillon",
+    "cles": [
+     "oignon",
+     "carotte",
+     "bouillon"
+    ]
+   },
+   {
+    "nom": "8 tranches de pain",
+    "cles": [
+     "pain"
+    ]
+   },
+   {
+    "nom": "Cheddar en tranches, beurre",
+    "cles": [
+     "cheddar",
+     "fromage",
+     "beurre"
+    ]
+   }
+  ],
+  "etapes": [
+   "Faire suer oignon et carottes, ajouter la courge en cubes et le bouillon. Mijoter 25 min.",
+   "Mixer, assaisonner (muscade, un trait de crème si désiré).",
+   "Grilled cheese : pain beurré à l'extérieur, cheddar au centre, dorer 3 min par côté à feu moyen."
+  ]
+ },
+ {
+  "id": "poulet-entier-roti",
+  "nom": "Poulet entier rôti et légumes racines",
+  "emoji": "🍗",
+  "proteine": "poulet",
+  "tags": [
+   "four",
+   "reconfort",
+   "lunch",
+   "anti-gaspi"
+  ],
+  "temps": 90,
+  "portions": 6,
+  "cout_portion": 2.75,
+  "ingredients": [
+   {
+    "nom": "1 poulet entier (1,8 kg)",
+    "cles": [
+     "poulet entier",
+     "poulet frais entier"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "4 carottes, 4 panais ou 1 navet, 1 oignon",
+    "cles": [
+     "carotte",
+     "panais",
+     "navet",
+     "oignon"
+    ]
+   },
+   {
+    "nom": "Pommes de terre",
+    "cles": [
+     "pommes de terre",
+     "patates"
+    ],
+    "sauf": [
+     "douce"
+    ]
+   },
+   {
+    "nom": "1 citron, ail, thym, beurre",
+    "cles": [
+     "citron",
+     "beurre"
+    ]
+   }
+  ],
+  "etapes": [
+   "Préchauffer à 200 °C (400 °F). Farcir le poulet du citron et de l'ail, le frotter de beurre, sel et thym.",
+   "Disposer les légumes en morceaux autour, arroser d'huile.",
+   "Rôtir 1 h 15 à 1 h 30 (75 °C à la cuisse). Garder la carcasse pour un bouillon : c'est la soupe de la semaine prochaine."
+  ]
+ },
+ {
+  "id": "jambalaya",
+  "nom": "Jambalaya poulet et saucisse",
+  "emoji": "🥘",
+  "proteine": "poulet",
+  "tags": [
+   "monde",
+   "epice",
+   "lunch"
+  ],
+  "temps": 45,
+  "portions": 6,
+  "cout_portion": 3.0,
+  "ingredients": [
+   {
+    "nom": "450 g de hauts de cuisse de poulet",
+    "cles": [
+     "hauts de cuisse",
+     "poulet"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "2 saucisses fumées ou chorizo",
+    "cles": [
+     "saucisses",
+     "chorizo",
+     "kielbasa"
+    ]
+   },
+   {
+    "nom": "1 1/2 tasse de riz à grain long",
+    "cles": [
+     "riz"
+    ]
+   },
+   {
+    "nom": "1 poivron, 2 branches de céleri, 1 oignon",
+    "cles": [
+     "poivron",
+     "celeri",
+     "oignon"
+    ]
+   },
+   {
+    "nom": "1 boîte de tomates en dés, 3 tasses de bouillon, épices cajun",
+    "cles": [
+     "tomates en des",
+     "bouillon"
+    ]
+   }
+  ],
+  "etapes": [
+   "Dorer le poulet en cubes et la saucisse en rondelles, réserver.",
+   "Faire suer poivron, céleri et oignon avec les épices cajun. Ajouter le riz et le nacrer 1 min.",
+   "Ajouter tomates, bouillon, viandes. Couvrir et cuire 20 min à feu doux sans remuer."
+  ]
+ },
+ {
+  "id": "chou-fleur-cari",
+  "nom": "Chou-fleur rôti au cari et pois chiches",
+  "emoji": "🥬",
+  "proteine": "vege",
+  "tags": [
+   "four",
+   "monde",
+   "vegetalien"
+  ],
+  "temps": 35,
+  "portions": 4,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "1 chou-fleur",
+    "cles": [
+     "chou fleur"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1 boîte de pois chiches",
+    "cles": [
+     "pois chiches"
+    ]
+   },
+   {
+    "nom": "2 c. à soupe de cari, huile",
+    "cles": []
+   },
+   {
+    "nom": "Yogourt nature (ou sauce tahini), coriandre",
+    "cles": [
+     "yogourt",
+     "coriandre"
+    ]
+   },
+   {
+    "nom": "Naans ou riz",
+    "cles": [
+     "naan",
+     "riz"
+    ]
+   }
+  ],
+  "etapes": [
+   "Préchauffer à 220 °C (425 °F). Mélanger le chou-fleur en bouquets et les pois chiches avec huile, cari et sel.",
+   "Rôtir 25 min en remuant à mi-cuisson.",
+   "Servir avec naans ou riz, yogourt citronné et coriandre."
+  ]
+ },
+ {
+  "id": "bol-porc-coreen",
+  "nom": "Bol de porc haché à la coréenne",
+  "emoji": "🍚",
+  "proteine": "porc",
+  "tags": [
+   "rapide",
+   "monde",
+   "epice",
+   "lunch"
+  ],
+  "temps": 20,
+  "portions": 4,
+  "cout_portion": 2.5,
+  "ingredients": [
+   {
+    "nom": "500 g de porc haché",
+    "cles": [
+     "porc hache"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "Riz",
+    "cles": [
+     "riz"
+    ]
+   },
+   {
+    "nom": "2 carottes râpées, 1 concombre, oignons verts",
+    "cles": [
+     "carotte",
+     "concombre",
+     "oignons verts"
+    ]
+   },
+   {
+    "nom": "3 c. à soupe de sauce soya, 1 de cassonade, 1 de gochujang ou sriracha, gingembre, ail",
+    "cles": [
+     "gingembre"
+    ]
+   }
+  ],
+  "etapes": [
+   "Dorer le porc avec l'ail et le gingembre jusqu'à ce qu'il soit croustillant.",
+   "Ajouter soya, cassonade et gochujang, laisser caraméliser 2 min.",
+   "Servir sur le riz avec les crudités, oignons verts et graines de sésame. Un œuf miroir par-dessus, c'est bonus."
+  ]
+ },
+ {
+  "id": "pates-champignons",
+  "nom": "Pâtes crémeuses aux champignons",
+  "emoji": "🍄",
+  "proteine": "vege",
+  "tags": [
+   "rapide",
+   "reconfort"
+  ],
+  "temps": 25,
+  "portions": 4,
+  "cout_portion": 2.5,
+  "ingredients": [
+   {
+    "nom": "450 g de champignons",
+    "cles": [
+     "champignons"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "450 g de fettuccine ou pennes",
+    "cles": [
+     "fettuccine",
+     "penne",
+     "pates alimentaires"
+    ]
+   },
+   {
+    "nom": "1 tasse de crème 15 %",
+    "cles": [
+     "creme"
+    ],
+    "sauf": [
+     "sure"
+    ]
+   },
+   {
+    "nom": "1 échalote, ail, thym, parmesan",
+    "cles": [
+     "parmesan",
+     "echalote"
+    ]
+   },
+   {
+    "nom": "2 tasses d'épinards (optionnel)",
+    "cles": [
+     "epinards"
+    ]
+   }
+  ],
+  "etapes": [
+   "Cuire les pâtes.",
+   "Dorer les champignons tranchés à feu vif sans trop remuer, ajouter échalote, ail et thym.",
+   "Verser la crème, réduire 3 min, ajouter les épinards, les pâtes et le parmesan avec un peu d'eau de cuisson."
+  ]
+ },
+ {
+  "id": "pilons-bbq",
+  "nom": "Pilons de poulet BBQ au four et salade de chou",
+  "emoji": "🍗",
+  "proteine": "poulet",
+  "tags": [
+   "four",
+   "reconfort"
+  ],
+  "temps": 50,
+  "portions": 4,
+  "cout_portion": 2.25,
+  "ingredients": [
+   {
+    "nom": "1,2 kg de pilons de poulet",
+    "cles": [
+     "pilons"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "1/2 tasse de sauce BBQ",
+    "cles": [
+     "sauce bbq",
+     "sauce barbecue"
+    ]
+   },
+   {
+    "nom": "1/2 chou, 2 carottes, mayo",
+    "cles": [
+     "chou",
+     "carotte",
+     "mayonnaise"
+    ],
+    "sauf": [
+     "fleur"
+    ]
+   },
+   {
+    "nom": "Maïs en épi ou riz",
+    "cles": [
+     "mais",
+     "riz"
+    ]
+   }
+  ],
+  "etapes": [
+   "Assaisonner les pilons (paprika, ail, sel) et les cuire 35 min à 220 °C (425 °F).",
+   "Badigeonner de sauce BBQ et cuire encore 10 min.",
+   "Pendant ce temps, préparer la salade de chou crémeuse."
+  ]
+ },
+ {
+  "id": "soupe-won-ton-paresseuse",
+  "nom": "Soupe-repas tonkinoise au bœuf",
+  "emoji": "🍜",
+  "proteine": "boeuf",
+  "tags": [
+   "monde",
+   "rapide"
+  ],
+  "temps": 30,
+  "portions": 4,
+  "cout_portion": 3.25,
+  "ingredients": [
+   {
+    "nom": "300 g de bœuf (bifteck de surlonge) tranché très mince",
+    "cles": [
+     "surlonge",
+     "bifteck",
+     "boeuf a fondue"
+    ],
+    "principal": true
+   },
+   {
+    "nom": "250 g de nouilles de riz",
+    "cles": [
+     "nouilles de riz",
+     "nouilles"
+    ]
+   },
+   {
+    "nom": "1,5 L de bouillon de bœuf, anis étoilé, cannelle, gingembre",
+    "cles": [
+     "bouillon",
+     "gingembre"
+    ]
+   },
+   {
+    "nom": "Fèves germées, oignons verts, basilic, lime, sriracha",
+    "cles": [
+     "feves germees",
+     "oignons verts",
+     "lime"
+    ]
+   }
+  ],
+  "etapes": [
+   "Mijoter le bouillon 15 min avec l'anis, la cannelle, le gingembre et un trait de sauce de poisson.",
+   "Cuire les nouilles et les répartir dans les bols avec le bœuf cru tranché finement.",
+   "Verser le bouillon bouillant dessus (il cuit la viande). Garnir à volonté."
+  ]
+ }
+]

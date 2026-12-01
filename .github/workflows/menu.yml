@@ -1,0 +1,65 @@
+name: Menu de la semaine
+
+on:
+  schedule:
+    - cron: "23 10 * * 4"   # jeudi 5 h 23 (hiver) / 6 h 23 (été) à Montréal, avant EnkiFlux
+  push:
+    branches: [main]
+    paths: ["menu/preferences.toml", "menu/data/recettes.json", "menu/scripts/**"]
+  workflow_dispatch:
+    inputs:
+      envies:
+        description: "J'ai envie de… (séparé par des virgules : poulet, epice, rapide…)"
+        required: false
+      pas_envie:
+        description: "Pas envie de… (ex. poisson, mijote)"
+        required: false
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: menu
+  cancel-in-progress: true
+
+jobs:
+  menu:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: menu
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Récupérer la circulaire Metro
+        # Un échec ici n'empêche pas le menu : on réutilise la dernière circulaire.
+        continue-on-error: true
+        run: python scripts/circulaire.py
+
+      - name: Composer le menu
+        env:
+          ENVIES: ${{ inputs.envies }}
+          PAS_ENVIE: ${{ inputs.pas_envie }}
+        run: python scripts/menu.py
+
+      - name: Publier
+        run: |
+          git config user.name "menu-bot"
+          git config user.email "menu-bot@users.noreply.github.com"
+          git add index.html menu.json data/circulaire.json data/historique.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "Menu de la semaine $(TZ=America/Toronto date +%F)"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Demander la republication de GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

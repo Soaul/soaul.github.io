@@ -33,3 +33,11 @@ Configuration du dépôt :
 - Le modèle reçoit les URL déjà connues et ne recherche que ce qui est paru depuis la dernière collecte.
 - 10 recherches web au plus par rubrique, avec filtrage des résultats avant lecture par le modèle.
 - Le journal de chaque exécution affiche les tokens consommés, le nombre de recherches et le coût estimé.
+
+## Autres pages
+
+| Dossier | Page | Rôle |
+|---|---|---|
+| `menu/` | `/menu/` | Menu de la semaine : recettes économiques choisies d'après la circulaire Metro. Autonome (scripts, données et préférences dans le dossier), sans appel à l'API Anthropic. Voir `menu/README.md`. |
+
+Le workflow `.github/workflows/menu.yml` tourne le jeudi vers 5 h (heure de Montréal), avant la mise à jour EnkiFlux, et ne touche qu'au dossier `menu/`.

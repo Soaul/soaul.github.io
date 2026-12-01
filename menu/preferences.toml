@@ -1,0 +1,31 @@
+# ─────────────────────────────────────────────────────────────
+#  Tes préférences : modifie ce fichier (même depuis l'app GitHub
+#  sur ton téléphone) et le menu se régénère tout seul.
+# ─────────────────────────────────────────────────────────────
+
+# Code postal utilisé pour trouver la circulaire Metro de ton secteur
+code_postal = "H1W1A1"
+
+# Nombre de recettes proposées chaque semaine
+nb_recettes = 5
+
+# Coût max par portion (à prix régulier, estimé), en $
+budget_max_portion = 4.00
+
+# ── Ce dont tu as envie cette semaine ──
+# Mets des protéines (poulet, boeuf, porc, poisson, dinde, oeufs, vege),
+# des styles (rapide, mijote, mijoteuse, reconfort, monde, epice, four,
+# lunch, quebecois, vegetalien, anti-gaspi) ou des ingrédients (courge, saumon...).
+envies = []
+
+# ── Ce dont tu n'as PAS envie (ça exclut complètement la recette) ──
+pas_envie = []
+
+# Max de recettes avec la même protéine dans un menu
+max_par_proteine = 2
+
+# Garantir au moins une recette végé par semaine
+au_moins_un_vege = true
+
+# Éviter de reproposer une recette faite dans les X dernières semaines
+eviter_repetition_semaines = 3
