@@ -1,35 +1,172 @@
 {
- "semaine": "2026-11-30",
+ "semaine": "2026-11-26",
  "recettes": [
   {
-   "id": "fajitas-poulet",
-   "nom": "Fajitas au poulet",
-   "score": 4.9,
-   "specials": []
+   "id": "pain-chou-roule",
+   "nom": "Cigares au chou paresseux",
+   "score": 28.4,
+   "specials": [
+    {
+     "ingredient": "500 g de bœuf haché",
+     "produit": "Bœuf haché maigre",
+     "prix": 4.97,
+     "principal": true
+    },
+    {
+     "ingredient": "1/2 chou vert",
+     "produit": "Chou vert",
+     "prix": 0.98,
+     "principal": true
+    },
+    {
+     "ingredient": "1 tasse de riz non cuit",
+     "produit": "Riz instantané minute rice",
+     "prix": 2.79,
+     "principal": false
+    },
+    {
+     "ingredient": "1 oignon",
+     "produit": "Oignons verts",
+     "prix": 0.79,
+     "principal": false
+    }
+   ]
   },
   {
-   "id": "boulettes-sauce-tomate",
-   "nom": "Boulettes de viande sauce tomate",
-   "score": 4.8,
-   "specials": []
+   "id": "jambalaya",
+   "nom": "Jambalaya poulet et saucisse",
+   "score": 25.7,
+   "specials": [
+    {
+     "ingredient": "450 g de hauts de cuisse de poulet",
+     "produit": "Simili poulet gaspésien",
+     "prix": 1.99,
+     "principal": true
+    },
+    {
+     "ingredient": "2 saucisses fumées ou chorizo",
+     "produit": "Saucisses fraîches",
+     "prix": 5.99,
+     "principal": false
+    },
+    {
+     "ingredient": "1 1/2 tasse de riz à grain long",
+     "produit": "Riz instantané minute rice",
+     "prix": 2.79,
+     "principal": false
+    },
+    {
+     "ingredient": "1 poivron, 2 branches de céleri, 1 oignon",
+     "produit": "Poivrons doux biologiques assortis",
+     "prix": 4.99,
+     "principal": false
+    },
+    {
+     "ingredient": "1 boîte de tomates en dés, 3 tasses de bouillon, épices cajun",
+     "produit": "Bouillon à fondue canton",
+     "prix": 4.99,
+     "principal": false
+    }
+   ]
   },
   {
-   "id": "ragout-boeuf",
-   "nom": "Ragoût de bœuf aux légumes racines",
-   "score": 4.8,
-   "specials": []
+   "id": "riz-frit",
+   "nom": "Riz frit aux œufs et jambon",
+   "score": 24.7,
+   "specials": [
+    {
+     "ingredient": "4 tasses de riz cuit (idéalement de la veille)",
+     "produit": "Riz instantané minute rice",
+     "prix": 2.79,
+     "principal": false
+    },
+    {
+     "ingredient": "4 œufs",
+     "produit": "Oeufs blancs selection",
+     "prix": 2.95,
+     "principal": true
+    },
+    {
+     "ingredient": "200 g de jambon en dés (optionnel)",
+     "produit": "Jambon forêt noire irrésistible artisan",
+     "prix": 3.79,
+     "principal": false
+    },
+    {
+     "ingredient": "1 tasse de petits pois et carottes surgelés",
+     "produit": "Oignons jaunes ou carottes, avocat hass",
+     "prix": 0.99,
+     "principal": false
+    },
+    {
+     "ingredient": "3 oignons verts, sauce soya, huile de sésame",
+     "produit": "Oignons verts",
+     "prix": 0.79,
+     "principal": false
+    }
+   ]
   },
   {
-   "id": "pizzas-pita",
-   "nom": "Pizzas sur pitas",
-   "score": 4.7,
-   "specials": []
+   "id": "mac-fromage",
+   "nom": "Macaroni au fromage maison et brocoli",
+   "score": 23.9,
+   "specials": [
+    {
+     "ingredient": "450 g de macaroni",
+     "produit": "Pâtes alimentaires primo",
+     "prix": 2.49,
+     "principal": false
+    },
+    {
+     "ingredient": "300 g de cheddar fort râpé",
+     "produit": "Fromage oka raclette",
+     "prix": 3.49,
+     "principal": true
+    },
+    {
+     "ingredient": "3 tasses de lait, 1/4 tasse de beurre, 1/4 tasse de farine",
+     "produit": "Lait de coco haiku",
+     "prix": 2.99,
+     "principal": false
+    },
+    {
+     "ingredient": "1 brocoli",
+     "produit": "Fleurettes de brocoli ou de chou-fleur",
+     "prix": 3.99,
+     "principal": false
+    }
+   ]
   },
   {
-   "id": "poulet-entier-roti",
-   "nom": "Poulet entier rôti et légumes racines",
-   "score": 4.7,
-   "specials": []
+   "id": "bol-porc-coreen",
+   "nom": "Bol de porc haché à la coréenne",
+   "score": 23.7,
+   "specials": [
+    {
+     "ingredient": "500 g de porc haché",
+     "produit": "Porc haché maigre",
+     "prix": 3.99,
+     "principal": true
+    },
+    {
+     "ingredient": "Riz",
+     "produit": "Riz instantané minute rice",
+     "prix": 2.79,
+     "principal": false
+    },
+    {
+     "ingredient": "2 carottes râpées, 1 concombre, oignons verts",
+     "produit": "Oignons jaunes ou carottes, avocat hass",
+     "prix": 0.99,
+     "principal": false
+    },
+    {
+     "ingredient": "3 c. à soupe de sauce soya, 1 de cassonade, 1 de gochujang ou sriracha, gingembre, ail",
+     "produit": "Gingembre frais",
+     "prix": 2.69,
+     "principal": false
+    }
+   ]
   }
  ]
 }
