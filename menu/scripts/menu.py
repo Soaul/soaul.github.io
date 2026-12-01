@@ -23,7 +23,7 @@ DOCS = RACINE  # la page est servie sur soaul.github.io/menu/
 SAUF_TOUS = ["glacee", "dessert", "biscuit", "craquelin", "bonbon", "chocolat", "croustille",
              "chips", "barre", "collation", "cereales", "boisson", "nourriture pour", "chat", "chien"]
 SAUF_PRINCIPAL = ["bouillon", "soupe", "croquette", "nugget", "pizza", "pane", "pate au", "pates au",
-                  "sandwich", "assaisonnement", "bouchee", "sauce", "trempette", "pret a manger", "cretons"]
+                  "sandwich", "assaisonnement", "bouchee", "sauce", "trempette", "pret a manger", "cretons", "simili", "vegetal"]
 
 SYNONYMES = {"vegetarien": "vege", "vegetarienne": "vege", "veggie": "vege", "boeufs": "boeuf",
              "oeuf": "oeufs", "poissons": "poisson", "mijotee": "mijote", "epicee": "epice",
