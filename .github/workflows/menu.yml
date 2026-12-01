@@ -17,7 +17,6 @@ on:
 
 permissions:
   contents: write
-  pages: write
 
 concurrency:
   group: menu
@@ -58,8 +57,3 @@ jobs:
             git pull --rebase
             git push
           fi
-
-      - name: Demander la republication de GitHub Pages
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

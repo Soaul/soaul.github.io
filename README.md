@@ -15,9 +15,9 @@ L'outil parfait pour rester à jour.
 
 ## Mise à jour quotidienne
 
-Du lundi au vendredi à 7 h (heure de Montréal), le workflow GitHub Actions `EnkiFlux mise à jour` lance `scripts/update.py`, puis commite `data.json` et `archive.json`. GitHub Pages republie ensuite le site.
+Du lundi au vendredi, dès 7 h (heure de Montréal), le workflow GitHub Actions `EnkiFlux mise à jour` lance `scripts/update.py`, puis commite `data.json` et `archive.json`. Le push republie automatiquement le site sur GitHub Pages.
 
-Le workflow est planifié à 9 h et à 10 h UTC et ne s'exécute réellement qu'à celle des deux heures qui correspond à 7 h à Montréal (heure d'été ou d'hiver). Il peut aussi être lancé à la main (onglet Actions, « Run workflow »).
+GitHub retarde souvent les tâches planifiées, parfois de plusieurs heures. Le workflow est donc planifié quatre fois par jour ouvrable (11 h 07, 12 h 07, 14 h 37 et 18 h 37 UTC). Une vérification légère, sans checkout ni Python, ne lance la collecte que s'il est 7 h passées à Montréal et qu'aucune collecte n'a encore été faite ce jour-là. On a donc une seule collecte par jour, même quand GitHub est en retard. Il peut aussi être lancé à la main (onglet Actions, « Run workflow »).
 
 Configuration du dépôt :
 - secret `ANTHROPIC_API_KEY` (obligatoire) ;
