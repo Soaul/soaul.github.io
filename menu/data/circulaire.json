@@ -1,1714 +1,134 @@
 {
  "magasin": "Metro",
- "debut": "2026-11-26",
- "fin": "2026-12-02",
+ "debut": "2026-12-03",
+ "fin": "2026-12-09",
  "items": [
   {
-   "nom": "IRRESTIBLE BAS PRIX DE TOUS LES JOURS",
-   "prix": null
-  },
-  {
-   "nom": "FRAICHEUR GARANTIE",
-   "prix": null
-  },
-  {
-   "nom": "COMBO ECONO A PRIX D'ENTREPOT",
-   "prix": null
-  },
-  {
-   "nom": "METROGO! PREPARES EN MAGASIN",
-   "prix": null
-  },
-  {
-   "nom": "NOS FAVORIS",
-   "prix": null
-  },
-  {
-   "nom": "LE GRAND SAPIN",
-   "prix": null
-  },
-  {
-   "nom": "PASSE LIVRAISON",
-   "prix": null
-  },
-  {
-   "nom": "+RBC",
-   "prix": null
-  },
-  {
-   "nom": "CALENDRIER DE L'AVANT",
-   "prix": null
-  },
-  {
-   "nom": "PORC ÉFFILOCHÉ FUMÉ LESTERS | LESTERS SMOKED PULLED PORK",
-   "prix": 11.99
-  },
-  {
-   "nom": "JAMBON FORÊT NOIRE IRRÉSISTIBLE ARTISAN | IRRÉSISTIBLE ARTISAN BLACK FOREST HAM",
-   "prix": 3.79
-  },
-  {
-   "nom": "AAA PLATINUM PLUS",
-   "prix": null
-  },
-  {
-   "nom": "FROMAGES FINS | FINE CHEESES",
+   "nom": "FROMAGES FINS ET CHARCUTERIES | FINE CHEESES AND COLD CUTS",
    "prix": 18.0
   },
   {
-   "nom": "POIVRONS DOUX ASSORTIS | SWEET ASSORTED PEPPERS",
-   "prix": 5.99
-  },
-  {
-   "nom": "POINSETTIA ROUGE, ROSE, BLEU, VIOLET | RED, PINK, BLUE, VIOLET POINSETTIA",
-   "prix": 9.99
-  },
-  {
-   "nom": "SAUCE HERDEZ | HERDEZ SAUCE",
-   "prix": 5.99
-  },
-  {
-   "nom": "SUR LES CARTES-CADEAUX SÉLECTIONNÉES",
-   "prix": null
-  },
-  {
-   "nom": "BOEUF À FONDUE AAA PLATINUM PLUS | AAA PLATINUM PLUS BEEF FONDUE",
-   "prix": 14.99
-  },
-  {
-   "nom": "BIÈRE HEINEKEN | BEER",
-   "prix": 32.49
-  },
-  {
-   "nom": "FRITES AU GRAS DE CANARD COOL & SIMPLE | COOL & SIMPLE FROZEN DUCK FAT FRENCH FRIED POTATOES",
-   "prix": 8.99
-  },
-  {
-   "nom": "LAITUE CHINOISE | CHINESE LETTUCE",
-   "prix": 1.69
-  },
-  {
-   "nom": "TRUFFES AU CACAO",
-   "prix": null
-  },
-  {
-   "nom": "MACREUSE DE BOEUF MARINÉE STYLE KANSAS CITY",
-   "prix": null
-  },
-  {
-   "nom": "BÛCHE FRAMBOISES-PISTACHES",
-   "prix": null
-  },
-  {
-   "nom": "SAUMON FUMÉ À FROID",
-   "prix": null
-  },
-  {
-   "nom": "BAS PRIX DE MON EPICIER PLUS DE 200 PRODUITS",
-   "prix": null
-  },
-  {
-   "nom": "METROGO! PREPARES EN MAGASIN, C'EST ENCORE MEILLEUR",
-   "prix": null
-  },
-  {
-   "nom": "POISSONS ET FRUITS DE MER FRAIS C'EST ENCORE MEILLEUR",
-   "prix": null
-  },
-  {
-   "nom": "BOL REPAS",
-   "prix": 12.99
-  },
-  {
-   "nom": "GÂTEAU VACHON",
-   "prix": 2.67
-  },
-  {
-   "nom": "COLORANT À CAFÉ INTERNATIONAL DELIGHT | INTERNATIONAL DELIGHT COFFEE WHITENERS",
-   "prix": 6.49
-  },
-  {
-   "nom": "BOISSON À L'AVOINE EARTH'S OWN | EARTH'S OWN OAT DRINK",
-   "prix": 4.99
-  },
-  {
-   "nom": "POULET PORTUGAIS CUIT ET CHAUD | HOT AND COOKED PORTUGUESE CHICKEN",
-   "prix": 14.99
-  },
-  {
-   "nom": "PROMOTION DU VENDREDI FOU",
-   "prix": null
-  },
-  {
-   "nom": "CRÈME GLACEE IRRESISTIBLE | IRRÉSISTIBLE ICE CREAM",
-   "prix": 5.44
-  },
-  {
-   "nom": "MÉLANGE DE NOIX PRALINÉES ET NOIX PRALINÉES ET NOIX AU CHOCOLAT IRRÉSISTIBLE | IRRÉSISTIBLE PRALINE AND CHOCOLATE NUTS",
-   "prix": 19.99
-  },
-  {
-   "nom": "SOUPE REPAS",
-   "prix": null
-  },
-  {
-   "nom": "RIZ BEN'S ORIGINAL | BEN'S ORIGINAL RICE",
-   "prix": 8.99
-  },
-  {
-   "nom": "RONDELLES DE CALMAR IRRÉSISTIBLE | SQUID RINGS IRRÉSISTIBLE",
-   "prix": 7.99
-  },
-  {
-   "nom": "BOISSON FRUITÉ",
-   "prix": 2.99
-  },
-  {
-   "nom": "CHAIR DE CRABE PÊCHERIE MANICOUAGAN | PÊCHERIE MANICOUAGAN CRAB MEAT",
-   "prix": 12.99
-  },
-  {
-   "nom": "LACTANTIA PURFILTRE",
-   "prix": 9.79
-  },
-  {
-   "nom": "SOUPE-REPAS | MEAL SOUP",
-   "prix": 11.99
-  },
-  {
-   "nom": "SAUCISSON SEC IRRÉSISTIBLE ARTISAN | IRRÉSISTIBLE ARTISAN DRY SAUSAGE",
-   "prix": 7.99
-  },
-  {
-   "nom": "MÉDAILLON DE PÉTONCLE | SCALLOP MEDALLION",
-   "prix": 0.99
-  },
-  {
-   "nom": "JARRETS DE PORC FRAIS | FRESH PORK HOCKS",
-   "prix": 1.99
-  },
-  {
-   "nom": "SMOKED MEAT STYLE MONTRÉAL IRRÉSISTIBLE ARTISAN | IRRÉSISTIBLE ARTISAN MONTREAL-STYLE SMOKED MEAT",
-   "prix": 13.99
-  },
-  {
-   "nom": "FILETS DE SOLE HIGH LINER | HIGH LINER SOLE FILLETS",
-   "prix": 9.99
-  },
-  {
-   "nom": "POULET DE GRAIN MIEUX-ÊTRE NATURALIA | LIFE SMART NATURALIA GRAIN-FED CHICKEN",
-   "prix": 4.99
-  },
-  {
-   "nom": "PATATES DOUCES | SWEET POTATOES",
-   "prix": 1.99
-  },
-  {
-   "nom": "MÉLANGE DE SALADE ATTITUDE",
-   "prix": 3.99
-  },
-  {
-   "nom": "MINI CONCOMBRES | MINI CUCUMBERS",
-   "prix": 3.99
-  },
-  {
-   "nom": "MINI CONCOMBRES BIOLOGIQUES | BABY CUCUMBERS",
-   "prix": 4.69
-  },
-  {
-   "nom": "CHOU VERT | GREEN CABBAGE",
-   "prix": 0.98
-  },
-  {
-   "nom": "TOFU EPIK | EPIK TOFU",
-   "prix": 7.99
-  },
-  {
-   "nom": "POIVRONS DOUX BIOLOGIQUES ASSORTIS | ORGANIC ASSORTED SWEET PEPPERS",
-   "prix": 4.99
-  },
-  {
-   "nom": "PLATEAU DE FRUITS OU DE LÉGUMES EN FORME DE SAPIN DE NOËL | CHRISTMAS TREE-SHAPED FRUIT OR VEGETABLE PLATTER",
-   "prix": 16.99
-  },
-  {
-   "nom": "BIFTECK DE CONTRE-FILET PLUS | STRIP LOIN STEAK",
-   "prix": 24.99
-  },
-  {
-   "nom": "ROSETTES DE BOEUF | BEEF PINWHEELS",
-   "prix": 10.99
-  },
-  {
-   "nom": "OSSO BUCO DE VEAU DE LAIT | FROZEN MILK-FED VEAL OSSO BUCO",
-   "prix": 13.99
-  },
-  {
-   "nom": "BLANQUETTE DE VEAU PLAISIRS GASTRONOMIQUES | PLAISIRS GASTRONOMIQUES VEAL BLANQUETTE",
-   "prix": 14.99
-  },
-  {
-   "nom": "CREVETTES ET PÉTONCLES IRRÉSISTIBLE | IRRÉSISTIBLE SHRIMP & SCALLOPS",
-   "prix": 9.99
-  },
-  {
-   "nom": "VIANDE FUMÉE NICKELS | NICKELS SMOKED MEAT",
-   "prix": 15.99
-  },
-  {
-   "nom": "TOURNEDOS DE SAUMON | SALMON TOURNEDOS, ECONOMIC PACK",
-   "prix": 11.99
-  },
-  {
-   "nom": "PETITS PAINS KAISER | KAISER ROLLS",
-   "prix": 10.0
-  },
-  {
-   "nom": "TARTE À LA CRÈME | CREAM PIE",
-   "prix": 16.99
-  },
-  {
-   "nom": "CAPICOLLO MASTRO | MASTRO CAPICOLLO",
-   "prix": 3.19
-  },
-  {
-   "nom": "VIN ROUGE, BLANC | RED OR WHITE WINE",
-   "prix": 20.98
-  },
-  {
-   "nom": "PÂTÉS IMPÉRIAUX WONG WING | WONG WING FROZEN EGG ROLLS",
-   "prix": 16.0
-  },
-  {
-   "nom": "LÉGUMES SELECTION | SELECTION VEGETABLES",
+   "nom": "JEUNE DINDON IRRÉSISTIBLE | IRRÉSISTIBLE YOUNG FROZEN TURKEY",
    "prix": 2.49
-  },
-  {
-   "nom": "KIWIS | KIWIS",
-   "prix": 6.99
-  },
-  {
-   "nom": "CHOCOLAT SWISS CLASSIC LINDT | LINDT SWISS CLASSIC",
-   "prix": 4.49
-  },
-  {
-   "nom": "LES JUS SIMPLY ORANGE® EN BOUTEILLE DE 1,36 L",
-   "prix": 5.99
-  },
-  {
-   "nom": "MÉLANGE À SAUCE ST‑HUBERT, THE KEG",
-   "prix": 1.33
-  },
-  {
-   "nom": "FROMAGE RICOTTA IRRESISTIBLE | IRRÉSISTIBLE RICOTTA CHEESE",
-   "prix": 6.99
-  },
-  {
-   "nom": "SAUCISSES FRAÎCHES | FRESH SAUSAGES",
-   "prix": 5.99
-  },
-  {
-   "nom": "ANTHURIUM | ANTHURIUM",
-   "prix": 13.99
-  },
-  {
-   "nom": "MUFFINS IRRÉSISTIBLE | IRRÉSISTIBLE MUFFINS",
-   "prix": 5.99
-  },
-  {
-   "nom": "RUTABAGAS | RUTABAGAS",
-   "prix": 0.55
-  },
-  {
-   "nom": "FROMAGE TRE STELLE | TRE STELLE CHEESE",
-   "prix": 4.49
-  },
-  {
-   "nom": "PÂTÉ AU PORC ET BOEUF PÂTÉ AU SAUMON PÂTÉ AU POULET",
-   "prix": 24.0
-  },
-  {
-   "nom": "POUSSES LES FERMES GOOD LEAF | LES FERMES GOOD LEAF SHOOTS",
-   "prix": 3.99
-  },
-  {
-   "nom": "NOS FAVORIS METRO",
-   "prix": null
-  },
-  {
-   "nom": "MÉLANGE DE SALADE BIOLOGIQUE ATTITUDE | ATTITUDE ORGANIC SALAD MIX",
-   "prix": 4.99
-  },
-  {
-   "nom": "PLATEAU DE BROCHETTES FESTIVES | FESTIVE MINI-SKEWERS PLATTER",
-   "prix": 26.99
-  },
-  {
-   "nom": "POIRES ROCHA | ROCHA PEARS",
-   "prix": 8.99
-  },
-  {
-   "nom": "EAU PÉTILLANTE BUBLY | BUBLY SPARKLING WATER",
-   "prix": 4.0
-  },
-  {
-   "nom": "CHOCOLATS M&M'S | M&M'S CHOCOLATES",
-   "prix": 12.99
-  },
-  {
-   "nom": "VEAU DE GRAIN HACHÉ MAIGRE | GRAIN-FED LEAN GROUND VEAL",
-   "prix": 4.99
-  },
-  {
-   "nom": "OIGNONS JAUNES OU CAROTTES, AVOCAT HASS | YELLOW ONIONS, CARROTS OR HASS AVOCADO",
-   "prix": 0.99
-  },
-  {
-   "nom": "OEUFS BLANCS SELECTION | SELECTION WHITE EGGS",
-   "prix": 2.95
-  },
-  {
-   "nom": "DÉTERGENT POUR LA LESSIVE TIDE | TIDE LAUNDRY DETERGENT",
-   "prix": 16.99
-  },
-  {
-   "nom": "BŒUF HACHÉ MAIGRE | LEAN GROUND BEEF",
-   "prix": 4.97
-  },
-  {
-   "nom": "CÔTELETTES DE PORC FRAIS DÉSOSSÉES | FRESH BONELESS PORK CHOPS",
-   "prix": 2.99
-  },
-  {
-   "nom": "FILETS DE SAUMON ATLANTIQUE OU COHO FRAIS | FRESH ATLANTIC SALMON OR COHO FILLETS",
-   "prix": 9.99
-  },
-  {
-   "nom": "COURONNE DE CREVETTES BLANCHES DU PACIFIQUE IRRÉSISTIBLE | IRRÉSISTIBLE PACIFIC WHITE SHRIMP",
-   "prix": 7.99
-  },
-  {
-   "nom": "CLÉMENTINES | CLEMENTINES",
-   "prix": 4.99
-  },
-  {
-   "nom": "CROUSTILLES SELECTION | SELECTION POTATO CHIPS",
-   "prix": 1.44
-  },
-  {
-   "nom": "YOGOURT GREC OIKOS DANONE | DANONE OÎKOS GREEK YOGURT",
-   "prix": 6.46
-  },
-  {
-   "nom": "BACON SELECTION | SELECTION BACON",
-   "prix": 3.99
-  },
-  {
-   "nom": "CAFÉ EN GRAINS LAVAZZA | LAVAZZA COFFEE BEANS",
-   "prix": 22.99
-  },
-  {
-   "nom": "BIÈRE ARCHIBALD, BRASSEUR DE MONTRÉAL, UNIBROUE | BEER",
-   "prix": 22.14
-  },
-  {
-   "nom": "MÉLANGE À SAUCE ST-HUBERT | ST-HUBERT SAUCE MIX",
-   "prix": 1.33
-  },
-  {
-   "nom": "PRÉPARATION DE FROMAGE FONDU SINGLES KRAFT | SINGLES KRAFT PROCESS CHEESE FOOD",
-   "prix": 6.97
-  },
-  {
-   "nom": "COCKTAIL CLAMATO MOTT'S | MOTT'S CLAMATO COCKTAIL",
-   "prix": 2.99
-  },
-  {
-   "nom": "PAIN TRANCHÉ POM | POM SLICED BREAD",
-   "prix": null
-  },
-  {
-   "nom": "PARFAIT AUX FRUITS | FRUIT PARFAIT",
-   "prix": 4.99
-  },
-  {
-   "nom": "ARACHIDES IRRESISTIBLE | IRRÉSISTIBLE PEANUTS",
-   "prix": 10.99
-  },
-  {
-   "nom": "FLEURETTES DE BROCOLI OU DE CHOU-FLEUR | BROCCOLI OR CAULIFLOWER FLORETS",
-   "prix": 3.99
-  },
-  {
-   "nom": "CUBES DE PORC FRAIS | FRESH PORK CUBES",
-   "prix": 4.99
-  },
-  {
-   "nom": "CROÛTE À TARTE FRANÇOIS HUBERT | FRANÇOIS HUBERT PIE CRUST",
-   "prix": 5.99
-  },
-  {
-   "nom": "DEMI ÉPAULE DE PORC FUMÉE PICNIC LEVESQUE | LEVESQUE HALF SMOKED PICNIC PORK SHOULDER",
-   "prix": 4.99
-  },
-  {
-   "nom": "CUBES DE BŒUF BOURGUIGNON | BOURGUIGNON BEEF CUBES, ECONOMIC PACK",
-   "prix": 10.99
-  },
-  {
-   "nom": "CITRONS BIOLOGIQUES | ORGANIC LEMONS",
-   "prix": 5.0
-  },
-  {
-   "nom": "HAUTES CUISSES DE POULET FRAIS DÉSOSSÉS | FRESH BONELESS CHICKEN THIGHS, ECONOMIC PACK",
-   "prix": 8.99
-  },
-  {
-   "nom": "GROSSES CREVETTES AIL ET FINES HERBES IRRÉSISTIBLE",
-   "prix": 12.99
-  },
-  {
-   "nom": "PORC HACHÉ MAIGRE | LEAN GROUND PORK",
-   "prix": 3.99
-  },
-  {
-   "nom": "BROCHETTES DE CALMARS | CALAMARI SKEWERS",
-   "prix": null
-  },
-  {
-   "nom": "JAMBON FUMÉ P'TIT CAPRICE LAFLEUR",
-   "prix": 11.99
-  },
-  {
-   "nom": "PORTIONS DE POULET PANÉES STYLE PUB JANES | JANES PUB FROZEN STYLE BREADED CHICKEN PORTIONS",
-   "prix": 13.99
-  },
-  {
-   "nom": "GÂTEAU AUX FRUITS",
-   "prix": 16.99
-  },
-  {
-   "nom": "CUISSES DE CANARD CONFITES PLAISIRS GASTRONOMIQUES | PLAISIRS GASTRONOMIQUES DUCK LEGS CONFIT",
-   "prix": 18.99
-  },
-  {
-   "nom": "AILES DE POULET BENNY & CO. | BENNY & CO. FROZEN CHICKEN WINGS",
-   "prix": 13.99
-  },
-  {
-   "nom": "MÉLANGE DE GOBERGE À SAVEUR DE CRABE OU DE HOMARD CLOVER LEAF | CLOVER LEAF CRAB OR LOBSTER FLAVOURED POLLOCK BLEND",
-   "prix": 4.49
-  },
-  {
-   "nom": "FROMAGE OKA RACLETTE | OKA RACLETTE CHEESE",
-   "prix": 3.49
-  },
-  {
-   "nom": "PLATEAU DÉGUSTATION FUMOIR | SMOKEHOUSE TASTING PLATTER",
-   "prix": 18.99
-  },
-  {
-   "nom": "VINAIGRETTE CASA GRECQUE, BÂTON ROUGE | CASA GRECQUE, BÂTON ROUGE SALAD DRESSING",
-   "prix": 4.99
-  },
-  {
-   "nom": "PÂTÉ AU SAUMON MARCHÉ DE POISSON | MARCHÉ DE POISSON SALMON PIE",
-   "prix": 14.99
-  },
-  {
-   "nom": "RIZ INSTANTANÉ MINUTE RICE | MINUTE RICE INSTANT RICE",
-   "prix": 2.79
-  },
-  {
-   "nom": "POITRINE DE DINDE RÔTIE IRRÉSISTIBLEARTISAN | IRRÉSISTIBLE ARTISAN TURKEY BREAST ROAST",
-   "prix": 4.49
-  },
-  {
-   "nom": "BOISSON MINUTE MAID",
-   "prix": 4.49
-  },
-  {
-   "nom": "GAUFRES EGGO KELLOGG'S | KELLOGG'S EGGO WAFFLES",
-   "prix": 3.99
-  },
-  {
-   "nom": "FROMAGE LE CHEMIN DU BRÛLÉ LA STATION DE COMPTON",
-   "prix": 11.49
-  },
-  {
-   "nom": "FRUITS IRRESISTIBLE | INDISPONIBLE FRUITS",
-   "prix": 15.0
-  },
-  {
-   "nom": "DÎNER IRRESISTIBLE | IRRÉSISTBLE FROZEN DINNER",
-   "prix": 10.0
-  },
-  {
-   "nom": "PÂTÉ DE CAMPAGNE OU DE FOIE LA BELLE BRETAGNE | LA BELLE BRETAGNE COUNTRY STYLE OR LIVER PÂTÉ",
-   "prix": 7.0
-  },
-  {
-   "nom": "CRÈME FOUETTÉE VÉRITABLE IRRESISTIBLE | IRRÉSISTIBLE REAL WHIPPED CREAM",
-   "prix": 4.99
-  },
-  {
-   "nom": "TARTINADE ORIGINALE LACTANTIA | LACTANTIA ORIGINAL SPREAD",
-   "prix": 2.99
-  },
-  {
-   "nom": "BEURRE D'ARACHIDE JIF | JIF PEANUT BUTTER",
-   "prix": 6.99
-  },
-  {
-   "nom": "BARRES VAL NATURE | VAL NATURE BARS",
-   "prix": 3.49
-  },
-  {
-   "nom": "COQUILLES TACOS OLD EL PASO | OLD EL PASO TACO SHELLS",
-   "prix": 2.99
-  },
-  {
-   "nom": "BOISSON GAZEUSE RAP SODA | RAP SODA SOFT DRINK",
-   "prix": 2.0
-  },
-  {
-   "nom": "FROMAGE LA VACHE QUI RIT | THE LAUGHING COW CHEESE",
-   "prix": 8.99
-  },
-  {
-   "nom": "LA FRAICHEUR DU QUEBEC",
-   "prix": null
-  },
-  {
-   "nom": "RAISINS COTTON CANDY VERTS SANS PÉPINS | SEEDLESS GREEN COTTON CANDY GRAPES",
-   "prix": 4.99
-  },
-  {
-   "nom": "CAPSULES DE CAFÉ TASSIMO | TASSIMO COFFEE DISCS",
-   "prix": 8.99
-  },
-  {
-   "nom": "POITRINE DE POULET MARINÉE IRRÉSISTIBLE | IRRÉSISTIBLE MARINATED CHICKEN BREAST",
-   "prix": 5.49
-  },
-  {
-   "nom": "POIRES BARTLETT | PEARS",
-   "prix": 2.48
-  },
-  {
-   "nom": "GROS ANANAS TROPICAL GOLD | TROPICAL GOLD LARGE PINEAPPLE ANANAS DÉCORTIQUÉ | CORED PINEAPPLE",
-   "prix": 4.99
-  },
-  {
-   "nom": "POINSETTIA ROUGE | RED POINSETTIA",
-   "prix": 29.99
-  },
-  {
-   "nom": "CHOU NAPPA | NAPPA CABBAGE",
-   "prix": 1.99
-  },
-  {
-   "nom": "RÔTI FRANÇAIS | FRENCH STYLE ROAST",
-   "prix": 11.99
-  },
-  {
-   "nom": "POITRINES DE POULET DÉSOSSÉES MIEUX-ÊTRE NATURALIA| LIFE SMART NATURALIA BONELESS CHICKEN BREASTS",
-   "prix": 10.99
-  },
-  {
-   "nom": "PLAISIRS GASTRONOMIQUES PEANUT CHICKEN | PLAISIRS GASTRONOMIQUES PEANUT CHICKEN",
-   "prix": 9.99
-  },
-  {
-   "nom": "FILETS DE TURBOT | TURBOT FILLETS",
-   "prix": 18.99
-  },
-  {
-   "nom": "CHAUSSONS | TURNOVERS",
-   "prix": 4.49
-  },
-  {
-   "nom": "SAUCE À LA VIANDE | MEAT SAUCE",
-   "prix": 9.99
-  },
-  {
-   "nom": "BAGUETTE FRANÇAISE | FRENCH BAGUETTE",
-   "prix": 2.49
-  },
-  {
-   "nom": "KETCHUP AUX TOMATES HEINZ | HEINZ TOMATO KETCHUP",
-   "prix": 4.97
-  },
-  {
-   "nom": "MELON MIEL | HONEYDEW MELON",
-   "prix": 5.99
-  },
-  {
-   "nom": "KEBBE À LA VIANDE AVEC SAUCE À L'AIL | MEAT KEBBE",
-   "prix": 7.49
-  },
-  {
-   "nom": "BIÈRE LABATT BUDWEISER, MOLSON, COORS LIGHT, SLEEMAN CLEAR 2.0 | BEER",
-   "prix": 36.74
-  },
-  {
-   "nom": "ARBRE DE NOËL DE ROMARIN | ROSEMARY CHRISTMAS TREE",
-   "prix": 19.99
-  },
-  {
-   "nom": "BISCUITS PATTES D'OURS DARE",
-   "prix": 2.49
-  },
-  {
-   "nom": "CÉLERI | CELERY",
-   "prix": 3.77
-  },
-  {
-   "nom": "BROCOLI BIOLOGIQUE | ORGANIC BROCCOLI",
-   "prix": 3.99
-  },
-  {
-   "nom": "PÂTES ALIMENTAIRES PRIMO | PRIMO PASTA",
-   "prix": 2.49
-  },
-  {
-   "nom": "PIZZA CROÛTE MINCE RISTORANTE | RISTORANTE THIN CRUST PIZZA",
-   "prix": 4.99
-  },
-  {
-   "nom": "HORS-D'OEUVRE IRRÉSISTIBLE OU SELECTION | IRRÉSISTIBLE OR SELECTION FROZEN APPETIZERS",
-   "prix": null
-  },
-  {
-   "nom": "FRAISES DE SERRE | HOTHOUSE STRAWBERRIES",
-   "prix": 5.99
-  },
-  {
-   "nom": "POIS SUCRÉS OU POIS MANGE-TOUT | SUGAR SNAP PEAS OR SNOW PEAS",
-   "prix": 4.99
-  },
-  {
-   "nom": "COURGETTES | ZUCCHINI SQUASHES",
-   "prix": 2.99
-  },
-  {
-   "nom": "PILONS DE POULET FRAIS | FRESH CHICKEN DRUMSTICKS",
-   "prix": 3.99
-  },
-  {
-   "nom": "BURGER LA BELLE & LA BOEUF",
-   "prix": 15.99
-  },
-  {
-   "nom": "SOUPE WON TON WONG WING | WONG WING FROZEN WON",
-   "prix": 4.99
-  },
-  {
-   "nom": "CHAMPIGNONS BLANCS TRANCHÉS OU CAFÉS ENTIERS MIEUX-ÊTRE BIOLOGIQUE | LIFE SMART ORGANIC SLICED WHITE OR WHOLE CREMINI MUSHROOMS",
-   "prix": 2.99
-  },
-  {
-   "nom": "PLATEAU DE FRUITS OU DE LÉGUMES | FRUITS OR VEGETABLES PLATTER",
-   "prix": 14.99
-  },
-  {
-   "nom": "ARILLES DE GRENADE FRAIS | FRESH POMEGRANATE ARILS",
-   "prix": 4.99
-  },
-  {
-   "nom": "TOMATES ROGUES EN GRAPPE | STEMMED RED TOMATOES",
-   "prix": 2.99
-  },
-  {
-   "nom": "OS À SOUPE DE BOEUF | BEEF BONES",
-   "prix": 4.49
-  },
-  {
-   "nom": "PORTIONS DE POISSON PANÉES HIGH LINER | HIGH LINER BREADED FISH PORTIONS",
-   "prix": 10.99
-  },
-  {
-   "nom": "CROQUETTES DE SAUMON PANÉES",
-   "prix": 8.99
-  },
-  {
-   "nom": "PATATES DOUCES BIOLOGIQUES | ORGANIC SWEET POTATOES",
-   "prix": 7.99
-  },
-  {
-   "nom": "POULET SAUCE AU FROMAGE BOURSIN PLAISIRS GASTRONOMIQUES | PLAISIRS GASTRONOMIQUES CHICKEN WITH BOURSIN CHEESE SAUCE",
-   "prix": 11.99
-  },
-  {
-   "nom": "DUO DE FROMAGE À RACLETTE IRRÉSISTIBLE | IRRÉSISTIBLE RACLETTE CHEESE",
-   "prix": 12.99
-  },
-  {
-   "nom": "GRATUIT PEPPERONI SÉCHÉ TRANCHÉ MIKES | MIKES DRY CURED SLICED PEPPERONI",
-   "prix": null
-  },
-  {
-   "nom": "TARTARE DE SAUMON LA CAGE | LA CAGE SALMON TARTARE",
-   "prix": 13.99
-  },
-  {
-   "nom": "ÉMINCÉ DE JAMBON TOUR EIFFEL | TOUR EIFFEL SHAVED HAM",
-   "prix": 7.49
-  },
-  {
-   "nom": "ROULEAU AU FROMAGE | CHEESE ROLL",
-   "prix": 7.99
-  },
-  {
-   "nom": "MOULES BLEUES FRAÎCHES CANADIAN COVE | CANADIAN COVE FRESH BLUE MUSSELS",
-   "prix": 6.99
-  },
-  {
-   "nom": "PÂTÉ AU POULET 5\" | 5\" CHICKEN PIE",
-   "prix": 11.0
-  },
-  {
-   "nom": "QUEUES DE LANGOUSTINES PAPILLON AQUA GEMS",
-   "prix": 22.99
-  },
-  {
-   "nom": "PÂTES FRAÎCHES FARCIES OLIVIERI",
-   "prix": 9.99
-  },
-  {
-   "nom": "CURRY VERT AU POISSON IRRÉSISTIBLE | IRRÉSISTIBLE FISH GREEN CURRY, 320 G",
-   "prix": 12.0
-  },
-  {
-   "nom": "SAUCE AUX FRUITS DE MER PÊCHERIE MANICOUAGAN | MANICOUAGAN FISHERIES SEAFOOD SAUCE",
-   "prix": 10.99
-  },
-  {
-   "nom": "CHAIR DE HOMARD CUITE ÉMINCÉE",
-   "prix": 5.99
-  },
-  {
-   "nom": "NETTOYANT TOUT USAGE HERTEL | HERTEL ALL PURPOSE CLEANER",
-   "prix": 3.49
-  },
-  {
-   "nom": "FILET DE TRUITE ARC-EN-CIEL BOBINES | BOBINES RAINBOW TROUT FILLET",
-   "prix": 15.99
-  },
-  {
-   "nom": "BAGELS IRRÉSISTIBLE | IRRÉSISTIBLE BAGELS",
-   "prix": 5.99
-  },
-  {
-   "nom": "POUDRE POUR GELÉE JELL‑O",
-   "prix": 1.25
-  },
-  {
-   "nom": "SEMOULE DE MAÏS MASECA | MASECA CORN MEAL",
-   "prix": 10.99
-  },
-  {
-   "nom": "SAUCE INDIENNE PATAK'S, COUSCOUS TIPIAK",
-   "prix": 4.79
-  },
-  {
-   "nom": "BOISSON DE SOYA BIOLOGIQUE NATUR‑A | NATUR-A ORGANIC SOYA DRINK",
-   "prix": 2.99
-  },
-  {
-   "nom": "FROMAGE RACLETTE LA STATION DE COMPTON | RACLETTE LA STATION DE COMPTON CHEESE",
-   "prix": 13.49
-  },
-  {
-   "nom": "FROMAGE GOUDA MONSIEUR GUSTAV | MONSIEUR GUSTAV GOUDA CHEESE",
-   "prix": 4.99
-  },
-  {
-   "nom": "PÂTE FEUILLETÉE SELECTION | SELECTION PUFF PASTRY",
-   "prix": 3.49
-  },
-  {
-   "nom": "SALAMI DE GÊNES IRRÉSISTIBLE | IRRÉSISTIBLE GENOA SALAMI",
-   "prix": 6.49
-  },
-  {
-   "nom": "FORMAT ECONO",
-   "prix": null
-  },
-  {
-   "nom": "LA FRAICHEUR EN ABONDANCE",
-   "prix": null
-  },
-  {
-   "nom": "CREVETTES SAUVAGES D'ARGENTINE IRRÉSISTIBLE | IRRÉSISTIBLE ARGENTINIAN WILD SHRIMP",
-   "prix": 8.99
-  },
-  {
-   "nom": "COEURS DE LAITUE ROMAINE | ROMAINE HEARTS",
-   "prix": 2.99
-  },
-  {
-   "nom": "FROMAGE RÂPÉ SELECTION | SELECTION SHREDDED CHEESE",
-   "prix": 5.99
-  },
-  {
-   "nom": "LAIT DE COCO HAIKU | HAIKU COCONUT MILK",
-   "prix": 2.99
-  },
-  {
-   "nom": "MINI-ÉCLAIRS | MINI ECLAIRS",
-   "prix": 10.99
-  },
-  {
-   "nom": "SELECTION INSTANT NOODLE SOUP | SOUPE AUX NOUILLES INSTANTANÉES SELECTION",
-   "prix": 1.0
   },
   {
    "nom": "SIROP D'ÉRABLE IRRÉSISTIBLE | IRRÉSISTIBLE MAPLE SYRUP",
    "prix": 9.99
   },
   {
-   "nom": "SOUPE WONTON | WONTON SOUP",
-   "prix": 4.99
-  },
-  {
-   "nom": "FROMAGE À LA CRÈME LACTANTIA | LACTANTIA CREAM CHEESE",
-   "prix": 3.49
-  },
-  {
-   "nom": "REPAS MUCHO BURRITO | MUCHO BURRITO FROZEN MEAL",
-   "prix": 5.99
-  },
-  {
-   "nom": "SAUCE TABASCO | TABASCO SAUCE",
-   "prix": 2.99
-  },
-  {
-   "nom": "EAU DE SOURCE GAZÉIFIÉE IRRÉSISTIBLE | IRRÉSISTIBLE CARBONATED SPRING WATER",
-   "prix": 1.0
-  },
-  {
-   "nom": "LAIT FRAPPÉ BEATRICE BFIT | BEATRICE BFIT",
-   "prix": 3.79
-  },
-  {
-   "nom": "EAU DE SOURCE NATURELLE SELECTION | SELECTION NATURAL SPRING WATER",
-   "prix": 1.79
-  },
-  {
-   "nom": "AGENT DE RINÇAGE JET‑DRY FINISH | FINISH JET-DRY",
-   "prix": 11.99
-  },
-  {
-   "nom": "OLIVES IRRÉSISTIBLE | IRRÉSISTIBLE OLIVES",
-   "prix": 3.99
-  },
-  {
-   "nom": "CHOCOLAT POUR CUISSON HERSHEY'S | HERSHEY'S CHIPITS CHOCOLATE CHIPS",
-   "prix": 5.99
-  },
-  {
-   "nom": "ON EST DUS POUR UNE FONDUE OU UNE RACLETTE",
+   "nom": "BOUCHÉES DE POULET MIEL ÉPICÉE ET BACON",
    "prix": null
   },
   {
-   "nom": "LASAGNE À LA VIANDE TOMASSO | TOMASSO FROZEN MEAT LASAGNA",
-   "prix": 20.0
-  },
-  {
-   "nom": "PAPIER HYGIÉNIQUE SELECTION | SELECTION BATHROOM TISSUE",
-   "prix": 17.99
-  },
-  {
-   "nom": "COCA-COLA EN CANNETTES | COCA-COLA® CANS",
-   "prix": 17.0
-  },
-  {
-   "nom": "PEPSI, COKE SOFT DRINK",
-   "prix": 3.0
-  },
-  {
-   "nom": "JUS RÉFRIGÉRÉ TROPICANA | TROPICANA REFRIGERATED JUICE",
-   "prix": 2.0
-  },
-  {
-   "nom": "PÂTES ALIMENTAIRES STEFANO FAITA | STEFANO FAITA PASTA",
-   "prix": 3.0
-  },
-  {
-   "nom": "CHOCOLAT TOBLERONE | TOBLERONE CHOCOLATE",
-   "prix": 12.99
-  },
-  {
-   "nom": "GARNITURE FOUETTÉE COOL WHIP | COOL WHIP WHIPPED TOPPING",
-   "prix": 6.49
-  },
-  {
-   "nom": "BARRES DE CÉRÉALES KIND | KIND CEREAL BARS",
-   "prix": 4.0
-  },
-  {
-   "nom": "MAÏS SOUFFLÉ IMPÉRIAL | IMPÉRIAL POPCORN",
-   "prix": 4.0
-  },
-  {
-   "nom": "LES BOISSONS FRUITOPIA ET THÉS GLACÉS FUZE",
-   "prix": 3.99
-  },
-  {
-   "nom": "LES BOISSONS MINUTE MAID EN BOUTEILLE DE 1,54 L",
-   "prix": 3.99
-  },
-  {
-   "nom": "CHOCOLAT SWISS CLASSIC LINDT | LINDT SWISS CLASSIC CHOCOLATE",
-   "prix": 4.49
-  },
-  {
-   "nom": "CAFÉ INSTANTANÉ NESCAFÉ",
-   "prix": 6.44
-  },
-  {
-   "nom": "KIWIS JAUNES SUCRÉS SUNGOLD | SUNGOLD SWEET YELLOW KIWIS",
-   "prix": 3.99
-  },
-  {
-   "nom": "BISCUITS CHRISTIE OREO | OREO COOKIES",
-   "prix": 5.99
-  },
-  {
-   "nom": "PAIN CAMPAGNOLO ST‑MÉTHODE | ST-MÉTHODE CAMPAGNOLO LOAF BREAD",
-   "prix": null
-  },
-  {
-   "nom": "FRIANDISES GLACÉES DRUMSTICK | DRUMSTICK FROZEN TREATS",
-   "prix": 5.99
-  },
-  {
-   "nom": "AUBERGINES | EGGPLANTS",
-   "prix": 2.99
-  },
-  {
-   "nom": "CHARCUTERIES FANTINO & MONDELLO | FANTINO & MONDELLO DELI COLD CUTS",
-   "prix": 7.99
-  },
-  {
-   "nom": "OIGNONS VERTS | GREEN ONIONS",
-   "prix": 0.79
-  },
-  {
-   "nom": "MINI KALANCHOE PÈRE NOËL JOVIAL | JOLLY SANTA MINI KALANCHOE",
-   "prix": 8.99
-  },
-  {
-   "nom": "TEMPEHINE | TEMPEHINE",
-   "prix": 4.99
-  },
-  {
-   "nom": "GARTINURE DE VIANDE FUMÉE NICKELS | NICKELS SMOKED MEAT TOPPING",
-   "prix": 9.99
-  },
-  {
-   "nom": "FILETS DE SÉBASTE LA GASPÉSIENNE | LA GASPÉSIENNE REDFISH FILLETS",
-   "prix": 9.99
-  },
-  {
-   "nom": "CROISSANTS 100 % BEURRE | 100% BUTTER CROISSANTS",
-   "prix": 5.99
-  },
-  {
-   "nom": "SOUS-MARIN PIZZA | PIZZA SUBMARINES",
-   "prix": 14.99
-  },
-  {
-   "nom": "BARRES GLACÉES LA CRÉMEUSE IRRÉSISTIBLE | IRRÉSISTIBLE THE CREAMIEST FROZEN BARS",
-   "prix": 10.59
-  },
-  {
-   "nom": "AMANDES OU FRUITS ENROBÉS DE CHOCOLAT IRRÉSISTIBLE | IRRÉSISTIBLE ALMONDS OR FRUITS COATED CHOCOLATE",
-   "prix": 6.49
-  },
-  {
-   "nom": "LACTANTIA LAIT PURFILTRE",
-   "prix": 4.99
-  },
-  {
-   "nom": "PÂTE À TARTE FRANÇOIS HUBERT OU CHEF DUMAS | FRANÇOIS HUBERT OR CHEF DUMAS",
-   "prix": 3.99
-  },
-  {
-   "nom": "GRUAU QUAKER | QUAKER OATMEAL",
-   "prix": 2.99
-  },
-  {
-   "nom": "TOFU UNISOYA | UNISOYA TOFU",
-   "prix": 2.44
-  },
-  {
-   "nom": "YOGOURT YOPLAIT SOURCE | YOPLAIT SOURCE YOGURT",
-   "prix": 3.49
-  },
-  {
-   "nom": "PRODUIT LAITIER SANS LACTOSE NATREL, LACTANTIA | NATREL, LACTANTIA LACTOSE FREE DAIRY PRODUCT",
-   "prix": 5.99
-  },
-  {
-   "nom": "FROMAGE SELECTION | SELECTION CHEESE",
-   "prix": 3.99
-  },
-  {
-   "nom": "GÂTEAU AU FROMAGE | CHEESECAKE",
-   "prix": 16.99
-  },
-  {
-   "nom": "SAUMON ATLANTIQUE FUMÉ IRRÉSISTIBLE | IRRÉSISTIBLE SMOKED ATLANTIQUE SALMON",
-   "prix": 9.99
-  },
-  {
-   "nom": "JUS RÉFRIGÉRÉ FRAPPÉ IRRÉSISTIBLE | IRRESISTIBLE SMOOTHIE REFRIGERATED JUICE",
-   "prix": 4.49
-  },
-  {
-   "nom": "BROCOLI | BROCOLI",
-   "prix": 3.99
-  },
-  {
-   "nom": "FRAMBOISES OU MÛRESMÛRES | RASPBERRIES OR BLACKBERRIES",
-   "prix": 3.99
-  },
-  {
-   "nom": "CITRON | LEMON",
-   "prix": 0.99
-  },
-  {
-   "nom": "PLATEAU D'ARACHIDES OU DE NOIX IRRÉSISTIBLE | IRRÉSISTIBLE PEANUTS OR NUTS TRAY",
-   "prix": 8.99
-  },
-  {
-   "nom": "POMMES DE TERRE | POTATOES",
-   "prix": 4.98
-  },
-  {
-   "nom": "POIREAUX | LEEKS",
-   "prix": 4.99
-  },
-  {
-   "nom": "LAITUE DUO GEN V | GEN V DUO LETTUCE",
-   "prix": 3.99
-  },
-  {
-   "nom": "GINGEMBRE FRAIS | FRESH GINGER",
-   "prix": 2.69
-  },
-  {
-   "nom": "TOMATES EN GRAPPE BIOLOGIQUES | ORGANIC STEMMED TOMATOES",
-   "prix": 3.99
-  },
-  {
-   "nom": "GERMES DE HARICOT | BEAN SPROUTS",
-   "prix": 2.69
-  },
-  {
-   "nom": "MÛRES OU FRAMBOISES BIOLOGIQUES | ORGANIC BLACKBERRIES OR RASPBERRIES",
-   "prix": 4.99
-  },
-  {
-   "nom": "VÉGÉTAL GUSTA | PLANT-BASED GUSTA",
-   "prix": 4.99
-  },
-  {
-   "nom": "VIANDE FRAÎCHE À FONDUE",
-   "prix": 9.99
-  },
-  {
-   "nom": "CÔTELETTES D'AGNEAU FAMILLE FONTAINE ORIGINES",
-   "prix": 19.99
-  },
-  {
-   "nom": "RÔTI DE CÔTES CROISÉES DÉSOSSÉ | BONELESS CROSS RIB ROAST",
-   "prix": 11.99
-  },
-  {
-   "nom": "CÔTES DE DOS DE PORC FRAIS | FRESH PORK BACK RIBS",
-   "prix": 6.99
-  },
-  {
-   "nom": "CÔTES DE DOS DE PORC CUITES LA CAGE | LA CAGE COOKED PORK BACK RIBS",
-   "prix": 18.99
-  },
-  {
-   "nom": "SAUCISSES FUMÉES HYGRADE | HYGRADE WIENERS",
-   "prix": 5.99
-  },
-  {
-   "nom": "LA FERNANDIÈRE SAUSAGES COMBO | VF-46",
-   "prix": 11.99
-  },
-  {
-   "nom": "ROULÉS DE PORC EN SAUMURE GASPÉSIEN | GASPÉSIEN SWEET PICKLED",
-   "prix": 7.99
-  },
-  {
-   "nom": "FILET DE PORC NAGANO | NAGANO PORK TENDERLOIN",
-   "prix": 10.99
-  },
-  {
-   "nom": "POKÉ IRRÉSISTIBLE | IRRÉSISTIBLE POKE",
-   "prix": 22.99
-  },
-  {
-   "nom": "THON OU SAUMON EN CUBES AKI SUSHI SOIRÉE | AKI SUSHI NIGHT TUNA OR SALMON IN CUBES",
-   "prix": 10.99
-  },
-  {
-   "nom": "TARTARE DE SAUMON OU DE THON GRIZZLY",
-   "prix": 11.99
-  },
-  {
-   "nom": "COQUILLE AUX FRUITS DE MER DELUXE | DELUXE SEAFOOD SHELL",
-   "prix": 9.99
-  },
-  {
-   "nom": "PÉPITES DE SAUMON FUMÉ ARTISANAL | ARTISANAL SMOKED SALMON NUGGETS",
-   "prix": 6.49
-  },
-  {
-   "nom": "CREVETTES BLANCHES DU PACIFIQUE | FROZEN PACIFIC WHITE SHRIMP",
-   "prix": 3.49
-  },
-  {
-   "nom": "GÂTEAU TIRAMISU",
-   "prix": 9.99
-  },
-  {
-   "nom": "PAIN BRIOCHE TRANCHÉ IRRÉSISTIBLE | IRRÉSISTIBLE SLICED BRIOCHE BREAD",
-   "prix": 4.79
-  },
-  {
-   "nom": "BÛCHE | LOG",
-   "prix": 18.99
-  },
-  {
-   "nom": "PAIN TRANCHÉ PREMIÈRE MOISSON",
-   "prix": 4.99
-  },
-  {
-   "nom": "PORTIONS GÂTEAU IRRÉSISTIBLE | IRRÉSISTIBLE CAKE",
-   "prix": 16.99
-  },
-  {
-   "nom": "JAMBON BLANC ALPINA | ALPINA WHITE HAM",
-   "prix": 4.19
-  },
-  {
-   "nom": "FROMAGE OKA | OKA CHEESE",
-   "prix": 3.49
-  },
-  {
-   "nom": "SOUPE IRRÉSISTIBLE | IRRÉSISTIBLE SOUP",
-   "prix": 6.49
-  },
-  {
-   "nom": "FROMAGE PARMIGIANO REGGIANO IRRÉSISTIBLE",
-   "prix": 12.99
-  },
-  {
-   "nom": "CRETON NOREL | NOREL CRETONS",
-   "prix": 6.99
-  },
-  {
-   "nom": "FROMAGE ALFRED LE FERMIER LA STATION DE COMPTON | LA STATION DE COMPTON ALFRED LE FERMIER CHEESE",
-   "prix": 11.99
-  },
-  {
-   "nom": "ASSIETTE DE RAGOÛT DE BOULETTES | MEATBALL STEW PLATE",
-   "prix": 2.09
-  },
-  {
-   "nom": "SIMILI POULET GASPÉSIEN | GASPÉSIEN MOCK CHICKEN",
-   "prix": 1.99
-  },
-  {
-   "nom": "PIZZAS LAHMAJOUN",
-   "prix": 3.49
-  },
-  {
-   "nom": "KEBBE VÉGÉTARIEN AVEC HUMMUS",
-   "prix": 7.49
-  },
-  {
-   "nom": "FOCACCIA",
-   "prix": 7.99
-  },
-  {
-   "nom": "LÉGUMES À FONDUE OU À RACLETTE | VEGETABLES FOR FONDUE OR RACLETTE",
-   "prix": 4.99
-  },
-  {
-   "nom": "SAUCISSES CUITES METRO SUISSE | METRO SWISS COOKED SAUSAGES",
-   "prix": 11.99
-  },
-  {
-   "nom": "VIANDE POUR FONDUE SELECTION | SELECTION FROZEN MEAT FOR FONDUE",
-   "prix": 7.49
-  },
-  {
-   "nom": "PROSCIUTTO IRRÉSISTIBLE | IRRÉSISTIBLE PROSCIUTTO",
-   "prix": 11.99
-  },
-  {
-   "nom": "POMMES DE TERRE PARISIENNES",
-   "prix": 5.99
-  },
-  {
-   "nom": "BROCOLI | BROCCOLI",
-   "prix": 3.99
-  },
-  {
-   "nom": "CHAMPIGNON BLANC BIOLOGIQUE MIEUX-ÊTRE | LIFE SMART WHITE ORGANIC MUSHROOM",
-   "prix": 5.0
-  },
-  {
-   "nom": "FONDUE AU FROMAGE SUISSE IRRÉSISTIBLE | IRRÉSISTIBLE SWISS CHEESE FONDUE",
-   "prix": 11.99
-  },
-  {
-   "nom": "OIGNONS SELECTION | SELECTION ONION",
-   "prix": 2.99
-  },
-  {
-   "nom": "PÉTONCLES DE BAIE IRRESISTIBLE | IRRÉSISTIBLE BAY SCALLOPS",
-   "prix": 8.99
-  },
-  {
-   "nom": "VIANDE À FONDUE CANABEC, LA MAISON DU GIBIER | CANABEC, LA MAISON DU GIBIER FROZEN FONDUE MEAT",
-   "prix": 12.99
-  },
-  {
-   "nom": "BOUILLON À FONDUE CANTON | CANTON FONDUE BROTH",
-   "prix": 4.99
-  },
-  {
-   "nom": "POMMES DE TERRE SELECTION | SELECTION POTATOES",
-   "prix": 1.99
-  },
-  {
-   "nom": "YOGOURT À BOIRE IÖGO NANÖ | IÖGO NANÖ DRINKABLE YOGURT",
-   "prix": 14.29
-  },
-  {
-   "nom": "PÂTÉ AUX TROIS VIANDES STYLE MAISON IRRÉSISTIBLE | IRRÉSISTIBLE FROZEN HOMESTYLE THREE- MEAT PIE",
-   "prix": 16.0
-  },
-  {
-   "nom": "SELECTION SAUCISSES À DÉJEUNER | SELECTION FROZEN BREAKFAST SAUSAGES",
-   "prix": 12.99
-  },
-  {
-   "nom": "BÂTONNETS DE FROMAGE BLACK DIAMOND | BLACK DIAMOND CHEESE STICKS",
-   "prix": 19.99
-  },
-  {
-   "nom": "SAUCE À FONDUE CANTON | CANTON FONDUE SAUCE",
-   "prix": 7.0
-  },
-  {
-   "nom": "ARACHIDES SELECTION | SELECTION PEANUTS",
-   "prix": 4.99
-  },
-  {
-   "nom": "TISANES TWININGS | TWININGS HERBAL TEA",
-   "prix": 4.99
-  },
-  {
-   "nom": "RONDINES DE SAUCISSES À DÉJEUNER SCHNEIDERS | SCHNEIDERS FROZEN BREAKFAST ROUNDS",
-   "prix": 7.99
-  },
-  {
-   "nom": "ROCHERS AUX PACANES IRRÉSISTIBLE | IRRÉSISTIBLE PECAN CLUSTERS",
-   "prix": 8.49
-  },
-  {
-   "nom": "TORTILLAS POM | POM TORTILLAS",
-   "prix": 5.99
-  },
-  {
-   "nom": "BISCUITS IRRÉSISTIBLE | IRRÉSISTIBLE COOKIES",
-   "prix": 9.99
-  },
-  {
-   "nom": "SAINDOUX TENDERFLAKE | TENDERFLAKE PURE LARD",
-   "prix": 5.29
-  },
-  {
-   "nom": "GALETTES POUR ROULEAUX DE PRINTEMPS BLUE DRAGON | BLUE DRAGON SPRING ROLL WRAPPERS",
-   "prix": 3.79
-  },
-  {
-   "nom": "POMMES DE TERRE CAVENDISH | CAVENDISH FROZEN POTATOES",
-   "prix": 3.99
-  },
-  {
-   "nom": "BISCUITS BELGES IRRÉSISTIBLE | IRRÉSISTIBLE BELGIAN COOKIES",
-   "prix": 5.99
-  },
-  {
-   "nom": "EAU DE SOURCE GAZÉIFIÉE MAISON PERRIER | MAISON PERRIER CARBONATED SPRING WATER",
-   "prix": 7.99
-  },
-  {
-   "nom": "MÉLANGE À BISCUITS ISABELLE HUOT | ISABELLE HUOT COOKIE MIX",
-   "prix": 5.49
-  },
-  {
-   "nom": "BOISSON SPORTIVE GATORADE | GATORADE SPORT DRINK",
-   "prix": 7.49
-  },
-  {
-   "nom": "CÉRÉALES POST, ALPEN",
-   "prix": 5.49
-  },
-  {
-   "nom": "THON PÂLE LISTAO CLOVER LEAF | CLOVER LEAF SKIPJACK LIGHT TUNA",
-   "prix": 2.29
-  },
-  {
-   "nom": "KÉFIR LIBERTÉ | LIBERTÉ KEFIR",
-   "prix": 5.99
-  },
-  {
-   "nom": "AMUSE-GUEULE ROLD GOLD | ROLD GOLD SNACKS",
-   "prix": 8.5
-  },
-  {
-   "nom": "YOGOURT SILK | SILK YOGURT",
-   "prix": 5.99
-  },
-  {
-   "nom": "CAFÉ GLACÉ STARBUCKS | STARBUCKS ICED COFFEE",
-   "prix": 7.99
-  },
-  {
-   "nom": "FROMAGE EN TRANCHES CRACKER BARREL, P'TIT QUÉBEC | CRACKER BARREL, P'TIT QUÉBEC SLICED CHEESE",
-   "prix": 5.99
-  },
-  {
-   "nom": "PAIN À SANDWICH SELECTION | SELECTION SANDWICH BREAD",
-   "prix": null
-  },
-  {
-   "nom": "CONFITURE BONNE MAMAN | BONNE MAMAN JAM",
-   "prix": 7.49
-  },
-  {
-   "nom": "CRAQUELINS TOWN HOUSE KELLOGG'S | KELLOGG'S TOWN HOUSE CRACKERS",
-   "prix": 2.99
-  },
-  {
-   "nom": "TWIZZLERS HERSHEY'S | HERSHEY'S TWIZZLERS LICORICE",
-   "prix": 3.49
-  },
-  {
-   "nom": "AMUSE‑GUEULE CRISPERS CHRISTIE | CHRISTIE CRISPERS SNACKS",
-   "prix": 2.99
-  },
-  {
-   "nom": "ASSAISONNEMENT OLD EL PASO | OLD EL PASO SEASONING",
-   "prix": 1.49
-  },
-  {
-   "nom": "CROUSTILLES TORTILLA TAKIS",
-   "prix": 2.99
-  },
-  {
-   "nom": "CRÈME SURE SEALTEST | SEALTEST SOUR CREAM",
-   "prix": 3.99
-  },
-  {
-   "nom": "FÈVES AU LARD CLARK | CLARK PORK'N BEANS",
-   "prix": 2.29
-  },
-  {
-   "nom": "DÎNER MICHELINA'S | MICHELINA'S DINNER FROZEN",
-   "prix": 3.49
-  },
-  {
-   "nom": "CROUSTILLES TORTILLA QUE PASA | QUE PASA TORTILLA CHIPS",
-   "prix": 4.9
-  },
-  {
-   "nom": "SALSA HERDEZ | HERDEZ SALSA",
-   "prix": 4.29
-  },
-  {
-   "nom": "SALSA TOUNDRA | TOUNDRA SALSA",
-   "prix": 3.99
-  },
-  {
-   "nom": "PIMENTS MARINÉS UNICO | UNICO MARINATED PEPPERS",
-   "prix": 3.99
-  },
-  {
-   "nom": "PIMENTS SELECTION | SELECTION PEPPERS",
-   "prix": 2.49
-  },
-  {
-   "nom": "OLIVES UNICO | UNICO OLIVES",
-   "prix": 1.99
-  },
-  {
-   "nom": "PESTO IRRÉSISTIBLE | IRRÉSISTIBLE PESTO",
-   "prix": 4.49
-  },
-  {
-   "nom": "SOUPE PRÊTE-À-SERVIR TIM HORTONS | TIM HORTONS READY-TO-SERVE SOUP",
-   "prix": 4.0
-  },
-  {
-   "nom": "SAUCE PIQUANTE CHOLULA | CHOLULA HOT SAUCE",
-   "prix": 6.49
-  },
-  {
-   "nom": "SAUCE À PIZZA GATTUSO | GATTUSO PIZZA SAUCE",
-   "prix": 3.29
-  },
-  {
-   "nom": "DÎNER CRAVE | CRAVE FROZEN DINNER",
-   "prix": 5.79
-  },
-  {
-   "nom": "CAPSULES DE CAFÉ CAFFITALY | CAFFITALY COFFEE CAPSULES",
-   "prix": 5.99
-  },
-  {
-   "nom": "PIZZA IRRÉSISTIBLE ARTISAN | IRRÉSISTIBLE ARTISAN FROZEN PIZZA",
-   "prix": 6.99
-  },
-  {
-   "nom": "SODA POPPI | POPPI SODA",
-   "prix": 3.0
-  },
-  {
-   "nom": "AROMATISANT D'EAU MIO KOOL-AID | MIO WATER ENHANCER",
-   "prix": 4.99
-  },
-  {
-   "nom": "DÎNER BOYARDEE | BOYARDEE DINNER",
-   "prix": 3.0
-  },
-  {
-   "nom": "REPAS KRAFT DINNER | KRAFT DINNER MEAL",
-   "prix": 3.49
-  },
-  {
-   "nom": "BISCUITS MINI BIOLOGIQUES MADE GOOD | MADE GOOD ORGANIC MINI COOKIES",
-   "prix": 4.0
-  },
-  {
-   "nom": "PÂTE PHYLLO IRRÉSISTIBLE | IRRÉSISTIBLE PHYLLO PASTRY",
-   "prix": 3.0
-  },
-  {
-   "nom": "BISCUITS BISCOFF LOTUS | LOTUS BISCOFF COOKIES",
-   "prix": 3.99
-  },
-  {
-   "nom": "LÉGUMINEUSES PRIMO | PRIMO LEGUMES",
-   "prix": 2.0
-  },
-  {
-   "nom": "FAITES DURER LES FÊTES",
-   "prix": 14.99
-  },
-  {
-   "nom": "BASK, WALLAROO TRAIL",
-   "prix": null
-  },
-  {
-   "nom": "OIGNONS JAUNES | YELLOW ONIONS",
-   "prix": 0.99
-  },
-  {
-   "nom": "VEAU DE GRAIN HACHÉ MAIGRE | GRAIN-FED LEAN GROUND VEAL, ECONOMIC PACK",
-   "prix": 4.99
-  },
-  {
-   "nom": "CÉLÉBREZ LES FÊTES AVEC GLADE",
-   "prix": 8.99
-  },
-  {
-   "nom": "EAU DE SOURCE GAZÉIFIÉE IRRÉSISTIBLE | IRRESISTIBLE CARBONATED SPRING WATER",
-   "prix": 1.0
-  },
-  {
-   "nom": "1000 POINTS A L'ACHAT DE 10$ ET PLUS",
-   "prix": null
-  },
-  {
-   "nom": "PASSE DE LIVRAISON M 12 MOIS",
-   "prix": null
-  },
-  {
-   "nom": "PLATEAU DE MINI CANNOLIS, CORNETS ET MACARONS",
-   "prix": null
-  },
-  {
-   "nom": "PLATEAUX TRAITEUR SÉLECTIONNÉS",
-   "prix": null
-  },
-  {
-   "nom": "MEAT PIE STYLE MEATBALLS",
-   "prix": 2.39
-  },
-  {
-   "nom": "PLATEAU 3 FROMAGES",
-   "prix": null
-  },
-  {
-   "nom": "BRIE FONDANT SUCRÉ-SALÉ",
-   "prix": null
-  },
-  {
-   "nom": "PLATEAU DE BISCUITS",
-   "prix": null
-  },
-  {
-   "nom": "BOUCHÉES ADONIS",
-   "prix": 10.0
-  },
-  {
-   "nom": "PLATEAU DE MINI BISCUITS ET BROWNIES",
-   "prix": null
-  },
-  {
-   "nom": "FROMAGES LE POPULAIRE",
-   "prix": null
-  },
-  {
-   "nom": "GÂTEAUX ENTIERS VARIÉS",
-   "prix": 10.0
-  },
-  {
-   "nom": "PÂTÉS",
-   "prix": 24.0
-  },
-  {
-   "nom": "TOURTIÈRE ST-JEAN TRADITIONNELLE",
-   "prix": 1.69
-  },
-  {
-   "nom": "JUS D'ORANGE RÉFRIGÉRÉ IRRÉSISTIBLE | IRRÉSISTIBLE ORANGE JUICE",
-   "prix": 4.99
-  },
-  {
-   "nom": "IRRESISTIBLE PROSCIUTTO SUEDÉ",
-   "prix": 18.0
-  },
-  {
-   "nom": "FROMAGES FIN ET CHARCUTERIES | FINE CHEESES AND COLD CUTS",
-   "prix": 18.0
-  },
-  {
-   "nom": "PÂTÉS | PIE",
-   "prix": 24.0
-  },
-  {
-   "nom": "cliquez ici",
-   "prix": null
-  },
-  {
-   "nom": "PÂTÉ AU SAUMON",
-   "prix": 24.0
-  },
-  {
-   "nom": "CAFÉ MOULU IRRESISTIBLE",
-   "prix": 19.99
-  },
-  {
-   "nom": "LES BOÎTES DE VIENNOISERIES",
-   "prix": 6.49
-  },
-  {
-   "nom": "SIROP D'ÉRABLE IRRÉSISTIBLE",
-   "prix": 9.99
-  },
-  {
-   "nom": "PLATEAU DE MINI-GÂTEAUX AU FROMAGE",
-   "prix": null
-  },
-  {
-   "nom": "BOUCHÉES PRÊTES-À-RÉCHAUFFER",
-   "prix": null
-  },
-  {
-   "nom": "PLATEAU DE CROIFFINS",
-   "prix": 8.0
-  },
-  {
-   "nom": "se sucrer le bec c'est encore meilleur",
-   "prix": null
-  },
-  {
-   "nom": "BÛCHE LIMONCELLO",
+   "nom": "BÛCHE FRAMBOISES- PISTACHES",
    "prix": 29.99
-  },
-  {
-   "nom": "LA FROMAGERIE",
-   "prix": 10.0
-  },
-  {
-   "nom": "TARTE | PIE",
-   "prix": 13.99
-  },
-  {
-   "nom": "JUS DE POMME PÉTILLANT IRRÉSISTIBLE",
-   "prix": 4.99
-  },
-  {
-   "nom": "TRIO DE SUCRE À LA CRÈME ET FUDGE | SUGAR CREAM AND FUDGE TRIO",
-   "prix": 11.49
   },
   {
    "nom": "GÂTEAUX MINI MOUSSE | MINI MOUSSE CAKES",
    "prix": 12.99
   },
   {
-   "nom": "IRRESISTIBLE ICE CREAM",
-   "prix": 5.44
+   "nom": "PLATEAUX TRAITEUR SÉLECTIONNÉS*",
+   "prix": null
   },
   {
-   "nom": "FEUILLETÉS CANNEBERGES ET BRIE",
+   "nom": "RÔTI DE FILET MIGNON DE BOEUF | BEEF TENDERLOIN ROAST",
    "prix": null
+  },
+  {
+   "nom": "TARTE PACANES | PIE",
+   "prix": 13.99
+  },
+  {
+   "nom": "livraison",
+   "prix": null
+  },
+  {
+   "nom": "jours pour moi",
+   "prix": null
+  },
+  {
+   "nom": "cliquez ici",
+   "prix": null
+  },
+  {
+   "nom": "viande",
+   "prix": null
+  },
+  {
+   "nom": "sucrer",
+   "prix": null
+  },
+  {
+   "nom": "JUS DE POMME PÉTILLANT IRRÉSISTIBLE",
+   "prix": 9.99
+  },
+  {
+   "nom": "CAFÉ MOULU IRRÉSISTIBLE | IRRÉSISTIBLE GROUND COFFEE",
+   "prix": 19.99
+  },
+  {
+   "nom": "TOURTIÈRE ST-JEAN TRADITIONNELLE | ST-JEAN MEAT PIE",
+   "prix": 1.69
+  },
+  {
+   "nom": "ROULEAUX IMPÉRIAUX AUX CREVETTES",
+   "prix": null
+  },
+  {
+   "nom": "SAUCISSES GOURMANDES",
+   "prix": null
+  },
+  {
+   "nom": "TRUFFES IRRESISTIBLE | IRRÉSISTIBLE TRUFFLES",
+   "prix": 4.99
+  },
+  {
+   "nom": "PÂTÉS | PIE",
+   "prix": 24.0
+  },
+  {
+   "nom": "JUS D'ORANGE RÉFRIGÉRÉ IRRÉSISTIBLE | IRRÉSISTIBLE ORANGE JUICE",
+   "prix": 4.99
+  },
+  {
+   "nom": "TARTINADE ST-DALFOUR | ST-DALFOUR SPREAD",
+   "prix": 6.99
+  },
+  {
+   "nom": "TORSADES, CROISSANTS, CHOCOLATINES, BRIOCHES, DOUCEUR FEUILLETÉE | TWISTS",
+   "prix": 6.49
+  },
+  {
+   "nom": "BOULETTES DE VIANDE TOURTIÈRE | FAÇON MEAT PIE STYLE MEATBALLS",
+   "prix": 2.39
+  },
+  {
+   "nom": "CRETONS | CRETON",
+   "prix": 2.19
+  },
+  {
+   "nom": "BÛCHE LIMONCELLO, BÛCHE PRALINÉE AU CAFÉ, BÛCHE TRIPLE CHOCOLAT",
+   "prix": 29.99
   },
   {
    "nom": "TRIO DE SALADES | SALAD TRIO",
    "prix": 10.49
   },
   {
-   "nom": "IRRESISTIBLE TEMPURA SHRIMP",
-   "prix": null
-  },
-  {
-   "nom": "PLATEAU DE PROFITEROLES IRRÉSISTIBLE",
-   "prix": null
+   "nom": "TRIO SUCRE À LA CRÈME ET FUDGE | SUGAR CREAM AND FUDGE TRIO",
+   "prix": 11.49
   },
   {
    "nom": "ASSORTIMENT FESTIF",
    "prix": null
   },
   {
-   "nom": "BÛCHE PRALINÉE AU CAFÉ",
-   "prix": 29.99
+   "nom": "BÂTONNETS DE FROMAGE MOZZARELLA",
+   "prix": null
   },
   {
-   "nom": "CRETONS",
-   "prix": 2.19
-  },
-  {
-   "nom": "GÂTEAU | CAKE",
-   "prix": 22.99
-  },
-  {
-   "nom": "D'UNE BOÎTE DE HORS-D'ŒUVRE",
+   "nom": "FEUILLETÉS CANNEBERGES ET BRIE",
    "prix": null
   },
   {
@@ -1716,116 +136,1432 @@
    "prix": null
   },
   {
-   "nom": "de la viande de qualité c'est encore meilleur",
+   "nom": "GÂTEAU | CAKE",
+   "prix": 22.99
+  },
+  {
+   "nom": "CRISPY CALAMARI",
    "prix": null
   },
   {
-   "nom": "IRRESISTIBLE CALMARS CROUSTILLANTS",
+   "nom": "CRÈME GLACÉE IRRÉSISTIBLE | IRRESISTBLE ICE CREAM",
+   "prix": 5.44
+  },
+  {
+   "nom": "CREVETTES TEMPURA",
    "prix": null
   },
   {
-   "nom": "BÛCHE TRIPLE CHOCOLAT",
+   "nom": "BIÈRE LABATT BUD LIGHT, MOLSON COORS LIGHT, SLEEMAN CLEAR 2.0 | BEER",
+   "prix": 35.24
+  },
+  {
+   "nom": "PETITES POMMES DE TERRE JAUNES THE LITTLE POTATO CO. | THE LITTLE POTATO CO. YELLOW CREAMER POTATOES",
+   "prix": 5.99
+  },
+  {
+   "nom": "STRUB'S CORNICHONS | STRUB'S PICKLES",
+   "prix": 2.99
+  },
+  {
+   "nom": "THÉ EN SACHET ORANGE PEKOE 60UN ORANGE PEKOE | TEA BAGS (60 COUNT)",
+   "prix": 3.99
+  },
+  {
+   "nom": "CHOCOLAT BROOKSIDE | BROOKSIDE CHOCOLATE",
+   "prix": 5.99
+  },
+  {
+   "nom": "KNORR® BASE DE QUALITÉ SUPÉRIEURE",
+   "prix": 6.99
+  },
+  {
+   "nom": "CANADA DRY®",
+   "prix": 17.0
+  },
+  {
+   "nom": "TOMATES ROUGES DE SERRE",
+   "prix": 3.99
+  },
+  {
+   "nom": "GOOSE ISLAND IPA, JOUFFLUE, CIBOIRE, BO-PÈRE, SÉRIE TÉRRITOIRE",
+   "prix": 21.99
+  },
+  {
+   "nom": "CHOCOLAT DE NOËL KISSES HERSHEY'S | HERSHEY'S KISSES CHRISTMAS CHOCOLATES",
+   "prix": 6.99
+  },
+  {
+   "nom": "SELS DE MER WINDSOR CHOIX VARIÉS | WINDSOR SALT",
+   "prix": 5.99
+  },
+  {
+   "nom": "SOUPE PRÊTE-À-SERVIR HABITANT | HABITANT READY TO SERVE SOUP",
+   "prix": 1.49
+  },
+  {
+   "nom": "KIWIS JAUNES SUCRÉS SUNGOLD",
+   "prix": 4.99
+  },
+  {
+   "nom": "PILES ALCALINES ENERGIZER MAX | ENERGIZER MAX ALKALINE BATTERIES",
+   "prix": 7.0
+  },
+  {
+   "nom": "SAUMON FUMÉ À FROID",
+   "prix": null
+  },
+  {
+   "nom": "RIZ SELECTION | SELECTION RICE",
+   "prix": 3.99
+  },
+  {
+   "nom": "CHOU VERT MOYEN | MEDIUM GREEN CABBAGE",
+   "prix": 0.98
+  },
+  {
+   "nom": "FRAMBOISES OU MÛRES BIOLOGIQUES | ORGANIC RASPBERRIES OR BLACKBERRIES",
+   "prix": 4.99
+  },
+  {
+   "nom": "MANGUES ROUGES | RED MANGOES",
+   "prix": 9.99
+  },
+  {
+   "nom": "CÔTELETTES DE PORC FRAIS | FRESH PORK LOIN CHOPS",
+   "prix": 4.99
+  },
+  {
+   "nom": "RÔTI D'ÉPAULE PICNIC DE PORC | PORK PICNIC SHOULDER ROAST",
+   "prix": 3.99
+  },
+  {
+   "nom": "SAUCISSES CUITES METRO SUISSE | METRO SUISSE COOKED SAUSAGES",
+   "prix": 11.99
+  },
+  {
+   "nom": "ROULÉS DE PORC EN SAUMURE GASPÉSIEN | GASPÉSIEN PICKLED PORK ROLLS",
+   "prix": 7.99
+  },
+  {
+   "nom": "BEIGNES | DONUTS",
+   "prix": 5.99
+  },
+  {
+   "nom": "POULET ENTIER CUIT ET CHAUD MIEUX‑ÊTRE NATURALIA | LIFE SMART NATURALIA HOT AND COOKED WHOLE CHICKEN",
+   "prix": 25.0
+  },
+  {
+   "nom": "FROMAGE OKA RACLETTE | OKA RACLETTE CHEESE",
+   "prix": 4.19
+  },
+  {
+   "nom": "VIN ROUGE, BLANC | RED OR WHITE WINE",
+   "prix": null
+  },
+  {
+   "nom": "CHAMPIGNON BLANC BIOLOGIQUE MIEUX-ÊTRE | LIFE SMART WHITE ORGANIC MUSHROOM",
+   "prix": 1.99
+  },
+  {
+   "nom": "BOUILLON À FONDUE FONDUSSIMO | FONDUSSIMO BOUILLON À FONDUE",
+   "prix": 3.99
+  },
+  {
+   "nom": "POMMES DE TERRE SELECTION | SELECTION POTATOES",
+   "prix": 1.99
+  },
+  {
+   "nom": "PLATEAUX TRAITEUR",
+   "prix": null
+  },
+  {
+   "nom": "PLATEAU DE MINI CANNOLIS, CORNETS ET MACARONS",
    "prix": 29.99
   },
   {
-   "nom": "BATTERED CHEESE STICK FROMAGÈ MOZZARELLA",
-   "prix": null
+   "nom": "SOUPE STEFANO FAITA | STEFANO FAITA SOUP",
+   "prix": 6.79
   },
   {
-   "nom": "on est dus pour un apéro",
-   "prix": null
+   "nom": "BISCUITS DANOIS IRRÉSISTIBLE |IRRÉSISTIBLE DANISH COOKIES",
+   "prix": 7.49
   },
   {
-   "nom": "BOUCHÉES DE POULET MIELÉPIC ET BACON",
-   "prix": null
+   "nom": "ASSORTIMENT DE CHOCOLATS DE NOËL TURTLES NESTLÉ | NESTLÉ TURTLES CHRISTMAS CHOCOLATE ASSORTMENT",
+   "prix": 7.99
   },
   {
-   "nom": "ST-DALFOUR SPREAD",
+   "nom": "GAUFRETTES AUX NOISETTES IRRÉSISTIBLE | IRRÉSISTIBLE HAZELNUT WAFERS",
+   "prix": 4.99
+  },
+  {
+   "nom": "CHOCOLAT FREDDO | FREDDO CHOCOLATE",
+   "prix": 5.99
+  },
+  {
+   "nom": "DESSERT GLACÉ DOLE WHIP | DOLE WHIP FROZEN DESSERT",
+   "prix": 6.49
+  },
+  {
+   "nom": "HUILE LOUIS-FRANÇOIS MARCOTTE | LOUIS-FRANÇOIS MARCOTTE OIL",
+   "prix": 6.49
+  },
+  {
+   "nom": "SORBET BILBOQUET | BILBOQUET SORBET",
+   "prix": 7.99
+  },
+  {
+   "nom": "FRUITS VERI FRUIT | VERI FRUIT FRUITS",
    "prix": 6.99
+  },
+  {
+   "nom": "GÂTEAU AU FROMAGE PHILADELPHIA | PHILADELPHIA CHEESECAKE",
+   "prix": 17.99
+  },
+  {
+   "nom": "MICRO CROISSANTS LA PETITE BRETONNE | LA PETITE BRETONNE MICRO CROISSANTS",
+   "prix": 5.79
+  },
+  {
+   "nom": "SEL GEMME POUR GRILLADES WINDSOR | WINDSOR SALT",
+   "prix": 4.99
+  },
+  {
+   "nom": "BETTERAVES BIOLOGIQUES | ORGANIC BEETS",
+   "prix": 2.99
+  },
+  {
+   "nom": "DUMPLINGS À LA VAPEUR BIBIGO | BIBIGO STEAMED DUMPLINGS",
+   "prix": 4.49
+  },
+  {
+   "nom": "ARACHIDES KRISPY KERNELS | KRISPY KERNELS PEANUTS",
+   "prix": 3.99
+  },
+  {
+   "nom": "YOGOURT MÉDITERRANÉE LIBERTÉ | LIBERTÉ MÉDITERRANÉE YOGOURT",
+   "prix": 2.99
+  },
+  {
+   "nom": "OIGNONS ESPAGNOLS | SPANISH ONIONS",
+   "prix": 1.49
+  },
+  {
+   "nom": "GROS KIWI | LARGE KIWI",
+   "prix": 0.99
+  },
+  {
+   "nom": "DÎNER ARCTIC GARDENS | ARCTIC GARDENS FROZEN MEAL",
+   "prix": 4.49
+  },
+  {
+   "nom": "DESSERT GLACÉ LA FABRIQUE POLAIRE | LA FABRIQUE POLAIRE FROZEN DESSERT",
+   "prix": 15.99
+  },
+  {
+   "nom": "COCKTAIL DE LÉGUMES GARDEN COCKTAIL | GARDEN COCKTAIL VEGETABLE COCKTAIL",
+   "prix": 2.49
+  },
+  {
+   "nom": "LINDT MINI PRALINES",
+   "prix": 13.99
+  },
+  {
+   "nom": "MCCAFE® 12 CAPSULES K-CUP®",
+   "prix": 12.99
+  },
+  {
+   "nom": "CORONATION OLIVES FARCIES ET CORNICHONS | CORONATION OLIVES",
+   "prix": 3.99
+  },
+  {
+   "nom": "BÛCHE FRAMBOISES-PISTACHES",
+   "prix": null
+  },
+  {
+   "nom": "SOUPE REPAS METROGO!",
+   "prix": null
+  },
+  {
+   "nom": "24 CANETTES CORONA, 24 BOUTEILLES STELLA ARTOIS",
+   "prix": 43.29
+  },
+  {
+   "nom": "FROMAGE OKA | OKA CHEESE",
+   "prix": 4.79
+  },
+  {
+   "nom": "TRÈS GROS RAISINS ROUGES, VERTS OU NOIRS SANS PÉPINS | EXTRA LARGE SEEDLESS RED, GREEN OR BLACK GRAPES",
+   "prix": 4.69
+  },
+  {
+   "nom": "BACON MAPLE LEAF | MAPLE LEAF BACON",
+   "prix": 6.99
+  },
+  {
+   "nom": "MÉLANGE À CRÊPES ET À GAUFRES FLOURISH | FLOURISH PANCAKE AND WAFFLE MIX",
+   "prix": 11.99
+  },
+  {
+   "nom": "BOUILLON À FONDUE FONDUSSIMO | FONDUSSIMO FONDUE BROTH",
+   "prix": 3.99
+  },
+  {
+   "nom": "JAMBON FUMÉ GASPÉSIEN | GASPÉSIEN SMOKED HAM",
+   "prix": 11.99
+  },
+  {
+   "nom": "À L'ACHAT D'UNE CARTE-CADEAU ZIFT ZILLIONS OF GIFTSMC DE 50$",
+   "prix": null
+  },
+  {
+   "nom": "BRUSCHETTA PLAISIRS GASTRONOMIQUES | PLAISIRS GASTRONOMIQUES BRUSCHETTA",
+   "prix": 6.49
+  },
+  {
+   "nom": "GRENADILLE | GRENADILLA",
+   "prix": 2.69
+  },
+  {
+   "nom": "MANGUE SUCRÉE BÉBÉ | BABY SWEET MANGO",
+   "prix": 2.99
+  },
+  {
+   "nom": "PLATEAU DE FRUITS OU DE LÉGUMES EN FORME DE SAPIN DE NOËL | CHRISTMAS TREE-SHAPED FRUIT OR VEGETABLE PLATTER",
+   "prix": 16.99
+  },
+  {
+   "nom": "CAFÉ MOULU MCCAFÉ",
+   "prix": 14.49
+  },
+  {
+   "nom": "POMMES DE TERRE | POTATOES",
+   "prix": 4.98
+  },
+  {
+   "nom": "PIZZA LÈVE-AU-FOUR GIUSEPPE | GIUSEPPE RISING CRUST PIZZA",
+   "prix": 3.97
+  },
+  {
+   "nom": "MINI NAAN IRRÉSISTIBLE | IRRÉSISTIBLE MINI NAAN",
+   "prix": 6.99
+  },
+  {
+   "nom": "PAIN TRANCHÉ VILLAGGIO | VILLAGGIO SLICED BREAD",
+   "prix": null
+  },
+  {
+   "nom": "CRÈME QUÉBON ULTRA'CRÈME, SEALTEST | QUÉBON ULTRA'CREAM, SEALTEST CREAM",
+   "prix": 3.99
+  },
+  {
+   "nom": "SALADE DE POULET PLAISIRS GASTRONOMIQUES | PLAISIRS GASTRONOMIQUES CHICKEN SALAD",
+   "prix": 8.99
+  },
+  {
+   "nom": "TARTE AU SUCRE ST-HUBERT | ST-HUBERT FROZEN SUGAR PIE",
+   "prix": 9.99
+  },
+  {
+   "nom": "CAFÉ INSTANTANÉ MAXWELL HOUSE | MAXWELL HOUSE INSTANT COFFEE",
+   "prix": 5.99
+  },
+  {
+   "nom": "FRICADELLE DE POISSON | FISH CAKE",
+   "prix": 9.99
+  },
+  {
+   "nom": "FRAICHEUR GARANTIE",
+   "prix": null
+  },
+  {
+   "nom": "GRAND SAPIN",
+   "prix": null
+  },
+  {
+   "nom": "PASSE LIVRAISON",
+   "prix": null
+  },
+  {
+   "nom": "BOUILLON CONCENTRÉ SELECTION | CONCENTRATED BROTH",
+   "prix": 5.49
+  },
+  {
+   "nom": "SUCRE BLANC GRANULÉ REDPATH | REDPATH GRANULATED WHITE SUGAR",
+   "prix": 2.99
+  },
+  {
+   "nom": "CERISES CORDIAL ENROBÉES DE CHOCOLAT OU CHOCOLATS AUX NOISETTES IRRÉSISTIBLE | IRRÉSISTIBLE CHOCOLATE COVERED CORDIAL CHERRIES OR HAZELNUT CHOCOLATES",
+   "prix": 5.99
+  },
+  {
+   "nom": "LÉGUMINEUSES CEDAR | CEDAR LEGUMES",
+   "prix": 1.99
+  },
+  {
+   "nom": "BAGUETTE FRANÇAISE | FRENCH BAGUETTE",
+   "prix": 3.29
+  },
+  {
+   "nom": "CORONATION RELISH VERTE SUCRÉE",
+   "prix": 2.99
+  },
+  {
+   "nom": "BROCOLI | BROCCOLI",
+   "prix": 2.44
+  },
+  {
+   "nom": "DÎNER MARIGOLD | MARIGOLD FROZEN MEAL",
+   "prix": 7.49
+  },
+  {
+   "nom": "PAIN À SANDWICH SELECTION",
+   "prix": null
+  },
+  {
+   "nom": "TOASTER STRUDEL PILLSBURY | PILLSBURY TOASTER STRUDEL",
+   "prix": 3.49
+  },
+  {
+   "nom": "FROMAGE À LA CRÈME PHILADELPHIA | PHILADELPHIA CREAM CHEESE",
+   "prix": 3.97
+  },
+  {
+   "nom": "SAUCE POUR PÂTES CLASSICO | CLASSICO PASTA SAUCE",
+   "prix": 2.97
+  },
+  {
+   "nom": "RÔTI DE BAS DE PALETTE DÉSOSSÉ | BONELESS BOTTOM BLADE ROAST",
+   "prix": 6.99
+  },
+  {
+   "nom": "POMMES DE TERRE MCCAIN | MCCAIN POTATOES",
+   "prix": 2.99
+  },
+  {
+   "nom": "BOL REPAS",
+   "prix": 12.99
+  },
+  {
+   "nom": "JAMBON BLANC PREMIÈRE MOISSON | PREMIÈRE MOISSON WHITE HAM",
+   "prix": 2.99
+  },
+  {
+   "nom": "GÂTEAU ÉCLATÉ | KOODY CAKE",
+   "prix": 22.99
+  },
+  {
+   "nom": "TARTE | PIE",
+   "prix": 6.99
+  },
+  {
+   "nom": "BIÈRE CORONA EXTRA, HEINEKEN, SAPPORO | BEER",
+   "prix": 23.64
+  },
+  {
+   "nom": "BIÈRE LABATT, BUDWEISER, MOLSON CANADIAN | BEER",
+   "prix": 36.74
+  },
+  {
+   "nom": "ENSEMBLE MEXICAIN OLD EL PASO | OLD EL PASO MEXICAN KIT",
+   "prix": 3.77
+  },
+  {
+   "nom": "PÂTES ALIMENTAIRES CATELLI | CATELLI PASTA",
+   "prix": 1.67
+  },
+  {
+   "nom": "PLATEAU TRAITEUR | CATERING TRAY",
+   "prix": 34.99
+  },
+  {
+   "nom": "HORS-D'ŒUVRE IRRÉSISTIBLE OU SELECTION | IRRÉSISTIBLE OR SELECTION FROZEN APPETIZERS",
+   "prix": null
+  },
+  {
+   "nom": "VERMICELLE DE RIZ LUCKY KOI | LUCKY KOI RICE VERMICELLI",
+   "prix": 1.99
+  },
+  {
+   "nom": "GRENADE | POMEGRANATE",
+   "prix": 2.99
+  },
+  {
+   "nom": "POINSETTIA ROUGE | RED POINSETTIA",
+   "prix": 5.99
+  },
+  {
+   "nom": "OIGNONS JAUNES | YELLOW ONIONS",
+   "prix": 3.68
+  },
+  {
+   "nom": "PLATEAU D'ARACHIDES OU DE NOIX IRRESISTIBLE | IRRÉSISTIBLE PEANUTS OR NUTS TRAY",
+   "prix": 8.99
+  },
+  {
+   "nom": "CACTUS DE NOËL | CHRISTMAS CACTUS",
+   "prix": 12.99
+  },
+  {
+   "nom": "VARIÉTÉ DE BOEUF AAA PLATINUM PLUS | AAA PLATINUM PLUS BEEF VARIETY",
+   "prix": null
+  },
+  {
+   "nom": "TAMARILLO | TAMARILLO",
+   "prix": 1.99
+  },
+  {
+   "nom": "FILETS DE PORC FRAIS | FRESH PORK TENDERLOINS",
+   "prix": 5.99
+  },
+  {
+   "nom": "CÔTES DE FLANC DE PORC FRAIS | FRESH PORK SIDE RIBS",
+   "prix": 3.99
+  },
+  {
+   "nom": "BIFTECK D'ONGLET DE BOEUF SAVEUR THAÏ METROGO ! | METROGO! THAI FLAVOUR BEEF HANGER STEAK",
+   "prix": 11.99
+  },
+  {
+   "nom": "SAUCISSES PORC-BOEUF LAFLEUR | LAFLEUR PORK-BEEF SAUSAGES",
+   "prix": 5.49
+  },
+  {
+   "nom": "CROÛTE À TARTE FRANÇOIS HUBERT | FRANÇOIS HUBERT PIE CRUST",
+   "prix": 5.99
+  },
+  {
+   "nom": "BOEUF HACHÉ EXTRA-MAIGRE | EXTRA LEAN GROUND BEEF",
+   "prix": 9.99
+  },
+  {
+   "nom": "POITRINES DÉSOSSÉES DE POULET DE GRAIN BIOLOGIQUE MIEUX-ÊTRE | LIFE SMART ORGANIC GRAIN-FED BONELESS CHICKEN BREASTS",
+   "prix": 14.99
+  },
+  {
+   "nom": "TARTARE SHAKER | SHAKER TARTARE",
+   "prix": 11.99
+  },
+  {
+   "nom": "PORTIONS DE POISSON PANÉES JANES | JANES BREADED FISH PORTIONS",
+   "prix": 9.99
+  },
+  {
+   "nom": "FLOCONS DE GOBERGE À SAVEUR DE CRABE SELECTION | SELECTION CRAB FLAVOURED POLLOCK FLAKES",
+   "prix": 10.99
+  },
+  {
+   "nom": "CREVETTES POPCORN PANÉES IRRÉSISTIBLE | IRRÉSISTIBLE BREADED POPCORN SHRIMP",
+   "prix": 14.99
+  },
+  {
+   "nom": "SALADE DE GOBERGE | POLLOCK SALAD",
+   "prix": 7.99
+  },
+  {
+   "nom": "PAVÉS DE SAUMON | SALMON PORTIONS",
+   "prix": 17.99
+  },
+  {
+   "nom": "TRIO SAUMON FUMÉ À FROID | COLD SMOKED SALMON TRIO",
+   "prix": 6.49
+  },
+  {
+   "nom": "MINI-ÉCLAIRS | MINI ECLAIRS",
+   "prix": 10.99
+  },
+  {
+   "nom": "FILETS DE TILAPIA FRAIS | FRESH TILAPIA FILLETS",
+   "prix": 10.99
+  },
+  {
+   "nom": "PITA | PITA",
+   "prix": 1.99
+  },
+  {
+   "nom": "GÂTEAUX MOELLEUX | MOLTEN CAKES",
+   "prix": 6.49
+  },
+  {
+   "nom": "CREVETTES SAUVAGES D'ARGENTINE IRRÉSISTIBLE | IRRÉSISTIBLE ARGENTINIAN WILD SHRIMP",
+   "prix": 7.99
+  },
+  {
+   "nom": "FROMAGE BRIE IRRÉSISTIBLE ARTISAN | IRRÉSISTIBLE ARTISAN BRIE CHEESE",
+   "prix": 14.99
+  },
+  {
+   "nom": "BOISSON PROTÉINÉE CORE POWER | CORE POWER PROTEIN DRINK",
+   "prix": 4.49
+  },
+  {
+   "nom": "DUO DE FROMAGE À RACLETTE IRRÉSISTIBLE | IRRÉSISTIBLE RACLETTE CHEESE",
+   "prix": 12.99
+  },
+  {
+   "nom": "BOISSON GAZEUSE SELECTION | SELECTION SOFT DRINK",
+   "prix": 1.99
+  },
+  {
+   "nom": "CREVETTES BLANCHES DU PACIFIQUE NON-CUITES IRRESISTIBLE | PACIFIC WHITE SHRIMP IRRESISTIBLE UNCOOKED",
+   "prix": 9.99
+  },
+  {
+   "nom": "TRUFFES AU CACAO",
+   "prix": null
+  },
+  {
+   "nom": "CHOU-FLEUR BIOLOGIQUE | ORGANIC CAULIFLOWER",
+   "prix": 5.99
+  },
+  {
+   "nom": "OSSO BUCO DEVEAU DE LAIT | FROZEN OR PREVIOUSLY FROZEN MILK-FED VEAL OSSO BUCO",
+   "prix": 9.99
+  },
+  {
+   "nom": "POMMES DE TERRE GRELOTS THE LITTLE POTATO CO. | THE LITTLE POTATO CO. CREAMER POTATOES",
+   "prix": 3.99
+  },
+  {
+   "nom": "ORCHIDÉE CASCADE BLANCHE DE NOËL | WHITE CASCADE ORCHID CHRISTMAS",
+   "prix": 39.99
+  },
+  {
+   "nom": "FRAISES DE SERRE | HOTHOUSE STRAWBERRIES",
+   "prix": 5.99
+  },
+  {
+   "nom": "CAROTTES NANTAISES DOUCES OU MULTICOULEURS | SWEET NANTES OR MULTICOLORED CARROTS",
+   "prix": 3.77
+  },
+  {
+   "nom": "PLANT DE FINES HERBES | FINE HERB PLANT",
+   "prix": 4.99
+  },
+  {
+   "nom": "ÉPAULE PICNIC DE PORC FUMÉ FORTIN | FORTIN SMOKED PORK PICNIC SHOULDER",
+   "prix": 4.99
+  },
+  {
+   "nom": "MÉDAILLONS DE PÉTONCLES PANÉES IRRÉSISTIBLE | IRRÉSISTIBLE BREADED SCALLOP MEDALLIONS",
+   "prix": 13.99
+  },
+  {
+   "nom": "PLATEAU DE FRUITS 10 PO",
+   "prix": 16.99
+  },
+  {
+   "nom": "HUILE CANOLA SELECTION | SELECTION CANOLA OIL",
+   "prix": 5.99
+  },
+  {
+   "nom": "LAIT DE POULE IRRÉSISTIBLE | IRRESISTIBLE EGGNOG",
+   "prix": 3.49
+  },
+  {
+   "nom": "FRIANDISES GLACÉES HÄAGEN-DAZS | HÄAGEN‑DAZS FROZEN TREATS",
+   "prix": 4.94
+  },
+  {
+   "nom": "CÉRÉALES KELLOGG'S, GENERAL MILLS | KELLOGG'S, POST, GENERAL MILLS CEREAL",
+   "prix": 3.33
+  },
+  {
+   "nom": "PÂTÉ PLAISIRS GASTRONOMIQUES | PLAISIRS GASTRONOMIQUES PIE",
+   "prix": 5.99
+  },
+  {
+   "nom": "BOISSON OU EAU PÉTILLANTE SAN PELLEGRINO | SAN PELLEGRINO SPARKLING DRINK OR WATER",
+   "prix": 4.44
+  },
+  {
+   "nom": "RONDINES DE SAUCISSE À DÉJEUNER SCHNEIDERS | SCHNEIDERS FROZEN BREAKFAST ROUNDS",
+   "prix": 7.99
+  },
+  {
+   "nom": "YOGOURT ACTIVIA DANONE | DANONE ACTIVIA YOGURT",
+   "prix": 6.99
+  },
+  {
+   "nom": "LAIT AU CHOCOLAT QUÉBON, BEATRICE, SEALTEST | QUÉBON, BEATRICE SEALTEST",
+   "prix": 2.99
+  },
+  {
+   "nom": "POUDING KOZY SHACK | KOZY SHACK PUDDING SNACK",
+   "prix": 4.79
+  },
+  {
+   "nom": "ÉPICES EL‑MA‑MIA | EL-MA-MIA SPICES",
+   "prix": 4.49
+  },
+  {
+   "nom": "MÉLASSE DE FANTAISIE GRANDMA | GRANDMA FANCY MOLASSES",
+   "prix": 4.49
+  },
+  {
+   "nom": "PAIN TRANCHÉ LITTLE NORTHERN BAKEHOUSE | LITTLE NORTHERN  BAKEHOUSE SLICED BREAD",
+   "prix": 7.29
+  },
+  {
+   "nom": "PIZZA LUDO | LUDO PIZZA",
+   "prix": 5.99
+  },
+  {
+   "nom": "SAUCE FITCOOK | FITCOOK SAUCE",
+   "prix": 9.99
+  },
+  {
+   "nom": "PAPIER HYGIÉNIQUE SELECTION | SELECTION BATHROOM TISSUE",
+   "prix": 7.99
+  },
+  {
+   "nom": "SANDWICHS À LA CRÈME BASKIN ROBBINS | BASKIN ROBBINS ICE CREAM SANDWICHES",
+   "prix": 9.99
+  },
+  {
+   "nom": "DÎNER SMART ONES | SMART ONES DINNER",
+   "prix": 4.49
+  },
+  {
+   "nom": "JUS DE POMME ROUGEMONT | ROUGEMONT APPLE JUICE",
+   "prix": 4.99
+  },
+  {
+   "nom": "PEROGIES CHEEMO | CHEEMO PEROGIES",
+   "prix": 3.49
+  },
+  {
+   "nom": "FRUITS BLEU & BON | BLEU & BON FRUITS",
+   "prix": 5.49
+  },
+  {
+   "nom": "PLATEAU PAIN BRETZEL VIANDE FUMÉE MONTRÉAL",
+   "prix": 34.99
+  },
+  {
+   "nom": "MAYONNAISE HELLMANN'S | HELLMANN'S MAYONNAISE",
+   "prix": 4.99
+  },
+  {
+   "nom": "SMOOTHIE EVIVE |EVIVE SMOOTHIE",
+   "prix": 6.99
+  },
+  {
+   "nom": "HORS-D'OEUVRE IRRÉSISTIBLE OU SELECTION | IRRÉSISTIBLE OR SELECTION FROZEN APPETIZERS",
+   "prix": null
+  },
+  {
+   "nom": "AVEC UN MENU",
+   "prix": null
+  },
+  {
+   "nom": "IRRESISTIBLE BAS PRIX DE TOUS LES JOURS",
+   "prix": null
   },
   {
    "nom": "IRRESISTIBLE",
    "prix": null
   },
   {
-   "nom": "metro.ca",
-   "prix": null
+   "nom": "PAIN TRANCHÉ | SLICED BREAD",
+   "prix": 6.0
   },
   {
-   "nom": "PLATEAU DE GÂTEAUX MOELLEUX TRANCHÉS",
-   "prix": null
+   "nom": "TRUITE STEELHEAD TRUE NORTH | TRUE NORTH STEELHEAD TROUT",
+   "prix": 5.0
   },
   {
-   "nom": "CHARCUTERIES ET PÂTÉS",
-   "prix": 10.0
+   "nom": "PAIN TRANCHÉ AUX RAISINS SUN‑MAID | SUN-MAID SLICED RAISIN BREAD",
+   "prix": 3.99
   },
   {
-   "nom": "CHARCUTERIES ITALIENNES",
-   "prix": 10.0
+   "nom": "CROUSTILLES MISS VICKIE | MISS VICKIE'S POTATO CHIPS",
+   "prix": 3.88
   },
   {
-   "nom": "PLATEAU DE VIENNOISERIES PUR BEURRE",
-   "prix": null
+   "nom": "CERISES EXTRA GROSSES | JUMBO CHERRIES",
+   "prix": 9.99
   },
   {
-   "nom": "PLATEAU DE TROUS DE BEIGNE",
-   "prix": null
-  },
-  {
-   "nom": "JEUNE DINDON IRRESISTIBLE",
-   "prix": 3.29
-  },
-  {
-   "nom": "L'APÉRO",
-   "prix": null
-  },
-  {
-   "nom": "FROMAGES DU QUÉBEC",
-   "prix": null
-  },
-  {
-   "nom": "PAINS FARCIS GOMBO",
-   "prix": null
-  },
-  {
-   "nom": "PLATEAU DE MINI-VIENNOISERIES",
-   "prix": null
-  },
-  {
-   "nom": "LA CHARCUTIÈRE",
-   "prix": 10.0
-  },
-  {
-   "nom": "MINI-BROCHETTES FESTIVES",
-   "prix": null
-  },
-  {
-   "nom": "TRUFFES IRRESISTIBLE",
+   "nom": "JUS D'ORANGE RÉFRIGÉRÉ IRRÉSISTIBLE | IRRÉSISTIBLE REFRIGERATED ORANGE JUICE",
    "prix": 4.99
   },
   {
-   "nom": "RÔTI DE FILET MIGNON DE BŒUF | BEEF TENDERLOIN ROAST",
-   "prix": null
+   "nom": "BARRES GLACÉES IRRÉSISTIBLE | IRRÉSISTIBLE FROZEN TREATS",
+   "prix": 5.99
   },
   {
-   "nom": "FROMAGES FINS ET CHARCUTERIES",
-   "prix": 18.0
+   "nom": "POIREAUX EN RONDELLES | SLICED LEEKS",
+   "prix": 2.99
   },
   {
-   "nom": "TARTINADE ST-DALFOUR",
+   "nom": "FRUIT DE LA PASSION | PASSION FRUIT",
+   "prix": 0.99
+  },
+  {
+   "nom": "BIFTECKS SANDWICH ESCALOPES | SANDWICH CUTLET STEAKS",
+   "prix": 12.99
+  },
+  {
+   "nom": "ALOUETTES DE BOEUF FARCIES | STUFFED BEEF ALOUETTES",
+   "prix": 11.99
+  },
+  {
+   "nom": "POULET GÉNÉRAL TAO OLYMEL | OLYMEL GÉNÉRAL TAO CHICKEN",
+   "prix": 9.99
+  },
+  {
+   "nom": "PLATEAU RACLETTE MONSIEUR GUSTAV | MONSIEUR GUSTAV RACLETTE PLATTER",
+   "prix": 14.49
+  },
+  {
+   "nom": "JAMBON FUMÉ FORÊT NOIRE LE PETIT CHARCUTIER | LE PETIT CHARCUTIER BLACK FOREST SMOKED HAM",
+   "prix": 8.0
+  },
+  {
+   "nom": "BOLOGNA OLYMEL | OLYMEL BOLOGNA",
+   "prix": 1.79
+  },
+  {
+   "nom": "REPAS INDIVIDUELS COLLECTION GOURMANDE | GOURMANDE COLLECTION INDIVIDUAL MEALS",
+   "prix": 2.39
+  },
+  {
+   "nom": "PROSCIUTTO IRRÉSISTIBLE | IRRÉSISTIBLE PROSCIUTTO",
+   "prix": 11.99
+  },
+  {
+   "nom": "LÉGUMES À FONDUE OU LÉGUMES À RACLETTE | VEGETABLES FOR FONDUE OR RACLETTE",
+   "prix": 4.99
+  },
+  {
+   "nom": "RONDELETTES DE CALMAR IRRÉSISTIBLE | SQUID RINGS IRRÉSISTIBLE",
+   "prix": 7.99
+  },
+  {
+   "nom": "MAÏS À ÉCLATER ORVILLE | ORVILLE POPPING CORN",
+   "prix": 9.99
+  },
+  {
+   "nom": "PAINS À HOT-DOG OU À HAMBURGER SELECTION | SELECTION HOT DOG OR HAMBURGER BUNS",
+   "prix": 2.99
+  },
+  {
+   "nom": "COLLATION MINGLES PRINGLES | PRINGLES MINGLES SNACK",
+   "prix": 2.99
+  },
+  {
+   "nom": "CAFÉ EN GRAINS BIOLOGIQUE KICKING HORSE | KICKING HORSE ORGANIC COFFEE BEANS",
+   "prix": 16.99
+  },
+  {
+   "nom": "BOISSON ÉNERGISANTE REDBULL | REDBULL ENERGY DRINK",
+   "prix": 8.99
+  },
+  {
+   "nom": "OEUFS BLANCS SELECTION | SELECTION WHITE EGGS",
+   "prix": 5.99
+  },
+  {
+   "nom": "CROÛTES À TARTE TENDERFLAKE |TENDERFLAKE PIE CRUSTS",
+   "prix": 3.49
+  },
+  {
+   "nom": "CHAPELURE PASTENE | PASTENE BREAD CRUMBS",
+   "prix": 4.49
+  },
+  {
+   "nom": "FARINE SELECTION | SELECTION FLOUR",
+   "prix": 3.99
+  },
+  {
+   "nom": "SHORTENING CRISCO | CRISCO ALL VEGETABLE SHORTENING",
+   "prix": 3.99
+  },
+  {
+   "nom": "CHAPELURE P'TITE ABEILLE CHRISTIE | CHRISTIE HONEY MAID BREADCRUMBS",
+   "prix": 5.99
+  },
+  {
+   "nom": "OURSON EN CHOCOLAT DORÉ LINDT | LINDT GOLDEN CHOCOLATE TEDDY BEAR",
+   "prix": 9.99
+  },
+  {
+   "nom": "JUS OASIS | OASIS JUICE",
+   "prix": 4.49
+  },
+  {
+   "nom": "MIEL LE MIEL D'ÉMILIE | LE MIEL D'ÉMILIE HONEY",
+   "prix": 6.49
+  },
+  {
+   "nom": "PLATEAU DE COURONNE DE CREVETTES",
+   "prix": 26.99
+  },
+  {
+   "nom": "PLATEAU FOCACCIA ITALIENNE",
+   "prix": 39.99
+  },
+  {
+   "nom": "PLATEAU CHARCUTERIES ITALIENNES",
+   "prix": 37.99
+  },
+  {
+   "nom": "PLATEAU DE LÉGUMES 10 PO",
+   "prix": 16.99
+  },
+  {
+   "nom": "MCCAFE® 24-30 CAPSULES K-CUP®",
+   "prix": 26.99
+  },
+  {
+   "nom": "PLATEAU DE MINI BISCUITS ET BROWNIES",
+   "prix": 14.99
+  },
+  {
+   "nom": "CROUSTILLES LAY'S | LAY'S POTATO CHIPS",
+   "prix": 6.5
+  },
+  {
+   "nom": "RADIS EN FEUILLES OU PETITES POMMES DE TERRE | TOP RADISHES OR SMALL POTATOES",
+   "prix": 0.99
+  },
+  {
+   "nom": "HUILE D'OLIVE GALLO | GALLO OLIVE OIL",
+   "prix": 9.99
+  },
+  {
+   "nom": "CAFÉ EN GRAINS CAFÉ WILLIAM | CAFÉ WILLIAM COFFEE BEANS",
+   "prix": 20.99
+  },
+  {
+   "nom": "LAITUE ICEBERG | ICEBERG LETTUCE",
+   "prix": 3.69
+  },
+  {
+   "nom": "ORANGES CARA CARA | CARA CARA ORANGES",
+   "prix": 2.99
+  },
+  {
+   "nom": "BLEUETS OU BLEUETS JUMBO",
+   "prix": 3.99
+  },
+  {
+   "nom": "CAROTTES NANTAISES BIOLOGIQUES | ORGANIC NANTES CARROTS",
+   "prix": 4.99
+  },
+  {
+   "nom": "YOGOURT AVEC FRUITS ET GRANOLA | YOGURT WITH BERRIES AND GRANOLA",
+   "prix": 3.99
+  },
+  {
+   "nom": "PÂTES FARCIES IRRESISTIBLE | IRRÉSISTIBLE STUFFED PASTA",
+   "prix": 7.99
+  },
+  {
+   "nom": "AGNEAU HACHÉ MAIGRE FAMILLE FONTAINE ORIGINES | ORIGINES FONTAINE FAMILY LEAN GROUND LAMB",
+   "prix": 11.99
+  },
+  {
+   "nom": "BIFTECK DE BAS DE PALETTE DÉSOSSÉ | BONELESS BOTTOM BLADE STEAK",
+   "prix": 8.99
+  },
+  {
+   "nom": "PÂTÉS IMPÉRIAUX WONG WING | WONG WING FROZEN EGG ROLLS",
+   "prix": 16.0
+  },
+  {
+   "nom": "JAMBON FUMÉ À DÉJEUNER GASPÉSIEN | GASPÉSIEN BREAKFAST SLICED SMOKED HAM",
+   "prix": 5.99
+  },
+  {
+   "nom": "PÉPITES DE SAUMON FUMÉ FUMOIRS GOSSELIN | GOSSELIN SMOKEHOUSES SMOKE SALMON NUGGETS",
+   "prix": 13.99
+  },
+  {
+   "nom": "POULET ENTIER FRAIS | FRESH WHOLE CHICKEN",
+   "prix": 4.49
+  },
+  {
+   "nom": "MINI PIZZA AUX FRUITS DE MER OU AU SAUMON FUMÉ | SEAFOOD OR SMOKED SALMON MINI PIZZA",
    "prix": 6.99
   },
   {
-   "nom": "TORSADE FRAMBOISE ET CHOCOLAT",
+   "nom": "FRUITS DE MER IRRÉSISTIBLE | IRRÉSISTIBLE SEAFOOD",
+   "prix": 10.0
+  },
+  {
+   "nom": "SAUCISSES FURCA | FURCA SAUSAGES",
+   "prix": 6.99
+  },
+  {
+   "nom": "POITRINES DE POULET RISOTTO FARCIES | RISOTTO STUFFED CHICKEN BREASTS",
+   "prix": 11.99
+  },
+  {
+   "nom": "AILES DE POULET ST‑HUBERT",
+   "prix": 9.99
+  },
+  {
+   "nom": "BISCUITS BELGES IRRESISTIBLE | IRRÉSISTIBLE BELGIAN COOKIES",
+   "prix": 9.99
+  },
+  {
+   "nom": "ESCALOPE DE CUISSEAU DE VEAU DE LAIT | MILK‑FED VEAL LEG SCALLOPINI",
+   "prix": 19.99
+  },
+  {
+   "nom": "PLATEAU DE FRUITS OU DE LÉGUMES | FRUIT OR VEGETABLE TRAY",
+   "prix": 24.99
+  },
+  {
+   "nom": "FROMAGE CRACKER BARREL | CRACKER BARREL CHEESE",
+   "prix": 6.99
+  },
+  {
+   "nom": "PRÉPARÉ AU CANADA, 1,25 KG IRRÉSISTIBLE PRALINE AND",
+   "prix": 19.99
+  },
+  {
+   "nom": "ARACHIDES IRRÉSISTIBLE | IRRÉSISTIBLE PEANUTS",
+   "prix": 10.99
+  },
+  {
+   "nom": "SAUCE PESTO LEGRAND | LEGRAND PESTO SAUCE",
+   "prix": 5.99
+  },
+  {
+   "nom": "CHAMPIGNONS BLANCS ENTIERS BLANCS ENTIERS MIEUX‑ÊTRE BIOLOGIQUE | LIFE SMART ORGANIC WHITE MUSHROOMS",
+   "prix": 1.99
+  },
+  {
+   "nom": "POITRINES DE POULET FRAIS DÉSOSSÉES | FRESH BONELESS CHICKEN BREASTS",
+   "prix": 8.99
+  },
+  {
+   "nom": "POIRES ROCHA | ROCHA PEARS",
+   "prix": 9.99
+  },
+  {
+   "nom": "PLATEAU CROISSANTS AU BEURRE",
+   "prix": 44.99
+  },
+  {
+   "nom": "BROCHETTES DE POULET GREC HALLOUMI AVEC LÉGUMES | GREEK CHICKEN AND HALLOUMI SKEWERS WITH VEGETABLES",
+   "prix": 11.99
+  },
+  {
+   "nom": "CHOCOLAT KINDER FERRERO | FERRERO KINDER CHOCOLATE",
+   "prix": 14.99
+  },
+  {
+   "nom": "CANNE À SUCRE | SUGARCANE",
+   "prix": 4.99
+  },
+  {
+   "nom": "REVOLUTION THÉ CHAUDS ET FROIDS | HOT AND COLD TEA",
+   "prix": 5.99
+  },
+  {
+   "nom": "TIERS DE FLANC DE PORC DÉSOSSÉ OLYMEL | OLYMEL BONELESS PORK BELLY",
+   "prix": 5.49
+  },
+  {
+   "nom": "GÂTEAU ÉTAGÉ | LAYERED CAKE",
+   "prix": 18.99
+  },
+  {
+   "nom": "METROGO! PREPARES EN MAGASIN, C'EST ENCORE MEILLEUR",
+   "prix": null
+  },
+  {
+   "nom": "PAIN DE VIANDE SIMILI-POULET GASPÉSIEN | GASPÉSIEN MOCK CHICKEN MEAT LOAF",
+   "prix": 5.99
+  },
+  {
+   "nom": "CALENDRIER AVENT",
+   "prix": null
+  },
+  {
+   "nom": "OIGNONS SELECTION | SELECTION ONION",
+   "prix": 2.99
+  },
+  {
+   "nom": "BAGELS | BAGELS",
+   "prix": 3.49
+  },
+  {
+   "nom": "BOEUF À FONDUE AAA PLATINUM PLUS | AAA PLATINUM PLUS BEEF FONDUE",
+   "prix": 14.99
+  },
+  {
+   "nom": "SALADE DE THON CLOVER LEAF | CLOVER LEAF TUNA",
+   "prix": 3.99
+  },
+  {
+   "nom": "COLORANT À CAFÉ SILK | SILK COFFEE WHITENER",
+   "prix": 3.29
+  },
+  {
+   "nom": "CAPSULES DE CAFÉ AGGA | AGGA COFFEE PODS",
+   "prix": 6.99
+  },
+  {
+   "nom": "VIANDE À FONDUE CANABEC, LA MAISON DU GIBIER | CANABEC, LA MAISON DU GIBIER FROZEN FONDUE MEAT",
+   "prix": 12.99
+  },
+  {
+   "nom": "TARTINADE GRENACHE | GRENACHE SPREAD",
+   "prix": 2.79
+  },
+  {
+   "nom": "SAUCISSES CUITES METRO SUISSE | METRO SWISS COOKED SAUSAGES",
+   "prix": 11.99
+  },
+  {
+   "nom": "JUS OU COCKTAIL DE CANNEBERGES IRRÉSISTIBLE | IRRÉSISTIBLE CRANBERRY JUICE OR COCKTAIL",
+   "prix": 4.49
+  },
+  {
+   "nom": "BUDWEISER",
+   "prix": 45.99
+  },
+  {
+   "nom": "LINDT SWISS CLASSIC CORNETS",
+   "prix": 24.99
+  },
+  {
+   "nom": "LINDT EXCELLENCE BARRES",
+   "prix": 12.0
+  },
+  {
+   "nom": "ON EST DUS POUR UNE FONDUE OU UNE RACLETE",
+   "prix": null
+  },
+  {
+   "nom": "BISCUITS MOELLEUX | CHEW COOKIES",
+   "prix": 5.99
+  },
+  {
+   "nom": "ÉMINCÉ DE JAMBON MAPLE LEAF NATURAL SELECTIONS | MAPLE LEAF NATURAL SELECTIONS SHAVED HAM",
+   "prix": 7.99
+  },
+  {
+   "nom": "FROMAGE FETA SELECTION",
+   "prix": 18.49
+  },
+  {
+   "nom": "SIMILI POULET TRANCHÉ GASPÉSIEN | GASPÉSIEN SLICED MOCK CHICKEN",
+   "prix": 5.99
+  },
+  {
+   "nom": "POMMES DE TERRE PARISIENNES | PARISIAN POTATOES",
+   "prix": 5.99
+  },
+  {
+   "nom": "SALAMI DE GÊNES IRRÉSISTIBLE | IRRÉSISTIBLE GENOA SALAMI",
    "prix": 6.49
   },
   {
-   "nom": "TORSADES, CROISSANTS, CHOCOLATINES, BRIOCHES",
+   "nom": "PÉTONCLES DE BAIE IRRÉSISTIBLE | IRRÉSISTIBLE BAY SCALLOPS",
+   "prix": 8.99
+  },
+  {
+   "nom": "CHOCOLAT IRRÉSISTIBLE | IRRÉSISTIBLE CHOCOLATE",
+   "prix": 7.49
+  },
+  {
+   "nom": "VIN ROUGE, BLANC OU ROSÉ | RED, WHITE OR ROSÉ WINE",
+   "prix": 14.99
+  },
+  {
+   "nom": "FLOCONS DE SEL DE MER OU FLEUR DE SEL WINDSOR | WINDSOR SALT",
+   "prix": 7.99
+  },
+  {
+   "nom": "POULET CRAPAUDINE IRRÉSISTIBLE | IRRÉSISTIBLE FLATTENED CHICKEN",
+   "prix": 5.49
+  },
+  {
+   "nom": "REPAS DES FÊTES POUR 2 | HOLIDAY MEAL FOR TWO",
+   "prix": 18.99
+  },
+  {
+   "nom": "JUS DE POMMES PÉTILLANT IRRÉSISTIBLE | IRRÉSISTIBLE SPARKLING APPLE JUICE",
+   "prix": 9.99
+  },
+  {
+   "nom": "REPAS DES FÊTES | HOLIDAY MEAL",
+   "prix": 9.99
+  },
+  {
+   "nom": "BIFTECKS FRANÇAIS | FRENCH STYLE STEAKS",
+   "prix": 11.99
+  },
+  {
+   "nom": "GÂTEAU AU FROMAGE | CHEESECAKE",
+   "prix": 16.99
+  },
+  {
+   "nom": "SAUCISSES FRAÎCHES | FRESH SAUSAGES",
+   "prix": 5.99
+  },
+  {
+   "nom": "CHAIR DE HOMARD CUITE ÉMINCÉE | MINCED COOKED LOBSTER MEAT",
+   "prix": 4.99
+  },
+  {
+   "nom": "BOLOGNE SELECTION | SELECTION BOLOGNA",
+   "prix": 5.49
+  },
+  {
+   "nom": "CROUSTILLES DE LÉGUMES VIVA YUM YUM | YUM YUM VIVA VEGGIE CHIPS",
+   "prix": 3.99
+  },
+  {
+   "nom": "PLATEAU MINI-BROCHETTES FESTIVES",
+   "prix": 26.99
+  },
+  {
+   "nom": "BILLET DE LOTERIE CÉLÉBRATION 2027 | CÉLÉBRATION 2027 LOTTERY TICKET",
+   "prix": 25.0
+  },
+  {
+   "nom": "SANDWICH SMUCKER'S UNCRUSTABLES | SMUCKER'S UNCRUSTABLES SANDWICH",
+   "prix": 5.49
+  },
+  {
+   "nom": "COQUILLE DE FRUITS DE MER | FROZEN SEAFOOD SHELL",
+   "prix": 3.99
+  },
+  {
+   "nom": "KNORR® BOLS DE RIZ-PÂTE | KNORR",
+   "prix": 2.99
+  },
+  {
+   "nom": "CUISSES DE POULET DE GRAIN BIOLOGIQUE MIEUX-ÊTRE | LIFE SMART ORGANIC GRAIN-FED CHICKEN LEGS",
+   "prix": 6.99
+  },
+  {
+   "nom": "MINI CONCOMBRES BIOLOGIQUES | BABY CUCUMBERS",
+   "prix": 4.99
+  },
+  {
+   "nom": "DÎNER KRAFT | KRAFT DINNER",
+   "prix": 2.0
+  },
+  {
+   "nom": "AVOCATS | AVOCADOS",
+   "prix": 9.99
+  },
+  {
+   "nom": "MUFFINS ANGLAIS POM | POM ENGLISH MUFFINS",
+   "prix": 8.0
+  },
+  {
+   "nom": "HUMMUS FONTAINE SANTÉ | FONTAINE SANTÉ HUMMUS",
+   "prix": 6.99
+  },
+  {
+   "nom": "MINI CONCOMBRES | MINI CUCUMBERS",
+   "prix": 3.99
+  },
+  {
+   "nom": "ÉPINETTE NAINE DE L'ALBERTA | ALBERTA DWARF SPRUCE",
+   "prix": 9.99
+  },
+  {
+   "nom": "CRÈME GLACÉE HÄAGEN-DAZS | HÄAGEN-DAZS ICE",
+   "prix": 9.99
+  },
+  {
+   "nom": "SECTION DE CRABE DES NEIGES | SNOW CRAB SECTION",
+   "prix": 4.49
+  },
+  {
+   "nom": "BOUCHÉES DE CHOCOLAT FERRERO ROCHER | FERRERO ROCHER CHOCOLATE BITES",
+   "prix": 9.99
+  },
+  {
+   "nom": "CROISSANTS 100 % BEURRE | 100% BUTTER CROISSANTS",
+   "prix": 5.99
+  },
+  {
+   "nom": "CHOUX DE BRUXELLES | BRUSSELS SPROUTS",
+   "prix": 3.99
+  },
+  {
+   "nom": "FIGUES FRAÎCHES | FRESH FIGS",
+   "prix": 14.99
+  },
+  {
+   "nom": "VIANDE POUR FONDUE SELECTION | SELECTION FROZEN MEAT FOR FONDUE",
+   "prix": 5.95
+  },
+  {
+   "nom": "SALADE SELECTION | SELECTION SALAD",
+   "prix": 4.99
+  },
+  {
+   "nom": "POISSONS ET FRUITS DE MER FRAIS",
+   "prix": null
+  },
+  {
+   "nom": "LAIT CONDENSÉ EAGLE BRAND | EAGLE BRAND CONDENSED MILK",
+   "prix": 4.79
+  },
+  {
+   "nom": "CARAMBOLE | CARAMBOLA",
+   "prix": 2.69
+  },
+  {
+   "nom": "BÛCHE | LOG",
+   "prix": 29.99
+  },
+  {
+   "nom": "BOISSON AU CAFÉ TREMA | TREMA COFFEE DRINK",
+   "prix": 2.77
+  },
+  {
+   "nom": "FROMAGE EMMENTAL IRRÉSISTIBLE | IRRÉSISTIBLE EMMENTAL CHEESE",
+   "prix": 13.99
+  },
+  {
+   "nom": "CHOCOLATS LINDT LINDOR | LINDT LINDOR CHOCOLATES",
+   "prix": 13.49
+  },
+  {
+   "nom": "PÂTES ALIMENTAIRES BARILLA | BARILLA PASTA",
+   "prix": 3.99
+  },
+  {
+   "nom": "LAIT FINEMENT FILTRÉ NATREL | NATREL FINE- FILTERED MILK",
+   "prix": 3.49
+  },
+  {
+   "nom": "YOGOURT SKYR SIGGI'S | SIGGI'S SKYR YOGURT",
+   "prix": 6.99
+  },
+  {
+   "nom": "POIRES BARTLETT | BARTLETT PEARS",
+   "prix": 2.48
+  },
+  {
+   "nom": "CLÉMENTINES AVEC TIGE ET FEUILLES | CLEMENTINES WITH STEM AND LEAVES",
+   "prix": 4.99
+  },
+  {
+   "nom": "COURONNE DE CREVETTES BLANCHES DU PACIFIQUE IRRÉSISTIBLE | IRRÉSISTIBLE FROZEN PACIFIC WHITE SHRIMP",
+   "prix": 9.0
+  },
+  {
+   "nom": "JAMBON CUIT EXTRA-MAIGRE LAFLEUR | LAFLEUR EXTRA LEAN COOKED HAM",
+   "prix": 2.79
+  },
+  {
+   "nom": "TRÈS GROSSE PAPAYE | JUMBO PAPAYA",
+   "prix": 1.99
+  },
+  {
+   "nom": "PÂTÉ TROIS VIANDES IRRÉSISTIBLE | IRRÉSISTIBLE FROZEN THREE-MEAT PIE",
+   "prix": 15.99
+  },
+  {
+   "nom": "PAIN CIABATTA | CIABATTA RUSTIQUE",
+   "prix": 3.99
+  },
+  {
+   "nom": "REPAS INDIVIDUEL DES FÊTES | INDIVIDUAL HOLIDAY MEALS",
+   "prix": 2.39
+  },
+  {
+   "nom": "TARTINADE BLEU & BON | BLEU & BON SPREAD",
+   "prix": 5.99
+  },
+  {
+   "nom": "NON OFFRES SUR UN PLATEAU",
+   "prix": null
+  },
+  {
+   "nom": "GARNITURE À TARTE E.D.SMITH | E.D.SMITH PIE FILLING",
    "prix": 6.49
   },
   {
-   "nom": "CRÈME GLACÉE IRRÉSISTIBLE |IRRESISTIBLE ICE CREAM",
-   "prix": 5.44
+   "nom": "FRAMBOISES OU MÛRES | RASPBERRIES OR BLACKBERRIES",
+   "prix": 1.99
+  },
+  {
+   "nom": "BEURRE SELECTION | SELECTION BUTTER",
+   "prix": 4.44
+  },
+  {
+   "nom": "CHAMPIGNONS BLANCS ENTIERS MIEUX‑ÊTRE BIOLOGIQUE | LIFE SMART ORGANIC WHITE MUSHROOMS",
+   "prix": 1.99
+  },
+  {
+   "nom": "TOURTIÈRE DU SAGUENAY-LAC-ST-JEAN MICHEL BARRETTE | MICHEL BARRETTE SAGUENAY‑LAC‑ST‑JEAN TOURTIERE",
+   "prix": 19.99
+  },
+  {
+   "nom": "CREVETTES SAUVAGES D'ARGENTINE IRRÉSISTIBLE | IRRESISTIBLE ARGENTINE WILD SHRIMP",
+   "prix": 5.99
+  },
+  {
+   "nom": "BIÈRE STELLA ARTOIS | BEER",
+   "prix": null
+  },
+  {
+   "nom": "JEUNE DINDON BUTTERBALL OU IRRÉSISTIBLE | BUTTERBALL, IRRÉSISTIBLE OR FLAMINGO FROZEN YOUNG TURKEY",
+   "prix": 2.49
+  },
+  {
+   "nom": "FILET DE SAUMON COHO | COHO SALMON FILLET",
+   "prix": 8.99
+  },
+  {
+   "nom": "2X LES POINTS A L'ACHAT DE 100$ ET PLUS",
+   "prix": null
+  },
+  {
+   "nom": "MACREUSE DE BOEUF MARINÉE STYLE KANSAS CITY",
+   "prix": null
+  },
+  {
+   "nom": "BAVETTE DE BŒUF | BEEF FLAP MEAT",
+   "prix": 24.99
+  },
+  {
+   "nom": "FONDUE AU FROMAGE SUISSE IRRÉSISTIBLE | IRRÉSISTIBLE SWISS CHEESE FONDUE",
+   "prix": 11.99
+  },
+  {
+   "nom": "BARRES VAL NATURE | NATURE VALLEY BARS",
+   "prix": 6.99
+  },
+  {
+   "nom": "FRIANDISES CHOCOLATÉES CADBURY | CADBURY CHOCOLATE TREATS",
+   "prix": 1.25
+  },
+  {
+   "nom": "RAISINS VERTS SANS PÉPINS COTTON CANDY | COTTON CANDY SEEDLESS GREEN GRAPES",
+   "prix": 3.99
+  },
+  {
+   "nom": "PASTILLES DE CHOCOLAT FREDDO | FREDDO CHOCOLATE CHIPS",
+   "prix": 19.99
+  },
+  {
+   "nom": "MÉLANGE DE SALADE ATTITUDE | ATTITUDE SALAD MIX",
+   "prix": 8.99
+  },
+  {
+   "nom": "BÛCHE DES FÊTES | FESTIVE YULE LOG",
+   "prix": 29.99
+  },
+  {
+   "nom": "PLAQUEMINES (KAKIS) VANILLE OU SHARONI | VANILLA OR SHARONI PERSIMMONS",
+   "prix": 9.99
   }
  ]
 }
