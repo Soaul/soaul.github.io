@@ -118,38 +118,53 @@ details.arch .note{margin:6px 0 16px;color:var(--faint);font-size:13px}
 footer{margin-top:56px;padding-top:14px;border-top:3px double var(--rule-strong);color:var(--muted);font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
 footer p{margin:0;max-width:68ch}
 
-/* IaC et Azure : versions, changements cassants, retraits d'API */
-.iacalert{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin-top:22px;padding:10px 14px;border:1px solid var(--urgent);background:var(--urgent-bg);border-radius:3px;font-size:14px}
-.iacalert b{font:600 11px var(--f-body);text-transform:uppercase;letter-spacing:.12em;color:var(--urgent)}
-.iacalert a{color:var(--ink);border-bottom:1px solid var(--rule-strong)}
-.iacalert a:hover{border-color:var(--brass)}
-.iacalert span{color:var(--soft)}
-.vers{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border:1px solid var(--rule);margin-bottom:26px}
-.ver{display:block;padding:14px 16px;border-left:1px solid var(--rule)}
-.ver:first-child{border-left:0}
-.ver:hover{background:var(--hover)}
-.ver .n{font:500 11px var(--f-body);text-transform:uppercase;letter-spacing:.12em;color:var(--iac)}
-.ver .v{font-family:var(--f-head);font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em;margin:4px 0 2px;font-variant-numeric:tabular-nums}
-.ver .m{font:400 12px var(--f-mono);color:var(--faint);font-variant-numeric:tabular-nums}
-.ver .m .fresh{font-weight:500}
-.ver .k{display:inline-block;margin-top:6px}
-.sub{font:500 11px var(--f-body);text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:0 0 12px;padding-bottom:6px;border-bottom:1px solid var(--rule)}
-.iaccols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 32px}
-.iaccols>div:first-child{padding-right:32px;border-right:1px solid var(--rule)}
-.brief ul.notes{margin:2px 0 6px;padding-left:18px;color:var(--muted);font-size:13.5px}
-.brief ul.notes li{margin:2px 0}
-code{font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:.92em;color:var(--soft);background:#232220;padding:0 4px;border-radius:2px}
-.when.soon{color:var(--urgent)}
-.when.past{color:var(--faint);text-decoration:line-through}
-details.apiv{margin-top:14px;border-top:1px solid var(--rule);padding-top:10px}
-details.apiv summary{cursor:pointer;color:var(--muted);font:500 11px var(--f-body);text-transform:uppercase;letter-spacing:.14em;padding:4px 0}
-details.apiv .briefs{padding-top:10px}
+/* Radar IaC et Azure : colonne fixe à droite sur grand écran, carte dépliable en haut sur tablette et téléphone.
+   3 éléments au plus, rouge réservé à ce qui demande une action, état calme explicite. */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 290px;gap:0 36px;align-items:start}
+.radar{position:sticky;top:78px;margin-top:28px;border-top:3px solid var(--iac);padding-top:8px}
+.rhead{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;cursor:default}
+.rhead h2{font-family:var(--f-head);font-weight:700;font-size:20px;letter-spacing:-.01em;margin:0;color:var(--ink)}
+.rhead h2 i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--iac);margin-right:8px;vertical-align:2px}
+.rstat{font:500 12.5px var(--f-body);color:var(--muted)}
+.rstat.act{color:var(--urgent)}
+.rchev{display:none;margin-left:auto;color:var(--muted);font-size:14px;transition:transform .15s}
+.rbody{margin-top:12px}
+.ritems{list-style:none;margin:0;padding:0}
+.ri{display:grid;grid-template-columns:52px minmax(0,1fr) auto;gap:2px 10px;align-items:start;padding:11px 0;border-top:1px solid var(--rule)}
+.ri:first-child{border-top:0;padding-top:2px}
+.rw b{display:block;font:600 17px var(--f-head);line-height:1.15;color:var(--soft);font-variant-numeric:tabular-nums}
+.rw span{display:block;font:400 11px var(--f-mono);color:var(--faint);line-height:1.3}
+.ri.hot .rw b{color:var(--urgent)}
+.ra{display:block;font:600 14.5px/1.3 var(--f-head);color:var(--ink)}
+.ra:hover{text-decoration:underline;text-underline-offset:3px}
+.rsub{overflow-wrap:anywhere;font-size:12.5px;color:var(--muted);line-height:1.35;margin-top:2px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.vu{font:500 11.5px var(--f-body);color:var(--muted);background:none;border:1px solid var(--rule);border-radius:3px;padding:3px 8px;cursor:pointer;white-space:nowrap}
+.vu:hover{color:var(--ink);border-color:var(--brass)}
+.rcalm{margin:0;padding:12px 14px;border:1px solid var(--rule);border-radius:3px;font-size:14px;color:var(--soft)}
+.rcalm b{color:var(--it);font-weight:600}
+.rcalm span{display:block;color:var(--muted);font-size:12.5px;margin-top:2px}
+.rvers{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;margin:16px 0 0;padding-top:12px;border-top:1px solid var(--rule)}
+.rvers a{display:block}
+.rvers small{display:block;font:500 10.5px var(--f-body);text-transform:uppercase;letter-spacing:.12em;color:var(--iac)}
+.rvers b{font:600 15px var(--f-head);color:var(--ink);font-variant-numeric:tabular-nums}
+.rvers em{font-style:normal;font:600 10px var(--f-body);letter-spacing:.06em;color:var(--urgent);margin-left:6px;text-transform:uppercase}
+.rvers a:hover b{text-decoration:underline;text-underline-offset:3px}
+.rmore{display:block;margin-top:14px;padding:9px 12px;border:1px solid var(--rule);border-radius:3px;font:500 13px var(--f-body);color:var(--soft);text-align:center}
+.rmore:hover{border-color:var(--brass);color:var(--ink)}
+.rupd{margin-top:8px;font:400 11.5px var(--f-mono);color:var(--faint);text-align:center}
+.tab small.act{color:var(--urgent);font-weight:600}
+@media (max-width:1099px){
+  .cols{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .radar{order:-1;position:static;margin-top:18px;border:1px solid var(--rule);border-left:3px solid var(--iac);border-radius:0;padding:12px 14px}
+  .rhead{cursor:pointer}
+  .rhead h2{font-size:17px}
+  .rchev{display:inline}
+  .radar:not(.open) .rbody{display:none}
+  .radar.open .rchev{transform:rotate(180deg)}
+}
 
 @media (max-width:900px){
-  .unegrid,.tgrid,.iaccols{grid-template-columns:minmax(0,1fr)}
-  .iaccols>div:first-child{padding-right:0;border-right:0;padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid var(--rule)}
-  .ver{border-left:0;border-top:1px solid var(--rule)}
-  .ver:first-child{border-top:0}
+  .unegrid,.tgrid{grid-template-columns:minmax(0,1fr)}
   .lead,.tlead{padding-right:0;border-right:0;padding-bottom:20px;margin-bottom:20px;border-bottom:1px solid var(--rule)}
   .tgrid.solo .tlead{border-bottom:0;margin-bottom:0}
   .tools{justify-content:flex-start}
@@ -181,8 +196,8 @@ details.apiv .briefs{padding-top:10px}
   </div>
 </nav>
 
-<div class="iacalert" id="iacalert" hidden></div>
-
+<div class="cols">
+<div class="colmain">
 <div class="une" id="une" hidden>
   <div class="label smallcaps">À la une</div>
   <div class="unegrid" id="unegrid"></div>
@@ -196,6 +211,9 @@ details.apiv .briefs{padding-top:10px}
   <div class="briefs" id="archlist"></div>
 </details>
 <p class="empty" id="none" hidden>Aucun article ne correspond. Efface la recherche ou désactive « Masquer les lus ».</p>
+</div>
+<aside class="radar" id="radar" aria-label="IaC et Azure : actions à faire" hidden></aside>
+</div>
 
 <footer>
   <p>Articles de sources reconnues. Quand seul le mois est connu, la date l’indique. Les résumés sont rédigés d’après la page source. Les articles ouverts sont marqués comme lus sur cet appareil.</p>
@@ -203,8 +221,9 @@ details.apiv .briefs{padding-top:10px}
 </footer>
 </div>
 
+<script src="iac.js"></script>
 <script>
-let DATA = null, ARCH = {}, VERS = null;  // ARCH : archive.json ; VERS : versions.json (IaC et Azure), chargés en arrière-plan
+let DATA = null, ARCH = {}, VERS = null, RADAR = null;  // ARCH : archive.json ; VERS : versions.json (IaC et Azure) ; chargés en arrière-plan
 
 const $ = s => document.querySelector(s);
 const MOIS = ["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
@@ -285,118 +304,59 @@ function renderArchive(scope){
   return items.length;
 }
 
-// ---------- IaC et Azure (versions.json, produit sans IA par scripts/versions.py) ----------
-const IAC = {id:"iac", label:"IaC et Azure", color:"--iac"};
-const HOT = ["Version majeure","Changement cassant"];
-const daysTo = d => -dayDiff(d.length === 10 ? d : d + "-28");
-function withCode(parent, text){  // `texte` → <code>
-  String(text).split("`").forEach((part, n) => { if(part) parent.append(n % 2 ? el("code",null,part) : document.createTextNode(part)); });
-  return parent;
-}
-const evText = e => [e.label, e.v, e.k, ...(e.notes||[])].join(" ");
-const reText = r => [r.t, r.x, r.k, r.api ? "API" : "", ...(r.cats||[])].join(" ");
-function iacMatch(text, u){
-  const q = query.trim().toLowerCase();
-  return (!q || text.toLowerCase().includes(q)) && (!hideRead || !read.has(u));
-}
-function iacKicker(k){ return el("span","k" + (HOT.includes(k) || k === "Urgent" ? " urgent" : ""), k); }
-function evBrief(e){
-  const a = el("a","brief"); track(a, e);
-  const w = whenText(e.d), wn = el("div","when");
-  wn.append(document.createTextNode(w.rel), el("span","abs",w.abs)); if(w.fresh) wn.style.color = "var(--brass)";
-  const b = el("div"); b.append(el("h4",null,e.label + " " + e.v));
-  const ul = el("ul","notes");
-  (e.notes||[]).forEach(n => ul.append(withCode(el("li"), n)));
-  if(e.more) ul.append(el("li",null,"… et " + e.more + " autre" + (e.more > 1 ? "s" : "") + " dans les notes de version"));
-  b.append(ul);
-  const meta = el("div","kicker"); meta.style.setProperty("--c","var(--muted)");
-  meta.append(iacKicker(e.k), el("span","byline","Notes de version GitHub"));
-  b.append(meta); a.append(wn, b); return a;
-}
-function reBrief(r){
-  const a = el("a","brief"); track(a, r);
-  const wn = el("div","when");
-  if(r.due){
-    const n = daysTo(r.due), [y,m,j] = r.due.split("-").map(Number);
-    wn.append(document.createTextNode(n < 0 ? "échu" : n === 0 ? "aujourd’hui" : "dans " + n + " j"));
-    wn.append(el("span","abs",(r.due.length === 10 ? j + " " : "") + MOIS[m-1] + " " + y));
-    if(n < 0) wn.classList.add("past"); else if(n <= 90) wn.classList.add("soon");
-  } else wn.append(document.createTextNode("date à confirmer"));
-  const b = el("div"); b.append(el("h4",null,r.t));
-  if(r.x) b.append(el("p",null,r.x));
-  const meta = el("div","kicker"); meta.style.setProperty("--c","var(--muted)");
-  meta.append(iacKicker(r.k));
-  if(r.api){ const t = el("span","k","API"); t.style.color = "var(--iac)"; meta.append(t); }
-  const w = whenText(r.d); meta.append(el("span","byline","Azure Updates · annoncé " + (r.d.length === 10 ? w.abs : w.rel)));
-  b.append(meta); a.append(wn, b); return a;
-}
-// Alerte en haut de page : version majeure, changement cassant ou retrait d'API détectés depuis 7 jours au plus
-function renderIacAlert(){
-  const box = $("#iacalert"); box.textContent = "";
-  const recent = d => dayDiff(d) <= 7;
-  const hits = !VERS ? [] : [
-    ...VERS.events.filter(e => HOT.includes(e.k) && recent(e.seen || e.d) && recent(e.d)).map(e => ({t: e.label + " " + e.v + " : " + e.k.toLowerCase(), u: e.u})),
-    ...VERS.retirements.filter(r => (r.api || r.k === "Changement cassant") && recent(r.seen || r.d) && recent(r.d)).map(r => ({t: r.t, u: r.u}))
-  ].filter(h => !read.has(h.u));
-  box.hidden = !hits.length || !!query.trim() || !(active === "all" || active === "iac");
-  if(box.hidden) return;
-  box.append(el("b",null,"Alerte IaC et Azure"));
-  hits.slice(0,3).forEach((h, n) => { if(n) box.append(el("span",null,"·")); const a = el("a",null,h.t); track(a, h); box.append(a); });
-  if(hits.length > 3){ const a = el("a",null,"+ " + (hits.length - 3) + " autres"); a.href = "#s-iac"; box.append(a); }
-}
-function iacPanel(){
-  if(!VERS) return {node: null, shown: 0};
-  const q = query.trim();
-  const sec = el("section","topic"); sec.id = "s-iac"; sec.style.setProperty("--c","var(--iac)");
-  const th = el("div","th"), h = el("h2"); h.append(el("i"), document.createTextNode(IAC.label));
-  const [vy,vm,vd] = VERS.updated.split("-").map(Number);
-  th.append(h, el("span",null,"Versions, changements cassants, retraits d’API · vérifié le " + vd + " " + MOIS[vm-1])); sec.append(th);
-  let shown = 0;
-  if(!q){
-    const vers = el("div","vers");
-    VERS.tools.forEach(t => {
-      const a = el("a","ver"); a.href = t.latest.u; a.target = "_blank"; a.rel = "noopener noreferrer";
-      const w = whenText(t.latest.d), m = el("div","m");
-      m.append(el("span", w.fresh ? "fresh" : null, w.rel));
-      if(t.major){ const [y,mo,j] = t.major.d.split("-").map(Number); m.append(document.createTextNode(" · " + t.major.v.split(".")[0] + ".x depuis " + j + " " + MOIS[mo-1] + " " + y)); }
-      a.append(el("div","n",t.label), el("div","v",t.latest.v), m);
-      if(t.major && dayDiff(t.major.d) <= 30){ const k = el("div","kicker"); k.append(iacKicker("Version majeure")); a.append(k); }
-      vers.append(a);
+// ---------- Radar IaC et Azure (logique commune dans iac.js) ----------
+let radarOpen = null;  // null : ouverture automatique seulement en cas d'urgence (sur petit écran)
+function renderRadar(){
+  const box = $("#radar");
+  if(!VERS || !window.EnkiIAC){ box.hidden = true; return; }
+  const I = EnkiIAC; RADAR = I.build(VERS);
+  const acts = RADAR.actions, shown = [...acts, ...RADAR.watch].slice(0, 3);
+  box.hidden = false; box.textContent = "";
+  if(radarOpen === null) box.classList.toggle("open", acts.some(a => a.urgent));
+  else box.classList.toggle("open", radarOpen);
+  const head = el("button","rhead"); head.type = "button";
+  head.setAttribute("aria-expanded", String(box.classList.contains("open")));
+  const h = el("h2"); h.append(el("i"), document.createTextNode("IaC et Azure"));
+  const st = el("span","rstat" + (acts.length ? " act" : ""), acts.length ? acts.length + " action" + (acts.length > 1 ? "s" : "") + " à faire" : "Tout est à jour");
+  head.append(h, st, el("span","rchev","▾"));
+  head.onclick = () => { radarOpen = !box.classList.contains("open"); box.classList.toggle("open", radarOpen); head.setAttribute("aria-expanded", String(radarOpen)); };
+  box.append(head);
+  const body = el("div","rbody");
+  if(shown.length){
+    const ul = el("ul","ritems");
+    shown.forEach(it => {
+      const w = I.whenParts(it), li = el("li","ri" + (it.hot ? " hot" : ""));
+      const wc = el("div","rw"); wc.append(el("b",null,w.big), el("span",null,w.small));
+      const c = el("div"), a = el("a","ra",it.action); a.href = it.u; a.target = "_blank"; a.rel = "noopener noreferrer";
+      c.append(a, el("div","rsub",it.subject));
+      const b = el("button","vu","Vu"); b.type = "button"; b.title = "Retirer du radar (revient sous 30 jours de l’échéance)";
+      b.setAttribute("aria-label","Marquer comme vu : " + it.action);
+      b.onclick = () => { I.setVu(it, true); renderRadar(); updateCounts(); };
+      li.append(wc, c, b); ul.append(li);
     });
-    sec.append(vers);
+    body.append(ul);
   }
-  const cols = el("div","iaccols");
-  const left = el("div"), right = el("div");
-  const evs = VERS.events.filter(e => e.k !== "Version d'API" && iacMatch(evText(e), e.u)).slice(0, q ? 50 : 12);
-  const apis = VERS.events.filter(e => e.k === "Version d'API" && iacMatch(evText(e), e.u));
-  const res = VERS.retirements.filter(r => iacMatch(reText(r), r.u));
-  left.append(el("div","sub","Changements à surveiller dans Terraform et les providers"));
-  const l1 = el("div","briefs"); evs.forEach(e => l1.append(evBrief(e))); left.append(l1);
-  if(!evs.length) left.append(el("div","empty","Aucun changement cassant ni dépréciation récents."));
-  if(apis.length){
-    const d = el("details","apiv"); if(q) d.open = true;
-    d.append(el("summary",null,"Nouvelles versions d’API Azure dans les providers (" + apis.length + ")"));
-    const l = el("div","briefs"); apis.forEach(e => l.append(evBrief(e))); d.append(l); left.append(d);
+  if(!acts.length){
+    // état calme : dit clairement qu'il n'y a rien à faire ; les éléments affichés en dessous sont seulement à surveiller
+    const p = el("p","rcalm"); p.append(el("b",null,"✓ Rien à faire pour l’instant"));
+    if(shown.length) p.append(el("span",null,"À surveiller, sans urgence :"));
+    else if(RADAR.next) p.append(el("span",null,"Prochain retrait Azure dans " + RADAR.next.left + " j (" + I.dateText(RADAR.next.due) + ")"));
+    body.prepend(p);
+    if(shown.length) p.style.marginBottom = "8px";
   }
-  right.append(el("div","sub","Retraits et changements cassants Azure, par échéance"));
-  const l2 = el("div","briefs"); res.forEach(r => l2.append(reBrief(r))); right.append(l2);
-  if(!res.length) right.append(el("div","empty", q ? "Aucun retrait ne correspond." : "Aucun retrait annoncé pour l’instant."));
-  cols.append(left, right); sec.append(cols);
-  const src = el("details","srcs"); src.append(el("summary",null,"Sources (" + (VERS.tools.length + 1) + ")"));
-  const ch = el("div","chips");
-  [...VERS.tools.map(t => ({t: t.label + " : versions", u: "https://github.com/" + t.repo + "/releases"})),
-   ...VERS.tools.map(t => ({t: t.label + " : guides de migration", u: t.guide})),
-   {t:"Azure Updates : retraits", u:"https://azure.microsoft.com/updates?filters=%5B%22Retirements%22%5D"}]
-    .forEach(s => { const l = el("a",null,s.t); l.href = s.u; l.target = "_blank"; l.rel = "noopener noreferrer"; ch.append(l); });
-  src.append(ch); sec.append(src);
-  shown = evs.length + apis.length + res.length;
-  if(q && !shown) return {node: null, shown: 0};
-  return {node: sec, shown};
-}
-function iacUnread(){
-  if(!VERS) return 0;
-  return VERS.events.filter(e => e.k !== "Version d'API" && dayDiff(e.d) <= 30 && !read.has(e.u)).length
-       + VERS.retirements.filter(r => r.due && daysTo(r.due) >= 0 && daysTo(r.due) <= 90 && !read.has(r.u)).length;
+  const vers = el("div","rvers");
+  VERS.tools.forEach(t => {
+    const a = el("a"); a.href = t.latest.u; a.target = "_blank"; a.rel = "noopener noreferrer";
+    a.append(el("small",null,t.label), el("b",null,t.latest.v));
+    if(t.major && I.age(t.major.d) <= 30) a.append(el("em",null,"majeure"));
+    vers.append(a);
+  });
+  body.append(vers);
+  const more = el("a","rmore","Tout voir : " + RADAR.retraits.length + " retraits, " + RADAR.changements.filter(c => c.k !== "Version d'API").length + " changements →");
+  more.href = "iac.html"; body.append(more);
+  const [y,m,d] = VERS.updated.split("-").map(Number);
+  body.append(el("div","rupd","Vérifié le " + d + " " + I.MOIS[m-1] + " · sources officielles"));
+  box.append(body);
 }
 function updateCounts(){
   let total = 0, unread = 0;
@@ -404,7 +364,7 @@ function updateCounts(){
   $("#counts").textContent = total + " articles · " + unread + " non lus";
   document.querySelectorAll(".tab small").forEach(s => {
     const id = s.dataset.id;
-    if(id === "iac"){ s.textContent = iacUnread() || ""; return; }
+    if(id === "iac"){ const n = RADAR ? RADAR.actions.length : 0; s.textContent = n || ""; s.classList.toggle("act", n > 0); return; }
     const items = id === "all" ? DATA.topics.flatMap(t => t.items) : DATA.topics.find(t => t.id === id).items;
     s.textContent = items.filter(i => !read.has(i.u)).length;
   });
@@ -415,12 +375,6 @@ function render(){
   const q = query.trim();
   const scope = DATA.topics.filter(t => active === "all" || t.id === active);
   let shown = 0;
-  renderIacAlert();
-  if(active === "all" || active === "iac"){
-    const p = iacPanel();
-    if(p.node) main.append(p.node);
-    shown += p.shown;
-  }
 
   if(!q){
     const tops = scope.flatMap(tp => tp.items.filter(i => i.top && matches(i)).map(i => ({i, tp}))).sort((a,b) => a.i.top - b.i.top);
@@ -461,7 +415,7 @@ function render(){
 }
 function tabs(){
   const box = $("#tabs");
-  [{id:"all",label:"Toute l’actualité"}, ...DATA.topics, IAC].forEach(t => {
+  [{id:"all",label:"Toute l’actualité"}, ...DATA.topics].forEach(t => {
     const b = el("button","tab"); b.type = "button"; b.append(document.createTextNode(t.label));
     const s = el("small"); s.dataset.id = t.id; b.append(s);
     b.setAttribute("aria-pressed", String(t.id === active));
@@ -471,6 +425,9 @@ function tabs(){
     };
     box.append(b);
   });
+  // IaC et Azure a sa propre page ; l'onglet y mène, avec le nombre d'actions à faire
+  const a = el("a","tab"); a.href = "iac.html"; a.append(document.createTextNode("IaC et Azure"));
+  const s = el("small"); s.dataset.id = "iac"; a.append(s); box.append(a);
 }
 $("#arch").addEventListener("toggle", () => {
   if(!$("#arch").open) archAuto = false;
@@ -486,7 +443,7 @@ const [uy,um,ud] = DATA.updated.split("-").map(Number);
 $("#upd").textContent = "Dernière collecte : " + ud + " " + MOIS[um-1] + " " + uy;
 tabs(); render();
 fetch("archive.json",{cache:"no-store"}).then(r => r.ok ? r.json() : {}).then(a => { ARCH = (a && a.topics) || {}; render(); }).catch(() => {});
-fetch("versions.json",{cache:"no-store"}).then(r => r.ok ? r.json() : null).then(v => { if(v && v.tools){ VERS = v; render(); } }).catch(() => {});
+if(window.EnkiIAC) EnkiIAC.load().then(v => { if(v){ VERS = v; renderRadar(); updateCounts(); } });
 }
 fetch("data.json",{cache:"no-store"}).then(r => r.json()).then(d => { DATA = d; start(); }).catch(() => { const n = document.querySelector("#none"); n.textContent = "Impossible de charger data.json."; n.hidden = false; });
 </script>

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="EnkiFlux · IaC et Azure : versions de Terraform et des providers Azure, changements cassants, retraits d'API Azure par échéance.">
+<title>IaC et Azure · EnkiFlux</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="theme-color" content="#121212">
+<style>html{background:#121212}</style>
+</head>
+<body>
+<style>
+/* Même direction que l'accueil (anthracite, ivoire, laiton). Page de travail : une ligne par chose à faire,
+   les jours restants en gros à gauche, le rouge seulement pour ce qui demande une action. */
+:root{
+  color-scheme:dark;
+  --bg:#121212; --paper:#181817; --ink:#ece9e3; --soft:#c9c5bd; --muted:#9a968e; --faint:#6f6b64; --rule:#34322f; --rule-strong:#57534d; --hover:#201f1d;
+  --brass:#c9a85c; --urgent:#e0786e; --urgent-bg:#3a1f1c; --ok:#8fc3a0; --iac:#7cbcc8;
+  --f:"Segoe UI","Segoe UI Variable Text",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --mono:ui-monospace,"Cascadia Code",Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:15px;line-height:1.55;
+  padding-block:0 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1080px;margin:0 auto}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.num{font-variant-numeric:tabular-nums}
+
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:22px 0 10px;border-bottom:1px solid var(--rule);font-size:13px;color:var(--muted)}
+.top a.home{font:700 18px var(--f);color:var(--ink);letter-spacing:-.01em}
+.top a.home:hover{color:var(--brass)}
+header.h{padding:26px 0 18px;border-bottom:3px solid var(--iac)}
+header.h h1{font-weight:700;font-size:clamp(32px,6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+header.h p{margin:0;color:var(--soft);font-size:16px;max-width:62ch}
+
+.status{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:22px 0 0;padding:14px 16px;border:1px solid var(--rule);border-radius:3px;font-size:16px}
+.status b{font-weight:700}
+.status.act{border-color:var(--urgent);background:var(--urgent-bg)}
+.status.act b{color:var(--urgent)}
+.status.calm b{color:var(--ok)}
+.status span{color:var(--soft)}
+
+h2.sec{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);margin:34px 0 12px;padding-bottom:8px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+h2.sec small{font-weight:400;letter-spacing:0;text-transform:none;font-size:12.5px;color:var(--faint)}
+
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));border:1px solid var(--rule)}
+.tool{padding:14px 16px;border-left:1px solid var(--rule);display:flex;flex-direction:column;gap:4px;min-width:0}
+.tool:first-child{border-left:0}
+.tool .n{font:600 11px var(--f);text-transform:uppercase;letter-spacing:.12em;color:var(--iac)}
+.tool .v{font-weight:700;font-size:30px;line-height:1.1;letter-spacing:-.01em}
+.tool .v a:hover{text-decoration:underline;text-underline-offset:4px}
+.tool .m{font-size:12.5px;color:var(--faint)}
+.tool .maj{display:inline-block;font:600 10.5px var(--f);letter-spacing:.08em;text-transform:uppercase;color:var(--urgent);border:1px solid var(--urgent);background:var(--urgent-bg);padding:1px 6px;border-radius:2px;margin-left:6px;vertical-align:2px}
+.copy{display:flex;align-items:center;gap:6px;margin-top:6px;min-width:0}
+.copy code{flex:1;min-width:0;overflow-wrap:anywhere;font:13px var(--mono);color:var(--soft);background:#1f1e1c;border:1px solid var(--rule);border-radius:3px;padding:5px 8px}
+.btn{font:500 12.5px var(--f);color:var(--soft);background:transparent;border:1px solid var(--rule);padding:6px 10px;border-radius:3px;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--brass);color:var(--ink)}
+.btn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.tool .links{display:flex;gap:14px;margin-top:6px;font-size:12.5px}
+.tool .links a{color:var(--muted);border-bottom:1px solid var(--rule-strong)}
+.tool .links a:hover{color:var(--brass);border-color:var(--brass)}
+
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 0;margin-top:30px;border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+#q{flex:1 1 220px;max-width:340px;font:14px var(--f);padding:7px 11px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);color:var(--ink)}
+#q::placeholder{color:var(--faint)}
+.spacer{flex:1}
+
+.list{list-style:none;margin:0;padding:0}
+.it{display:grid;grid-template-columns:78px minmax(0,1fr);gap:4px 18px;padding:16px 0;border-top:1px solid var(--rule);scroll-margin-top:80px}
+.it:first-child{border-top:0}
+.it.vu{opacity:.5}
+.it.flash{background:var(--hover);box-shadow:-12px 0 0 var(--hover),12px 0 0 var(--hover)}
+.w b{display:block;font-weight:700;font-size:24px;line-height:1.1;color:var(--soft);letter-spacing:-.01em}
+.w span{display:block;font-size:12px;color:var(--faint);line-height:1.35;margin-top:2px}
+.it.hot .w b{color:var(--urgent)}
+.it.past .w b{color:var(--faint);text-decoration:line-through}
+.it h3{font-size:18px;line-height:1.28;font-weight:650;margin:0 0 3px;letter-spacing:-.005em}
+.it h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+.it .sub{margin:0 0 4px;color:var(--muted);font-size:14px}
+.it .x{margin:0 0 6px;color:var(--muted);font-size:13.5px}
+.it ul{margin:2px 0 8px;padding-left:18px;color:var(--muted);font-size:13.5px}
+.it li{margin:2px 0}
+.it code,.it .sub code{font:12.5px var(--mono);color:var(--soft);background:#232220;padding:0 4px;border-radius:2px;overflow-wrap:anywhere}
+.it>div{min-width:0}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:12px;color:var(--faint)}
+.k{font:600 10.5px var(--f);letter-spacing:.08em;text-transform:uppercase;padding:1px 7px;border:1px solid var(--rule-strong);border-radius:2px;color:var(--soft)}
+.k.hot{color:var(--urgent);border-color:var(--urgent);background:var(--urgent-bg)}
+.k.api{color:var(--iac);border-color:var(--iac)}
+.acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.acts .btn{padding:4px 9px;font-size:12px}
+.empty{padding:18px 0;color:var(--muted)}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:8px 14px;border-radius:3px;font-size:13.5px;opacity:0;transition:opacity .15s;pointer-events:none}
+.toast.on{opacity:1}
+footer{margin-top:48px;padding-top:14px;border-top:3px double var(--rule-strong);color:var(--muted);font-size:13px}
+footer p{margin:0 0 8px;max-width:72ch}
+footer .src{display:flex;flex-wrap:wrap;gap:4px 16px}
+footer .src a{color:var(--soft);border-bottom:1px solid var(--rule-strong)}
+footer .src a:hover{color:var(--brass);border-color:var(--brass)}
+
+@media (max-width:640px){
+  .tool{border-left:0;border-top:1px solid var(--rule)}
+  .tool:first-child{border-top:0}
+  .it{grid-template-columns:58px minmax(0,1fr);gap:4px 12px}
+  .w b{font-size:19px}
+  .it h3{font-size:16.5px}
+  #q{max-width:none;flex-basis:100%}
+  .bar{position:static}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.toast{transition:none}}
+</style>
+
+<div class="wrap">
+<div class="top"><a class="home" href="./">← EnkiFlux</a><span id="upd" class="num"></span></div>
+<header class="h">
+  <h1>IaC et Azure</h1>
+  <p>Versions de Terraform et des providers Azure, changements cassants et retraits Azure, triés par ce qu’il faut faire en premier.</p>
+</header>
+<div class="status" id="status" hidden></div>
+
+<h2 class="sec">Versions actuelles <small>contrainte prête à copier</small></h2>
+<div class="tools" id="tools"></div>
+
+<div class="bar">
+  <div class="chips" id="chips" role="group" aria-label="Filtrer"></div>
+  <span class="spacer"></span>
+  <input id="q" type="search" placeholder="Rechercher (AKS, Storage, azurerm…)" aria-label="Rechercher">
+  <button class="btn" id="hidevu" type="button" aria-pressed="false">Masquer les vus</button>
+</div>
+
+<div id="lists"></div>
+<p class="empty" id="none" hidden>Rien ne correspond. Change de filtre ou efface la recherche.</p>
+
+<footer>
+  <p>Données lues directement aux sources officielles, deux fois par jour : notes de version GitHub de HashiCorp et Microsoft, et flux Azure Updates. Aucune réécriture par IA. Les titres des retraits sont ceux de Microsoft.</p>
+  <p>« Vu » retire un élément de ta liste sur cet appareil. Un retrait vu revient quand son échéance passe sous 30 jours.</p>
+  <div class="src" id="src"></div>
+</footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="iac.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, cls, text) => { const n = document.createElement(tag); if(cls) n.className = cls; if(text != null) n.textContent = text; return n; };
+const withCode = (parent, text) => { String(text).split("`").forEach((p, n) => { if(p) parent.append(n % 2 ? el("code",null,p) : document.createTextNode(p)); }); return parent; };
+const I = window.EnkiIAC;
+let V = null, M = null, filter = "important", query = "", hideVu = false;
+const FILTERS = [
+  {id:"important", label:"Important", test: it => it.k !== "Version d'API" && it.k !== "Nouvelle version"},
+  {id:"faire", label:"À faire", test: it => it.hot},
+  {id:"retraits", label:"Retraits Azure", test: it => it.type === "retrait"},
+  {id:"cassants", label:"Majeures et cassants", test: it => I.HOT.includes(it.k)},
+  {id:"deprec", label:"Dépréciations", test: it => it.k === "Dépréciation" || it.k === "Note de migration"},
+  {id:"api", label:"Versions d’API", test: it => it.k === "Version d'API"},
+  {id:"tout", label:"Tout", test: () => true}
+];
+function toast(t){ const n = $("#toast"); n.textContent = t; n.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => n.classList.remove("on"), 1600); }
+function copy(text, msg){
+  const done = () => toast(msg);
+  if(navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => fallback());
+  else fallback();
+  function fallback(){ const t = el("textarea"); t.value = text; document.body.append(t); t.select(); try{ document.execCommand("copy"); done(); }catch(e){} t.remove(); }
+}
+function matches(it){
+  const q = query.trim().toLowerCase();
+  const text = [it.action, it.subject, it.x || "", it.k, ...(it.notes || []), ...(it.tags || []), it.api ? "API" : ""].join(" ").toLowerCase();
+  return FILTERS.find(f => f.id === filter).test(it) && (!q || text.includes(q)) && (!hideVu || !I.isVu(it));
+}
+function item(it){
+  const w = I.whenParts(it), vu = I.isVu(it);
+  const li = el("li","it" + (it.hot ? " hot" : "") + (w.cls === "past" ? " past" : "") + (vu ? " vu" : "")); li.id = it.id;
+  const wc = el("div","w"); wc.append(el("b","num",w.big), el("span",null,w.small));
+  const c = el("div");
+  const h = el("h3"), a = el("a",null,it.action); a.href = it.u; a.target = "_blank"; a.rel = "noopener noreferrer"; h.append(a); c.append(h);
+  c.append(withCode(el("p","sub"), it.subject));
+  if(it.x) c.append(el("p","x",it.x));
+  if(it.notes && it.notes.length && !(it.k === "Version majeure" || it.k === "Nouvelle version")){
+    const ul = el("ul"); it.notes.forEach(n => ul.append(withCode(el("li"), n)));
+    if(it.more) ul.append(el("li",null,"… et " + it.more + " autre" + (it.more > 1 ? "s" : "") + " dans les notes de version"));
+    c.append(ul);
+  }
+  const meta = el("div","meta");
+  meta.append(el("span","k" + (I.HOT.includes(it.k) || (it.type === "retrait" && it.hot) ? " hot" : ""), it.k));
+  if(it.api) meta.append(el("span","k api","API"));
+  (it.tags || []).forEach(t => meta.append(el("span",null,t)));
+  meta.append(el("span",null, it.type === "retrait" ? "Azure Updates · annoncé le " + I.dateText(it.d) : "Notes de version GitHub"));
+  c.append(meta);
+  const acts = el("div","acts");
+  const b = el("button","btn", vu ? "Remettre dans ma liste" : "Vu"); b.type = "button";
+  b.onclick = () => { I.setVu(it, !vu); render(); };
+  const src = el("a","btn", it.type === "retrait" ? "Annonce Microsoft" : "Notes de version"); src.href = it.u; src.target = "_blank"; src.rel = "noopener noreferrer";
+  acts.append(b, src);
+  if(it.guide && it.k === "Version majeure"){ const g = el("a","btn","Guide de migration"); g.href = it.guide; g.target = "_blank"; g.rel = "noopener noreferrer"; acts.append(g); }
+  const l = el("button","btn","Copier le lien"); l.type = "button";
+  l.onclick = () => copy(location.href.split("#")[0] + "#" + it.id, "Lien copié");
+  acts.append(l); c.append(acts);
+  li.append(wc, c); return li;
+}
+function section(title, note, items){
+  if(!items.length) return 0;
+  const h = el("h2","sec"); h.append(document.createTextNode(title), el("small",null,note)); $("#lists").append(h);
+  const ul = el("ul","list"); items.forEach(it => ul.append(item(it))); $("#lists").append(ul);
+  return items.length;
+}
+function render(){
+  M = I.build(V);
+  const st = $("#status"); st.hidden = false; st.textContent = "";
+  const n = M.actions.length;
+  st.className = "status " + (n ? "act" : "calm");
+  st.append(el("b",null, n ? n + " action" + (n > 1 ? "s" : "") + " à faire" : "✓ Rien à faire pour l’instant"));
+  st.append(el("span",null, M.next ? "Prochain retrait Azure dans " + M.next.left + " j (" + I.dateText(M.next.due) + ")" : "Aucun retrait daté à venir"));
+  $("#chips").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.id === filter)));
+  $("#lists").textContent = "";
+  let shown = 0;
+  const todo = M.actions.filter(matches);
+  const ids = new Set(todo.map(i => i.id));
+  if(filter !== "faire") shown += section("À faire en premier", "échéance proche ou changement cassant récent", todo);
+  else shown += section("À faire", "triés par urgence", todo);
+  if(filter !== "faire"){
+    shown += section("Retraits Azure", "par échéance", M.retraits.filter(it => !ids.has(it.id) && matches(it))
+      .sort((a,b) => ((a.left == null) - (b.left == null)) || ((a.left < 0) - (b.left < 0)) || (a.left ?? 0) - (b.left ?? 0)));
+    shown += section("Terraform et providers", "du plus récent au plus ancien", M.changements.filter(it => !ids.has(it.id) && matches(it)));
+  }
+  $("#none").hidden = !!shown;
+}
+function tools(){
+  const box = $("#tools"); box.textContent = "";
+  V.tools.forEach(t => {
+    const c = el("div","tool");
+    const n = el("div","n",t.label); c.append(n);
+    const v = el("div","v num"), a = el("a",null,t.latest.v); a.href = t.latest.u; a.target = "_blank"; a.rel = "noopener noreferrer"; v.append(a);
+    if(t.major && I.age(t.major.d) <= 30) v.append(el("span","maj","majeure"));
+    c.append(v);
+    const age = I.age(t.latest.d);
+    c.append(el("div","m", "publiée " + (age <= 0 ? "aujourd’hui" : age === 1 ? "hier" : "il y a " + age + " j") + (t.major ? " · " + t.major.v.split(".")[0] + ".x depuis le " + I.dateText(t.major.d) : "")));
+    const cp = el("div","copy"), code = el("code",null,I.constraint(t)), b = el("button","btn","Copier"); b.type = "button";
+    b.onclick = () => copy(code.textContent, "Contrainte " + t.label + " copiée");
+    cp.append(code, b); c.append(cp);
+    const links = el("div","links");
+    const r = el("a",null,"Versions"); r.href = "https://github.com/" + t.repo + "/releases"; r.target = "_blank"; r.rel = "noopener noreferrer";
+    const g = el("a",null,"Guides"); g.href = t.guide; g.target = "_blank"; g.rel = "noopener noreferrer";
+    links.append(r, g); c.append(links);
+    box.append(c);
+  });
+  const src = $("#src");
+  [...V.tools.map(t => ({t: t.label, u: "https://github.com/" + t.repo + "/releases"})),
+   {t: "Azure Updates : retraits", u: "https://azure.microsoft.com/updates?filters=%5B%22Retirements%22%5D"}]
+   .forEach(s => { const a = el("a",null,s.t); a.href = s.u; a.target = "_blank"; a.rel = "noopener noreferrer"; src.append(a); });
+  const [y,m,d] = V.updated.split("-").map(Number);
+  $("#upd").textContent = "Vérifié le " + d + " " + I.MOIS[m-1] + " " + y;
+}
+FILTERS.forEach(f => {
+  const b = el("button","btn",f.label); b.type = "button"; b.dataset.id = f.id;
+  b.onclick = () => { filter = f.id; render(); };
+  $("#chips").append(b);
+});
+$("#q").addEventListener("input", e => { query = e.target.value; render(); });
+$("#hidevu").addEventListener("click", e => { hideVu = !hideVu; e.currentTarget.setAttribute("aria-pressed", String(hideVu)); render(); });
+I.load().then(v => {
+  if(!v){ const n = $("#none"); n.textContent = "Impossible de charger versions.json."; n.hidden = false; return; }
+  V = v; tools(); filter = "important";
+  // lien permanent vers un élément : on passe sur « Tout » si le filtre courant le cache
+  const id = decodeURIComponent(location.hash.slice(1));
+  if(id && !I.build(V).all.some(it => it.id === id && FILTERS[0].test(it))) filter = "tout";
+  render();
+  if(id){ const t = document.getElementById(id); if(t){ t.classList.add("flash"); t.scrollIntoView({block:"center"}); setTimeout(() => t.classList.remove("flash"), 2500); } }
+});
+</script>
+</body>
+</html>
