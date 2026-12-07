@@ -112,52 +112,6 @@
   {
    "tool": "terraform",
    "label": "Terraform",
-   "v": "1.16.7",
-   "d": "2026-10-22",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.7",
-   "k": "Dépréciation",
-   "notes": [
-    "command/test: Avoid panic when testing schema w/ deprecated values"
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.16.7",
-   "d": "2026-10-22",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.7",
-   "k": "Note de migration",
-   "notes": [
-    "Terraform is now built with Go 1.26.10, which no longer trusts certificates issued through a set of compromised eMudhra intermediate CAs (CVE-2026-111943)"
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.17.0",
-   "d": "2026-10-21",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.17.0",
-   "k": "Note de migration",
-   "notes": [
-    "version: JSON output now includes a new `format_version` field, which will enable safer future changes of the command's JSON output format. It is assumed existing tooling ignores unknown fields and therefore this change should not be breaking in itself but we advice consumers to pay attention to `format_version` in future releases and/or use latest version of hashicorp/terraform-json & hashicorp/terraform-exec which does.",
-    "Terraform is now built with Go 1.26.10, which no longer trusts certificates issued through a set of compromised eMudhra intermediate CAs (CVE-2026-111943)",
-    "v1.16",
-    "v1.15",
-    "v1.14",
-    "v1.13",
-    "v1.12",
-    "v1.11"
-   ],
-   "more": 16,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
    "v": "1.17.0",
    "d": "2026-10-21",
    "u": "https://github.com/hashicorp/terraform/releases/tag/v1.17.0",
@@ -176,32 +130,6 @@
    "k": "Version d'API",
    "notes": [
     "dependencies: `costmanagement` - update API version to `2025-03-01`"
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.16.6",
-   "d": "2026-10-14",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.6",
-   "k": "Dépréciation",
-   "notes": [
-    "test: Allow module under test to use deprecated outputs."
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.16.6",
-   "d": "2026-10-14",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.6",
-   "k": "Note de migration",
-   "notes": [
-    "Prevent a HTTP/2 resource exhaustion via CVE-2026-78669. Exploitation would require a compromised (untrusted) provider/module registry. Such a threat is considered to be outside the perimeter of Terraform core security guarantees."
    ],
    "more": 0,
    "seen": "2026-12-07"
@@ -307,31 +235,11 @@
    "v": "1.16.0",
    "d": "2026-08-26",
    "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.0",
-   "k": "Dépréciation",
-   "notes": [
-    "Child module outputs with unreferenced deprecated nested attributes no longer return deprecation warnings."
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.16.0",
-   "d": "2026-08-26",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.0",
    "k": "Note de migration",
    "notes": [
-    "init: Errors due to incompatible `-upgrade` and `-lockfile=readonly` flags are now raised earlier in the init process.",
-    "`bastion_host_key` is now correctly applied by provisioners. Review your provisioner configurations to verify the configured key is correct before upgrading.",
-    "v1.15",
-    "v1.14",
-    "v1.13",
-    "v1.12",
-    "v1.11",
-    "v1.10"
+    "`bastion_host_key` is now correctly applied by provisioners. Review your provisioner configurations to verify the configured key is correct before upgrading."
    ],
-   "more": 15,
+   "more": 0,
    "seen": "2026-12-07"
   },
   {
@@ -344,19 +252,6 @@
    "notes": [
     "Terraform 1.16 est disponible."
    ],
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.15.9",
-   "d": "2026-08-19",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.15.9",
-   "k": "Note de migration",
-   "notes": [
-    "Update go-slug to v0.18.3 to mitigate CVE-2026-14978, which is a Unicode normalization issue that could lead to files not being correctly excluded via `.terraformignore` from upload to a Terraform Enterprise or HCP Terraform during a run"
-   ],
-   "more": 0,
    "seen": "2026-12-07"
   },
   {
@@ -389,34 +284,6 @@
   {
    "tool": "azurerm",
    "label": "azurerm",
-   "v": "5.0.0",
-   "d": "2026-07-28",
-   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.0.0",
-   "k": "Note de migration",
-   "notes": [
-    "Major Version**: Version 5.0 of the Azure Provider is a major version - some behaviours have changed and some deprecated fields/resources have been removed - please refer to the 5.0 upgrade guide for more information.",
-    "When upgrading to v5.0 of the AzureRM Provider, we recommend upgrading to the latest version of Terraform Core (which can be found here)."
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.15.8",
-   "d": "2026-07-08",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.15.8",
-   "k": "Note de migration",
-   "notes": [
-    "command/init: Provider installation was changed to enable future enhancements in the area. This effectively reverses the log message changes from v1.15. `initializing_provider_plugin_message` is being re-introduced to replace the short-lived two message types `initializing_provider_plugin_from_config_message` & `initializing_provider_plugin_from_state_message`. The change should not have any significant end-user impact aside from the command output.",
-    "command/init: Provider installation was changed to enable future enhancements in the area. This partially reverses the init event order changes from v1.15; module installation will now occur after the backend is initialized. The change should not have any significant end-user impact aside from the command output."
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "azurerm",
-   "label": "azurerm",
    "v": "4.79.0",
    "d": "2026-06-25",
    "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v4.79.0",
@@ -441,19 +308,6 @@
     "`azurerm_storage_container` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
     "`azurerm_storage_queue` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
     "`azurerm_storage_table` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property"
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "terraform",
-   "label": "Terraform",
-   "v": "1.15.6",
-   "d": "2026-06-10",
-   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.15.6",
-   "k": "Dépréciation",
-   "notes": [
-    "console: Fixed a panic caused by evaluating an expression involving deprecated values"
    ],
    "more": 0,
    "seen": "2026-12-07"
