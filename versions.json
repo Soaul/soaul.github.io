@@ -1,0 +1,513 @@
+{
+ "updated": "2026-12-07",
+ "tools": [
+  {
+   "id": "terraform",
+   "label": "Terraform",
+   "repo": "hashicorp/terraform",
+   "guide": "https://developer.hashicorp.com/terraform/language/upgrade-guides",
+   "latest": {
+    "v": "1.17.3",
+    "d": "2026-12-02",
+    "u": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3"
+   }
+  },
+  {
+   "id": "azurerm",
+   "label": "azurerm",
+   "repo": "hashicorp/terraform-provider-azurerm",
+   "guide": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/guides",
+   "latest": {
+    "v": "5.16.0",
+    "d": "2026-12-03",
+    "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.16.0"
+   },
+   "major": {
+    "v": "5.0.0",
+    "d": "2026-07-28",
+    "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.0.0"
+   }
+  },
+  {
+   "id": "azapi",
+   "label": "azapi",
+   "repo": "Azure/terraform-provider-azapi",
+   "guide": "https://registry.terraform.io/providers/Azure/azapi/latest/docs",
+   "latest": {
+    "v": "2.14.0",
+    "d": "2026-11-17",
+    "u": "https://github.com/Azure/terraform-provider-azapi/releases/tag/v2.14.0"
+   }
+  },
+  {
+   "id": "azuread",
+   "label": "azuread",
+   "repo": "hashicorp/terraform-provider-azuread",
+   "guide": "https://registry.terraform.io/providers/hashicorp/azuread/latest/docs",
+   "latest": {
+    "v": "3.10.0",
+    "d": "2026-09-24",
+    "u": "https://github.com/hashicorp/terraform-provider-azuread/releases/tag/v3.10.0"
+   },
+   "major": {
+    "v": "3.0.0",
+    "d": "2024-09-27",
+    "u": "https://github.com/hashicorp/terraform-provider-azuread/releases/tag/v3.0.0"
+   }
+  }
+ ],
+ "events": [
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.15.0",
+   "d": "2026-11-24",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.15.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `postgresql` - update API version to `2026-10-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.14.0",
+   "d": "2026-11-13",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.14.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `cdn` - update API version to `2026-10-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.13.0",
+   "d": "2026-11-05",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.13.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `containerservice` - update API version to `2026-07-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.12.0",
+   "d": "2026-10-29",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.12.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `datadog` - update API version to `2025-06-11`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.16.7",
+   "d": "2026-10-22",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.7",
+   "k": "Dépréciation",
+   "notes": [
+    "command/test: Avoid panic when testing schema w/ deprecated values"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.16.7",
+   "d": "2026-10-22",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.7",
+   "k": "Note de migration",
+   "notes": [
+    "Terraform is now built with Go 1.26.10, which no longer trusts certificates issued through a set of compromised eMudhra intermediate CAs (CVE-2026-111943)"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.17.0",
+   "d": "2026-10-21",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.17.0",
+   "k": "Note de migration",
+   "notes": [
+    "version: JSON output now includes a new `format_version` field, which will enable safer future changes of the command's JSON output format. It is assumed existing tooling ignores unknown fields and therefore this change should not be breaking in itself but we advice consumers to pay attention to `format_version` in future releases and/or use latest version of hashicorp/terraform-json & hashicorp/terraform-exec which does.",
+    "Terraform is now built with Go 1.26.10, which no longer trusts certificates issued through a set of compromised eMudhra intermediate CAs (CVE-2026-111943)",
+    "v1.16",
+    "v1.15",
+    "v1.14",
+    "v1.13",
+    "v1.12",
+    "v1.11"
+   ],
+   "more": 16,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.17.0",
+   "d": "2026-10-21",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.17.0",
+   "k": "Nouvelle version",
+   "notes": [
+    "Terraform 1.17 est disponible."
+   ],
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.10.0",
+   "d": "2026-10-15",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.10.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `costmanagement` - update API version to `2025-03-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.16.6",
+   "d": "2026-10-14",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.6",
+   "k": "Dépréciation",
+   "notes": [
+    "test: Allow module under test to use deprecated outputs."
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.16.6",
+   "d": "2026-10-14",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.6",
+   "k": "Note de migration",
+   "notes": [
+    "Prevent a HTTP/2 resource exhaustion via CVE-2026-78669. Exploitation would require a compromised (untrusted) provider/module registry. Such a threat is considered to be outside the perimeter of Terraform core security guarantees."
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.9.0",
+   "d": "2026-10-08",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.9.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `mssqlmanagedinstance` - update API version to `2025-01-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.8.0",
+   "d": "2026-10-01",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.8.0",
+   "k": "Dépréciation",
+   "notes": [
+    "`azurerm_storage_account` - prevent replacement of resource when `account_kind` changes from `StorageV2` to `Storage` as `Storage` is deprecated and can no longer be used to create accounts"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.8.0",
+   "d": "2026-10-01",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.8.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `communication` - update API version to `2026-03-18`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.7.0",
+   "d": "2026-09-24",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.7.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `network` - update API version to `2025-07-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.6.0",
+   "d": "2026-09-17",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.6.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `containers` - update API version to `2026-05-01`",
+    "dependencies: `qumulo` - update API version to `2026-04-16`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.4.0",
+   "d": "2026-09-03",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.4.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `azurerm_mongo_cluster` - update API version to `2026-06-01`",
+    "dependencies: `azurerm_mongo_cluster_firewall_rule` - update API version to `2026-06-01`",
+    "dependencies: `azurerm_mongo_cluster_user` - update API version to `2026-06-01`",
+    "dependencies: `netapp` - update API version to `2026-05-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.3.0",
+   "d": "2026-08-27",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.3.0",
+   "k": "Version d'API",
+   "notes": [
+    "dependencies: `sql` - update API version to `2025-01-01`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.16.0",
+   "d": "2026-08-26",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.0",
+   "k": "Dépréciation",
+   "notes": [
+    "Child module outputs with unreferenced deprecated nested attributes no longer return deprecation warnings."
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.16.0",
+   "d": "2026-08-26",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.0",
+   "k": "Note de migration",
+   "notes": [
+    "init: Errors due to incompatible `-upgrade` and `-lockfile=readonly` flags are now raised earlier in the init process.",
+    "`bastion_host_key` is now correctly applied by provisioners. Review your provisioner configurations to verify the configured key is correct before upgrading.",
+    "v1.15",
+    "v1.14",
+    "v1.13",
+    "v1.12",
+    "v1.11",
+    "v1.10"
+   ],
+   "more": 15,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.16.0",
+   "d": "2026-08-26",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.16.0",
+   "k": "Nouvelle version",
+   "notes": [
+    "Terraform 1.16 est disponible."
+   ],
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.15.9",
+   "d": "2026-08-19",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.15.9",
+   "k": "Note de migration",
+   "notes": [
+    "Update go-slug to v0.18.3 to mitigate CVE-2026-14978, which is a Unicode normalization issue that could lead to files not being correctly excluded via `.terraformignore` from upload to a Terraform Enterprise or HCP Terraform during a run"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.0.0",
+   "d": "2026-07-28",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.0.0",
+   "k": "Version majeure",
+   "notes": [
+    "Nouvelle version majeure 5.x : lire le guide de migration avant de mettre à jour la contrainte de version."
+   ],
+   "guide": "https://registry.terraform.io/providers/hashicorp/azurerm/latest/docs/guides",
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.0.0",
+   "d": "2026-07-28",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.0.0",
+   "k": "Dépréciation",
+   "notes": [
+    "`azurerm_container_registry` - the `trust_policy_enabled` property has been deprecated and removed from the provider",
+    "`azurerm_dashboard_grafana` - the `11` value for the `grafana_major_version` property has been deprecated and the property now supports `13`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "5.0.0",
+   "d": "2026-07-28",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v5.0.0",
+   "k": "Note de migration",
+   "notes": [
+    "Major Version**: Version 5.0 of the Azure Provider is a major version - some behaviours have changed and some deprecated fields/resources have been removed - please refer to the 5.0 upgrade guide for more information.",
+    "When upgrading to v5.0 of the AzureRM Provider, we recommend upgrading to the latest version of Terraform Core (which can be found here)."
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.15.8",
+   "d": "2026-07-08",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.15.8",
+   "k": "Note de migration",
+   "notes": [
+    "command/init: Provider installation was changed to enable future enhancements in the area. This effectively reverses the log message changes from v1.15. `initializing_provider_plugin_message` is being re-introduced to replace the short-lived two message types `initializing_provider_plugin_from_config_message` & `initializing_provider_plugin_from_state_message`. The change should not have any significant end-user impact aside from the command output.",
+    "command/init: Provider installation was changed to enable future enhancements in the area. This partially reverses the init event order changes from v1.15; module installation will now occur after the backend is initialized. The change should not have any significant end-user impact aside from the command output."
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "4.79.0",
+   "d": "2026-06-25",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v4.79.0",
+   "k": "Version d'API",
+   "notes": [
+    "`desktopvirtualization` - upgrade API version to `2025-10-10`"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "azurerm",
+   "label": "azurerm",
+   "v": "4.77.0",
+   "d": "2026-06-11",
+   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v4.77.0",
+   "k": "Dépréciation",
+   "notes": [
+    "Data Source: `azurerm_storage_blob` - the `storage_account_name` and `storage_container_name` properties have been deprecated in favour of the `storage_container_id` property",
+    "Data Source: `azurerm_storage_table` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
+    "`azurerm_storage_blob` - the `storage_account_name` and `storage_container_name` properties have been deprecated in favour of the `storage_container_id` property",
+    "`azurerm_storage_container` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
+    "`azurerm_storage_queue` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
+    "`azurerm_storage_table` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  },
+  {
+   "tool": "terraform",
+   "label": "Terraform",
+   "v": "1.15.6",
+   "d": "2026-06-10",
+   "u": "https://github.com/hashicorp/terraform/releases/tag/v1.15.6",
+   "k": "Dépréciation",
+   "notes": [
+    "console: Fixed a panic caused by evaluating an expression involving deprecated values"
+   ],
+   "more": 0,
+   "seen": "2026-12-07"
+  }
+ ],
+ "retirements": [
+  {
+   "id": "579952",
+   "t": "Support for Azure Functions OpenAI Extension ends on April 20, 2027",
+   "u": "https://azure.microsoft.com/updates?id=579952",
+   "d": "2026-11-20",
+   "due": "2027-04-20",
+   "k": "Retrait",
+   "api": false,
+   "x": "Support for Azure Functions OpenAI extension will end on April 20, 2027. Please migrate to OpenAI, Microsoft Foundry, or Azure AI Search SDKs directly, depending on your scenario, by that date. Until you migrate to the appropriate scenario SDK, .NET app",
+   "cats": [
+    "Compute",
+    "Containers",
+    "Internet of Things",
+    "Azure Functions"
+   ],
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "577474",
+   "t": "Azure AI Content Safety selected features will be retired on April 30, 2027",
+   "u": "https://azure.microsoft.com/updates?id=577474",
+   "d": "2026-11-23",
+   "due": "2027-04-30",
+   "k": "Retrait",
+   "api": false,
+   "x": "The following Azure AI Content Safety preview capabilities will retire on April 30, 2027:Analyze MultimodalCustom categories (rapid), including text and imageConnected containers for Text, Image, and Prompt ShieldsDisconnected containers for Text, ImageEm",
+   "cats": [
+    "AI + machine learning",
+    "Azure AI Content Safety"
+   ],
+   "seen": "2026-12-07"
+  },
+  {
+   "id": "568586",
+   "t": "Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027",
+   "u": "https://azure.microsoft.com/updates?id=568586",
+   "d": "2026-11-25",
+   "due": "2027-09-01",
+   "k": "Retrait",
+   "api": false,
+   "x": "Support for Java 8, 11 and 17 on Azure Functions is ending on September 1, 2027. Your apps that are hosted on Azure Functions will continue to run, but security updates will no longer be available, and we’ll no longer provide customer service for Java 8,",
+   "cats": [
+    "Compute",
+    "Containers",
+    "Internet of Things",
+    "Azure Functions"
+   ],
+   "seen": "2026-12-07"
+  }
+ ]
+}
