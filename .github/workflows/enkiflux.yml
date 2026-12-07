@@ -2,17 +2,17 @@ name: EnkiFlux mise à jour
 
 on:
   schedule:
-    # GitHub retarde souvent les tâches planifiées (parfois de plusieurs heures),
-    # surtout pile à l'heure : on vise des minutes peu chargées et on prévoit des
-    # rattrapages. Le garde-fou ci-dessous garantit une seule collecte par jour.
-    - cron: "7 11 * * 1-5"   # 7 h 07 (été) / 6 h 07 (hiver)
-    - cron: "7 12 * * 1-5"   # 8 h 07 (été) / 7 h 07 (hiver)
-    - cron: "37 14 * * 1-5"  # rattrapage
-    - cron: "37 18 * * 1-5"  # rattrapage
+    # GitHub retarde les tâches planifiées (souvent de 2 à 9 h sur ce dépôt) et en saute
+    # beaucoup. On multiplie donc les déclenchements : la première exécution qui passe
+    # fait la collecte, les suivantes s'arrêtent en quelques secondes au garde-fou
+    # (aucun appel d'API, aucun coût). Minutes peu chargées, jamais pile à l'heure.
+    - cron: "7,37 11-23 * * 1-5"  # de 6 h 07 à 18 h 37 (hiver) à Montréal, toutes les 30 min
+    - cron: "7 0-3 * * 2-6"       # rattrapage en soirée (19 h à 22 h, hiver)
   workflow_dispatch:
 
 permissions:
   contents: write
+  actions: read  # compter les échecs du jour dans le garde-fou
 
 concurrency:
   group: enkiflux
@@ -35,9 +35,15 @@ jobs:
           JOUR=$(TZ=America/Toronto date +%u)
           DERNIER=$(gh api "repos/${{ github.repository }}/commits?path=data.json&per_page=1" --jq '.[0].commit.committer.date' || echo "")
           DERNIER_JOUR=$( [ -n "$DERNIER" ] && TZ=America/Toronto date -d "$DERNIER" +%F || echo "aucun")
-          echo "Montréal : $AUJ ${H} h (jour $JOUR) · dernière collecte : $DERNIER_JOUR"
+          # Garde-fou de coût : avec des déclenchements toutes les 30 min, une collecte qui échoue
+          # serait relancée (et payée) tout l'après-midi. Au-delà de 2 échecs dans la journée, on arrête.
+          ECHECS=$(gh api "repos/${{ github.repository }}/actions/workflows/enkiflux.yml/runs?status=failure&created=%3E%3D${AUJ}&per_page=1" --jq '.total_count' || echo 0)
+          echo "Montréal : $AUJ ${H} h (jour $JOUR) · dernière collecte : $DERNIER_JOUR · échecs aujourd'hui : $ECHECS"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "go=true" >> "$GITHUB_OUTPUT"
+          elif [ "${ECHECS:-0}" -ge 2 ]; then
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "Déjà $ECHECS échecs aujourd'hui : on attend demain (ou un lancement manuel)."
           elif [ "$JOUR" -le 5 ] && [ "$H" -ge 7 ] && [ "$DERNIER_JOUR" != "$AUJ" ]; then
             echo "go=true" >> "$GITHUB_OUTPUT"
           else
@@ -70,6 +76,12 @@ jobs:
             echo "Aucun changement."
           else
             git commit -m "Mise à jour quotidienne EnkiFlux $(TZ=America/Toronto date +%F)"
-            git pull --rebase
-            git push
+            # GitHub refuse parfois un push par erreur passagère (« fatal error in
+            # commit_refs_rules », 2 déc.) : sans nouvel essai, la collecte payée est perdue.
+            for essai in 1 2 3 4 5; do
+              if git pull --rebase && git push; then exit 0; fi
+              echo "Push refusé (essai $essai), nouvel essai dans $((essai * 30)) s"
+              sleep $((essai * 30))
+            done
+            exit 1
           fi
