@@ -57,7 +57,6 @@ SECTION_KIND = {
     "DEPRECATIONS": "Dépréciation",
     "DEPRECATION": "Dépréciation",
     "DEPRECATED": "Dépréciation",
-    "NOTES": "Note de migration",
 }
 KIND_RANK = {"Version majeure": 0, "Changement cassant": 1, "Dépréciation": 2, "Note de migration": 3,
              "Nouvelle version": 4, "Version d'API": 5}
@@ -105,17 +104,18 @@ def parse_notes(body):
     found, api, section = {}, [], None
     for raw in (body or "").splitlines():
         line = raw.strip()
-        head = re.fullmatch(r"#*\s*([A-Z][A-Z \-]+?)\s*:?", line)
-        if head and line.upper() == line and len(line) < 40:
-            section = head.group(1).strip()
+        # titre de section : « BREAKING CHANGES: », « ## Previous Releases »… (un titre inconnu ferme la section)
+        head = re.fullmatch(r"#*\s*([A-Za-z][A-Za-z \-]+?)\s*:?", line)
+        if head and len(line) < 40 and (line.startswith("#") or line.endswith(":")):
+            section = head.group(1).strip().upper()
             continue
-        if not line.startswith(("*", "-")):
+        if not re.match(r"[*-]\s", line):
             continue
-        text = strip_md(line.lstrip("*- ").strip())
-        if not text:
+        text = strip_md(re.sub(r"^[*-]\s+", "", line))
+        if not text or re.fullmatch(r"v?\d+\.\d+(\.\d+)?\S*", text):  # liste de versions précédentes
             continue
         kind = SECTION_KIND.get(section or "")
-        if not kind and re.search(r"\bdeprecat", text, re.I):
+        if not kind and re.search(r"\b(is|are|has been|have been|now|been) deprecated\b|\bdeprecated in favou?r\b", text, re.I):
             kind = "Dépréciation"
         if kind:
             found.setdefault(kind, []).append(text)
