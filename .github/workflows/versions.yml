@@ -44,6 +44,9 @@ jobs:
             echo "Aucun changement."
           else
             git commit -m "Versions IaC et Azure $(TZ=America/Toronto date '+%F %H h')"
-            git pull --rebase
-            git push
+            for essai in 1 2 3 4 5; do  # GitHub refuse parfois un push par erreur passagère
+              if git pull --rebase && git push; then exit 0; fi
+              sleep $((essai * 30))
+            done
+            exit 1
           fi

@@ -120,6 +120,7 @@ footer p{margin:0;max-width:68ch}
 
 /* IaC et Azure : versions, changements cassants, retraits d'API */
 .iacalert{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin-top:22px;padding:10px 14px;border:1px solid var(--urgent);background:var(--urgent-bg);border-radius:3px;font-size:14px}
+.iacalert[hidden]{display:none}  /* sinon display:flex l'emporte sur l'attribut hidden : bandeau vide affiché */
 .iacalert b{font:600 11px var(--f-body);text-transform:uppercase;letter-spacing:.12em;color:var(--urgent)}
 .iacalert a{color:var(--ink);border-bottom:1px solid var(--rule-strong)}
 .iacalert a:hover{border-color:var(--brass)}
