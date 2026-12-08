@@ -10,14 +10,37 @@ L'outil parfait pour rester à jour.
 | `index.html` | La page (site statique publié par GitHub Pages). |
 | `data.json` | Les articles du jour, par rubrique (15 au plus par rubrique, de 10 jours au plus). |
 | `archive.json` | Les articles sortis de la sélection (plus de 10 jours, ou remplacés). Rien n'en est retiré. Affichés en bas de page dans « Archives ». |
-| `scripts/update.py` | La collecte : une requête à l'API Anthropic (recherche web) par rubrique. |
-| `.github/workflows/enkiflux.yml` | La tâche quotidienne. |
+| `iac.html`, `iac.js` | La page IaC et Azure et la logique du radar de l'accueil. |
+| `versions.json` | Versions de Terraform et des providers Azure, changements cassants, retraits Azure. |
+| `scripts/update.py` | La collecte des articles : une requête à l'API Anthropic (recherche web) par rubrique. |
+| `scripts/versions.py` | La collecte IaC et Azure, sans IA : API GitHub Releases et flux Azure Updates. |
+| `scripts/verify.py` | Les contrôles avant publication. |
+| `.github/workflows/enkiflux.yml` | Le pipeline quotidien unique (collecte, vérification, publication). |
 
 ## Mise à jour quotidienne
 
-Du lundi au vendredi, dès 7 h (heure de Montréal), le workflow GitHub Actions `EnkiFlux mise à jour` lance `scripts/update.py`, puis commite `data.json` et `archive.json`. Le push republie automatiquement le site sur GitHub Pages.
+Un seul pipeline GitHub Actions, `EnkiFlux mise à jour du site`, met à jour tout le site chaque matin :
 
-GitHub retarde souvent les tâches planifiées, parfois de plusieurs heures. Le workflow est donc planifié quatre fois par jour ouvrable (11 h 07, 12 h 07, 14 h 37 et 18 h 37 UTC). Une vérification légère, sans checkout ni Python, ne lance la collecte que s'il est 7 h passées à Montréal et qu'aucune collecte n'a encore été faite ce jour-là. On a donc une seule collecte par jour, même quand GitHub est en retard. Il peut aussi être lancé à la main (onglet Actions, « Run workflow »).
+1. **Planifier** : regarde ce qui est déjà publié aujourd'hui (quelques secondes, sans checkout).
+2. **Collecter**, en parallèle : les versions IaC et Azure (`scripts/versions.py`, gratuit, tous les jours) et les articles (`scripts/update.py`, API Claude, du lundi au vendredi).
+3. **Vérifier et publier** : `scripts/verify.py` contrôle chaque fichier (format, dates, nombre d'articles, aucune perte dans les archives). Les fichiers valides partent en un seul commit, avec un push réessayé en cas d'erreur passagère. Un fichier refusé n'est pas publié, les autres le sont quand même, et le run passe en rouge (GitHub envoie un courriel).
+
+Le pipeline est idempotent : le relancer dans la journée ne refait et ne paie rien de ce qui est déjà publié. Après 2 échecs dans la journée, il ne relance plus la collecte d'articles avant le lendemain. Une case « force » permet de tout refaire depuis l'onglet Actions (« Run workflow »).
+
+### Déclenchement fiable le matin
+
+GitHub retarde souvent ses tâches planifiées de plusieurs heures, et en saute. Le déclencheur principal est donc un cron externe (par exemple cron-job.org) qui appelle chaque matin l'API GitHub :
+
+```
+POST https://api.github.com/repos/Soaul/soaul.github.io/actions/workflows/enkiflux.yml/dispatches
+Authorization: Bearer <jeton>
+Accept: application/vnd.github+json
+Content-Type: application/json
+
+{"ref":"main"}
+```
+
+Le jeton est un *fine-grained personal access token* limité à ce dépôt, avec la seule permission « Actions : lecture et écriture ». Le cron GitHub du workflow (chaque heure de 5 h 17 à 10 h 17, heure de Montréal en hiver) reste en filet de sécurité.
 
 Configuration du dépôt :
 - secret `ANTHROPIC_API_KEY` (obligatoire) ;

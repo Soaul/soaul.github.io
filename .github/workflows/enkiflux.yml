@@ -1,87 +1,196 @@
-name: EnkiFlux mise à jour
+name: EnkiFlux mise à jour du site
 
+# Pipeline unique qui met à jour toutes les informations du site, une fois par jour, le matin.
+#
+#   1. Planifier   décide ce qu'il reste à faire aujourd'hui (quelques secondes, sans checkout)
+#   2. Collecter   en parallèle :
+#                    - versions IaC et Azure (scripts/versions.py, sans IA, gratuit) — tous les jours
+#                    - articles (scripts/update.py, API Claude, payant) — jours ouvrables
+#   3. Vérifier et publier
+#                  contrôle chaque fichier (scripts/verify.py), puis un seul commit et un seul push
+#                  (réessayé). Un fichier refusé n'est pas publié ; les autres le sont quand même.
+#
+# Déclenchement : il est idempotent. Le lancer plusieurs fois dans la journée ne refait (et ne paie)
+# rien de ce qui est déjà publié aujourd'hui. On peut donc le déclencher depuis plusieurs sources :
+#   - un cron externe fiable (cron-job.org, Azure Logic App…) qui appelle l'API workflow_dispatch
+#     chaque matin : c'est le déclencheur principal, à l'heure près ;
+#   - le cron GitHub ci-dessous, en filet de sécurité : GitHub retarde ou saute souvent les tâches
+#     planifiées, d'où plusieurs créneaux dans la matinée.
 on:
   schedule:
-    # GitHub retarde les tâches planifiées (souvent de 2 à 9 h sur ce dépôt) et en saute
-    # beaucoup. On multiplie donc les déclenchements : la première exécution qui passe
-    # fait la collecte, les suivantes s'arrêtent en quelques secondes au garde-fou
-    # (aucun appel d'API, aucun coût). Minutes peu chargées, jamais pile à l'heure.
-    - cron: "7,37 11-23 * * 1-5"  # de 6 h 07 à 18 h 37 (hiver) à Montréal, toutes les 30 min
-    - cron: "7 0-3 * * 2-6"       # rattrapage en soirée (19 h à 22 h, hiver)
+    - cron: "17 10-15 * * *"  # chaque heure de 5 h 17 à 10 h 17 (hiver) / 6 h 17 à 11 h 17 (été), Montréal
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Tout refaire même si c'est déjà publié aujourd'hui (la collecte d'articles est payante)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
-  actions: read  # compter les échecs du jour dans le garde-fou
+  actions: read  # compter les échecs du jour
 
 concurrency:
   group: enkiflux
   cancel-in-progress: false
 
 jobs:
-  update:
+  plan:
+    name: 1. Planifier
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      articles: ${{ steps.plan.outputs.articles }}
+      versions: ${{ steps.plan.outputs.versions }}
+    steps:
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          FORCE: ${{ inputs.force || false }}
+        run: |
+          AUJ=$(TZ=America/Toronto date +%F)
+          JOUR=$(TZ=America/Toronto date +%u)   # 1 = lundi … 7 = dimanche
+          dernier() {  # jour (heure de Montréal) du dernier commit qui a modifié ce fichier
+            local d; d=$(gh api "repos/$REPO/commits?path=$1&per_page=1" --jq '.[0].commit.committer.date' 2>/dev/null || true)
+            [ -n "$d" ] && TZ=America/Toronto date -d "$d" +%F || echo "jamais"
+          }
+          ART=$(dernier data.json); VER=$(dernier versions.json)
+          # Garde-fou de coût : après 2 échecs aujourd'hui, plus de collecte d'articles automatique.
+          ECHECS=$(gh api "repos/$REPO/actions/workflows/enkiflux.yml/runs?status=failure&created=%3E%3D${AUJ}&per_page=1" --jq '.total_count' 2>/dev/null || echo 0)
+
+          articles=false; versions=false
+          if [ "$FORCE" = "true" ]; then articles=true; versions=true
+          else
+            [ "$VER" != "$AUJ" ] && versions=true
+            if [ "$JOUR" -le 5 ] && [ "$ART" != "$AUJ" ] && [ "${ECHECS:-0}" -lt 2 ]; then articles=true; fi
+          fi
+          echo "articles=$articles" >> "$GITHUB_OUTPUT"
+          echo "versions=$versions" >> "$GITHUB_OUTPUT"
+          {
+            echo "### Plan du $AUJ"
+            echo "| | Dernière publication | Aujourd'hui |"
+            echo "|---|---|---|"
+            echo "| Articles | $ART | $( $articles && echo 'à collecter' || echo 'rien à faire' ) |"
+            echo "| Versions IaC et Azure | $VER | $( $versions && echo 'à collecter' || echo 'rien à faire' ) |"
+            echo ""
+            echo "Échecs aujourd'hui : $ECHECS · déclencheur : ${{ github.event_name }}$( [ "$FORCE" = "true" ] && echo ' (forcé)' )"
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "Articles : $articles (dernier $ART) · versions : $versions (dernier $VER) · échecs : $ECHECS"
+
+  versions:
+    name: 2a. Collecter les versions IaC et Azure
+    needs: plan
+    if: needs.plan.outputs.versions == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collecter
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python scripts/versions.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: versions
+          path: versions.json
+          retention-days: 3
+
+  articles:
+    name: 2b. Collecter les articles
+    needs: plan
+    if: needs.plan.outputs.articles == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Faut-il collecter maintenant ?
-        id: gate
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          # Une collecte par jour ouvrable, dès 7 h à Montréal, même si GitHub a lancé la tâche en retard.
-          # Vérification sans checkout ni Python : quelques secondes quand il n'y a rien à faire.
-          AUJ=$(TZ=America/Toronto date +%F)
-          H=$(TZ=America/Toronto date +%-H)
-          JOUR=$(TZ=America/Toronto date +%u)
-          DERNIER=$(gh api "repos/${{ github.repository }}/commits?path=data.json&per_page=1" --jq '.[0].commit.committer.date' || echo "")
-          DERNIER_JOUR=$( [ -n "$DERNIER" ] && TZ=America/Toronto date -d "$DERNIER" +%F || echo "aucun")
-          # Garde-fou de coût : avec des déclenchements toutes les 30 min, une collecte qui échoue
-          # serait relancée (et payée) tout l'après-midi. Au-delà de 2 échecs dans la journée, on arrête.
-          ECHECS=$(gh api "repos/${{ github.repository }}/actions/workflows/enkiflux.yml/runs?status=failure&created=%3E%3D${AUJ}&per_page=1" --jq '.total_count' || echo 0)
-          echo "Montréal : $AUJ ${H} h (jour $JOUR) · dernière collecte : $DERNIER_JOUR · échecs aujourd'hui : $ECHECS"
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          elif [ "${ECHECS:-0}" -ge 2 ]; then
-            echo "go=false" >> "$GITHUB_OUTPUT"
-            echo "Déjà $ECHECS échecs aujourd'hui : on attend demain (ou un lancement manuel)."
-          elif [ "$JOUR" -le 5 ] && [ "$H" -ge 7 ] && [ "$DERNIER_JOUR" != "$AUJ" ]; then
-            echo "go=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "go=false" >> "$GITHUB_OUTPUT"
-            echo "Rien à faire (déjà collecté aujourd'hui, avant 7 h ou fin de semaine)."
-          fi
-
       - uses: actions/checkout@v4
-        if: steps.gate.outputs.go == 'true'
-
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.go == 'true'
         with:
           python-version: "3.12"
-
-      - name: Collecter les articles
-        if: steps.gate.outputs.go == 'true'
+      - name: Collecter
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
         run: python scripts/update.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: articles
+          path: |
+            data.json
+            archive.json
+          retention-days: 3
 
-      - name: Publier data.json et archive.json
-        if: steps.gate.outputs.go == 'true'
+  publish:
+    name: 3. Vérifier et publier
+    needs: [plan, versions, articles]
+    # publie dès qu'au moins une collecte a réussi, même si l'autre a échoué
+    if: ${{ !cancelled() && (needs.versions.result == 'success' || needs.articles.result == 'success') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        if: needs.versions.result == 'success'
+        with:
+          name: versions
+      - uses: actions/download-artifact@v4
+        if: needs.articles.result == 'success'
+        with:
+          name: articles
+
+      - name: Vérifier
+        id: verify
+        run: |
+          FILES=""
+          [ "${{ needs.versions.result }}" = "success" ] && FILES="$FILES versions.json"
+          [ "${{ needs.articles.result }}" = "success" ] && FILES="$FILES data.json archive.json"
+          set +e
+          python scripts/verify.py $FILES | tee verify.log
+          echo "ok=$([ ${PIPESTATUS[0]} -eq 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          { echo "### Vérification"; sed 's/^/- /' verify.log; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publier
         run: |
           git config user.name "enkiflux-bot"
           git config user.email "enkiflux-bot@users.noreply.github.com"
-          git add data.json archive.json
+          git add data.json archive.json versions.json
           if git diff --cached --quiet; then
-            echo "Aucun changement."
+            echo "Rien de nouveau à publier."
           else
-            git commit -m "Mise à jour quotidienne EnkiFlux $(TZ=America/Toronto date +%F)"
-            # GitHub refuse parfois un push par erreur passagère (« fatal error in
-            # commit_refs_rules », 2 déc.) : sans nouvel essai, la collecte payée est perdue.
+            PARTS=$(git diff --cached --name-only | sed -e 's/^data.json$/articles/' -e '/^archive.json$/d' -e 's/^versions.json$/versions IaC et Azure/' | paste -sd '+' | sed 's/+/ + /g')
+            git commit -m "Mise à jour EnkiFlux $(TZ=America/Toronto date +%F) : $PARTS"
+            # GitHub refuse parfois un push par erreur passagère : sans nouvel essai, la collecte payée est perdue.
+            ok=false
             for essai in 1 2 3 4 5; do
-              if git pull --rebase && git push; then exit 0; fi
+              if git pull --rebase && git push; then ok=true; break; fi
               echo "Push refusé (essai $essai), nouvel essai dans $((essai * 30)) s"
               sleep $((essai * 30))
             done
-            exit 1
+            $ok || exit 1
+            echo "Publié : $PARTS" >> "$GITHUB_STEP_SUMMARY"
           fi
+
+      - name: Signaler un fichier refusé
+        if: steps.verify.outputs.ok != 'true'
+        run: |
+          echo "::error::Au moins un fichier a été refusé à la vérification (voir le résumé) ; les autres ont été publiés."
+          exit 1
+
+  # Le run est rouge si une collecte a échoué, même quand l'autre a été publiée : GitHub envoie alors un courriel.
+  status:
+    name: Bilan
+    needs: [plan, versions, articles, publish]
+    if: ${{ always() }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "versions : ${{ needs.versions.result }} · articles : ${{ needs.articles.result }} · publication : ${{ needs.publish.result }}"
+          for r in "${{ needs.plan.result }}" "${{ needs.versions.result }}" "${{ needs.articles.result }}" "${{ needs.publish.result }}"; do
+            case "$r" in failure|cancelled) exit 1 ;; esac
+          done
