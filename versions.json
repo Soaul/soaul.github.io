@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "tools": [
   {
    "id": "terraform",
@@ -290,24 +290,6 @@
    "k": "Version d'API",
    "notes": [
     "`desktopvirtualization` - upgrade API version to `2025-10-10`"
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "azurerm",
-   "label": "azurerm",
-   "v": "4.77.0",
-   "d": "2026-06-11",
-   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v4.77.0",
-   "k": "Dépréciation",
-   "notes": [
-    "Data Source: `azurerm_storage_blob` - the `storage_account_name` and `storage_container_name` properties have been deprecated in favour of the `storage_container_id` property",
-    "Data Source: `azurerm_storage_table` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
-    "`azurerm_storage_blob` - the `storage_account_name` and `storage_container_name` properties have been deprecated in favour of the `storage_container_id` property",
-    "`azurerm_storage_container` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
-    "`azurerm_storage_queue` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property",
-    "`azurerm_storage_table` - the `storage_account_name` property has been deprecated in favour of the `storage_account_id` property"
    ],
    "more": 0,
    "seen": "2026-12-07"
