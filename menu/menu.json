@@ -1,157 +1,163 @@
 {
- "semaine": "2026-12-03",
+ "semaine": "2026-12-10",
  "recettes": [
   {
-   "id": "saute-poulet-legumes",
-   "nom": "Sauté de poulet aux légumes",
-   "score": 25.6,
+   "id": "pad-thai",
+   "nom": "Pad thaï au poulet",
+   "score": 26.3,
    "specials": [
     {
-     "ingredient": "500 g de poitrine ou hauts de cuisse de poulet",
-     "produit": "Poitrines de poulet frais désossées",
-     "prix": 8.99,
+     "ingredient": "400 g de poulet en lanières",
+     "produit": "Poitrines de poulet de grain mieux‑être naturalia",
+     "prix": 10.99,
      "principal": true
     },
     {
-     "ingredient": "1 brocoli",
-     "produit": "Brocoli",
-     "prix": 2.44,
+     "ingredient": "250 g de nouilles de riz",
+     "produit": "Nouilles au riz haiku",
+     "prix": 4.69,
      "principal": false
     },
     {
-     "ingredient": "1 poivron, 1 carotte",
-     "produit": "Carottes nantaises douces ou multicouleurs",
-     "prix": 3.77,
+     "ingredient": "2 œufs, 2 tasses de fèves germées, 3 oignons verts",
+     "produit": "Œufs blancs selection",
+     "prix": 4.79,
      "principal": false
     },
     {
-     "ingredient": "3 c. à soupe de sauce soya, 1 c. à soupe de miel, 1 c. à thé de fécule",
-     "produit": "Miel le miel d'émilie",
-     "prix": 6.49,
+     "ingredient": "3 c. à soupe de sauce de poisson, 3 de cassonade, 2 de jus de lime, 1 de sriracha",
+     "produit": "Limes biologiques",
+     "prix": 4.99,
      "principal": false
     },
     {
-     "ingredient": "Ail, gingembre, riz",
-     "produit": "Vermicelle de riz lucky koi",
+     "ingredient": "1/3 tasse d'arachides hachées",
+     "produit": "Plateau d'arachides ou de noix irresistible",
+     "prix": 8.99,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "frittata-patates",
+   "nom": "Frittata patates, épinards et cheddar",
+   "score": 23.8,
+   "specials": [
+    {
+     "ingredient": "8 œufs",
+     "produit": "Œufs blancs selection",
+     "prix": 4.79,
+     "principal": true
+    },
+    {
+     "ingredient": "3 pommes de terre cuites",
+     "produit": "Pommes de terre",
      "prix": 1.99,
      "principal": false
-    }
-   ]
-  },
-  {
-   "id": "poulet-entier-roti",
-   "nom": "Poulet entier rôti et légumes racines",
-   "score": 23.2,
-   "specials": [
-    {
-     "ingredient": "1 poulet entier (1,8 kg)",
-     "produit": "Poulet entier frais",
-     "prix": 4.49,
-     "principal": true
     },
     {
-     "ingredient": "4 carottes, 4 panais ou 1 navet, 1 oignon",
-     "produit": "Carottes nantaises douces ou multicouleurs",
-     "prix": 3.77,
-     "principal": false
-    },
-    {
-     "ingredient": "Pommes de terre",
-     "produit": "Radis en feuilles ou petites pommes de terre",
-     "prix": 0.99,
-     "principal": false
-    },
-    {
-     "ingredient": "1 citron, ail, thym, beurre",
-     "produit": "Beurre selection",
-     "prix": 4.44,
-     "principal": false
-    }
-   ]
-  },
-  {
-   "id": "pate-chinois",
-   "nom": "Pâté chinois",
-   "score": 22.4,
-   "specials": [
-    {
-     "ingredient": "500 g de bœuf haché",
-     "produit": "Boeuf haché extra-maigre",
-     "prix": 9.99,
-     "principal": true
-    },
-    {
-     "ingredient": "1,2 kg de pommes de terre",
-     "produit": "Radis en feuilles ou petites pommes de terre",
-     "prix": 0.99,
+     "ingredient": "1 tasse de cheddar râpé",
+     "produit": "Macaroni au fromage riche en protéines kraft dinner protein macaroni & cheese",
+     "prix": 3.49,
      "principal": false
     },
     {
      "ingredient": "1 oignon",
-     "produit": "Oignons espagnols",
-     "prix": 1.49,
-     "principal": false
-    },
-    {
-     "ingredient": "1/2 tasse de lait, 2 c. à soupe de beurre",
-     "produit": "Beurre selection",
-     "prix": 4.44,
+     "produit": "Oignons selection",
+     "prix": 2.99,
      "principal": false
     }
    ]
   },
   {
-   "id": "boulettes-sauce-tomate",
-   "nom": "Boulettes de viande sauce tomate",
-   "score": 21.8,
+   "id": "ragout-boeuf",
+   "nom": "Ragoût de bœuf aux légumes racines",
+   "score": 23.8,
    "specials": [
     {
-     "ingredient": "700 g de bœuf haché (ou mélange bœuf-porc)",
-     "produit": "Boeuf haché extra-maigre",
+     "ingredient": "900 g de cubes de bœuf à ragoût",
+     "produit": "Cubes de bœuf à ragoût désossé",
      "prix": 9.99,
      "principal": true
     },
     {
-     "ingredient": "1 œuf, 1/2 tasse de chapelure, 1/4 tasse de parmesan",
-     "produit": "Chapelure pastene",
-     "prix": 4.49,
+     "ingredient": "4 carottes, 1 navet (rutabaga), 4 pommes de terre",
+     "produit": "Carottes",
+     "prix": 3.68,
      "principal": false
     },
     {
-     "ingredient": "1 pot de sauce tomate (650 ml) ou tomates broyées",
-     "produit": "Sauce pour pâtes classico",
-     "prix": 2.97,
+     "ingredient": "2 oignons, 2 c. à soupe de pâte de tomates",
+     "produit": "Oignons selection",
+     "prix": 2.99,
      "principal": false
     },
     {
-     "ingredient": "Pâtes, riz ou sous-marins",
-     "produit": "Pâtes alimentaires catelli",
-     "prix": 1.67,
+     "ingredient": "1 L de bouillon de bœuf, 3 c. à soupe de farine, thym, laurier",
+     "produit": "Bouillon canton",
+     "prix": 4.99,
      "principal": false
     }
    ]
   },
   {
-   "id": "chou-fleur-cari",
-   "nom": "Chou-fleur rôti au cari et pois chiches",
-   "score": 20.6,
+   "id": "pates-champignons",
+   "nom": "Pâtes crémeuses aux champignons",
+   "score": 23.4,
    "specials": [
     {
-     "ingredient": "1 chou-fleur",
-     "produit": "Chou-fleur biologique",
-     "prix": 5.99,
+     "ingredient": "450 g de champignons",
+     "produit": "Champignons blancs biologiques mieux-être",
+     "prix": 5.0,
      "principal": true
     },
     {
-     "ingredient": "Yogourt nature (ou sauce tahini), coriandre",
-     "produit": "Yogourt méditerranée liberté",
-     "prix": 2.99,
+     "ingredient": "450 g de fettuccine ou pennes",
+     "produit": "Pâtes alimentaires",
+     "prix": 5.49,
      "principal": false
     },
     {
-     "ingredient": "Naans ou riz",
-     "produit": "Mini naan irrésistible",
-     "prix": 6.99,
+     "ingredient": "1 tasse de crème 15 %",
+     "produit": "Trio sucre à la crème et fudge",
+     "prix": 11.49,
+     "principal": false
+    },
+    {
+     "ingredient": "1 échalote, ail, thym, parmesan",
+     "produit": "Fondue parmesan la paysanne",
+     "prix": 4.99,
+     "principal": false
+    }
+   ]
+  },
+  {
+   "id": "soupe-poulet-nouilles",
+   "nom": "Soupe-repas poulet et nouilles",
+   "score": 22.1,
+   "specials": [
+    {
+     "ingredient": "500 g de hauts de cuisse de poulet",
+     "produit": "Cuisses de poulet frais avec dos",
+     "prix": 3.99,
+     "principal": true
+    },
+    {
+     "ingredient": "3 carottes, 3 branches de céleri, 1 oignon",
+     "produit": "Carottes",
+     "prix": 3.68,
+     "principal": false
+    },
+    {
+     "ingredient": "2 L de bouillon de poulet",
+     "produit": "Bouillon canton",
+     "prix": 4.99,
+     "principal": false
+    },
+    {
+     "ingredient": "2 tasses de nouilles aux œufs",
+     "produit": "Nouilles au riz haiku",
+     "prix": 4.69,
      "principal": false
     }
    ]
