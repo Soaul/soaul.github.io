@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "tools": [
   {
    "id": "terraform",
@@ -277,19 +277,6 @@
    "notes": [
     "`azurerm_container_registry` - the `trust_policy_enabled` property has been deprecated and removed from the provider",
     "`azurerm_dashboard_grafana` - the `11` value for the `grafana_major_version` property has been deprecated and the property now supports `13`"
-   ],
-   "more": 0,
-   "seen": "2026-12-07"
-  },
-  {
-   "tool": "azurerm",
-   "label": "azurerm",
-   "v": "4.79.0",
-   "d": "2026-06-25",
-   "u": "https://github.com/hashicorp/terraform-provider-azurerm/releases/tag/v4.79.0",
-   "k": "Version d'API",
-   "notes": [
-    "`desktopvirtualization` - upgrade API version to `2025-10-10`"
    ],
    "more": 0,
    "seen": "2026-12-07"
