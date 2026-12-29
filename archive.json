@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "topics": {
   "securite":[
     {"t":"Des pirates exploitent une faille critique de Fortinet FortiWeb pour installer des portes dérobées administrateur qui survivent aux correctifs","u":"https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html","s":"The Hacker News","d":"2026-12-17","k":"Urgent","x":"Une faille FortiWeb corrigée la semaine dernière est exploitée; patcher ne suffit pas, il faut aussi chercher les comptes administrateurs créés par les attaquants."},
@@ -140,6 +140,7 @@
     {"t":"La CISA ajoute à son catalogue KEV la faille Brotli « Node2Shell », alors que des honeypots enregistrent des tentatives d'attaque","u":"https://www.securityweek.com/cisa-warns-of-node2shell-exploitation-as-honeypots-log-attack-attempts/","s":"SecurityWeek","d":"2026-10-28","k":"Urgent","x":"La bibliothèque Brotli est intégrée à Node.js, Envoy, Istio et d'autres composants, donc il faut inventorier les images de conteneurs et les passerelles qui l'embarquent et appliquer les correctifs publiés depuis le 21 octobre."}
   ],
   "cloud":[
+    {"t":"Renforcer la sécurité par la modernisation","u":"https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/","s":"Microsoft Azure Blog","d":"2026-12-18","k":"Annonce","x":"Microsoft lie la modernisation des applications, des bases de données et de l'infrastructure (Azure Catalyst) à la préparation à la cryptographie post-quantique."},
     {"t":"AWS WAF détecte désormais l'infrastructure des cadriciels offensifs agentiques","u":"https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks","s":"AWS What's New","d":"2026-12-17","k":"Annonce","x":"Le groupe de règles gérées de réputation IP d'AWS WAF couvre maintenant des adresses liées à des cadriciels d'attaque agentiques, sans changement de configuration à prévoir."},
     {"t":"Amazon EVS prend en charge les instances i7ie.metal-24xl et lance l'outil de dimensionnement Amazon EVS Sizer","u":"https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer","s":"AWS What's New","d":"2026-12-17","k":"Annonce","x":"Amazon EVS gagne une instance bare metal et un outil de dimensionnement des hôtes et du stockage, utile pour planifier une migration VMware vers AWS."},
     {"t":"AWS Security Hub inclut désormais des fonctionnalités de base sans frais supplémentaires","u":"https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost","s":"AWS What's New","d":"2026-12-16","k":"Économie","x":"Le forfait Essentials n'est plus requis pour utiliser Security Hub, ce qui réduit le coût d'entrée de la centralisation des constats de sécurité AWS."},

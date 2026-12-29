@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "topics": [
   {"id":"securite","label":"Sécurité","color":"--sec","count":"Vulnérabilités, incidents, correctifs",
    "sources":[
@@ -36,8 +36,7 @@
     {"t":"GPT-Ada rejoint GPT-6.3 Astra dans Microsoft Foundry : une intelligence de pointe pour les problèmes les plus difficiles, depuis le cloud de confiance","u":"https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/","s":"Microsoft Azure Blog","d":"2026-12-21","k":"Annonce","x":"GPT-Ada est en préversion privée dans Foundry pour un groupe restreint de clients, et GPT-6.3 Astra y est disponible; l'accès à Azure reste limité pour l'instant.","i":3,"une":true},
     {"t":"Chaque grand nuage a désormais un serveur MCP, et chacun journalise différemment les actions des agents","u":"https://thenewstack.io/mcp-server-security-checks/","s":"The New Stack","d":"2026-12-21","k":"Analyse","x":"Les serveurs MCP de Google, AWS et Microsoft attribuent et journalisent différemment les actions des agents, ce qui complique les revues de sécurité avant de les brancher sur l'infrastructure.","i":3},
     {"t":"Déployer un Kubernetes durable à l'ère de l'IA","u":"https://thenewstack.io/kubernetes-cluster-maintenance-nutanix","s":"The New Stack","d":"2026-12-21","k":"Analyse","x":"Installer Kubernetes est simple, mais les modules complémentaires, les mises à niveau et la cohabitation avec les VM sont le vrai défi; l'article recommande de rester proche de l'amont pour limiter l'enfermement propriétaire.","i":2},
-    {"t":"Vos traces semblent correctes. Votre propagation de contexte est défaillante.","u":"https://thenewstack.io/context-propagation-silent-failures","s":"The New Stack","d":"2026-12-21","k":"Analyse","x":"Des tests de propagation de contexte au niveau du réseau, entre langages et protocoles, révèlent des défaillances silencieuses dans l'observabilité distribuée.","i":2},
-    {"t":"Renforcer la sécurité par la modernisation","u":"https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/","s":"Microsoft Azure Blog","d":"2026-12-18","k":"Annonce","x":"Microsoft lie la modernisation des applications, des bases de données et de l'infrastructure (Azure Catalyst) à la préparation à la cryptographie post-quantique.","i":3}
+    {"t":"Vos traces semblent correctes. Votre propagation de contexte est défaillante.","u":"https://thenewstack.io/context-propagation-silent-failures","s":"The New Stack","d":"2026-12-21","k":"Analyse","x":"Des tests de propagation de contexte au niveau du réseau, entre langages et protocoles, révèlent des défaillances silencieuses dans l'observabilité distribuée.","i":2}
    ]},
   {"id":"ia","label":"IA","color":"--ai","count":"Agents, gouvernance, économie de l’IA",
    "sources":[
