@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "topics": {
   "securite":[
     {"t":"Des pirates exploitent une faille critique de Fortinet FortiWeb pour installer des portes dérobées administrateur qui survivent aux correctifs","u":"https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html","s":"The Hacker News","d":"2026-12-17","k":"Urgent","x":"Une faille FortiWeb corrigée la semaine dernière est exploitée; patcher ne suffit pas, il faut aussi chercher les comptes administrateurs créés par les attaquants."},
