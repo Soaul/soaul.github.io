@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "topics": [
   {"id":"securite","label":"Sécurité","color":"--sec","count":"Vulnérabilités, incidents, correctifs",
    "sources":[
@@ -18,9 +18,7 @@
     {"t":"La CISA réclame un correctif urgent pour une faille ServiceNow exploitée comme zero-day","u":"https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/","s":"SecurityWeek","d":"2026-12-23","k":"Urgent","x":"La faille CVE-2026-138442 est au catalogue KEV avec échéance au 25 décembre : vérifiez les versions ServiceNow déployées et faites un triage forensique.","i":5,"une":true},
     {"t":"Les pirates derrière la brèche d'Ivanti se sont connectés à des locataires Microsoft avec des secrets d'application","u":"https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html","s":"The Hacker News","d":"2026-12-23","k":"Menace","x":"Cet incident touche des locataires Microsoft. Il vaut la peine de vérifier la gestion des secrets d'application et les accès de vos propres locataires.","i":4},
     {"t":"Ivanti met hors ligne son ITSM infonuagique après des attaques utilisant des identifiants volés","u":"https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html","s":"The Hacker News","d":"2026-12-22","k":"Menace","x":"Un service ITSM infonuagique est retiré du service après des attaques par identifiants volés; vérifier la dépendance à ce produit et la rotation des identifiants.","i":4},
-    {"t":"Apple corrige une faille zero-day de MobileBackup exploitée dans des attaques","u":"https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/","s":"BleepingComputer","d":"2026-12-22","k":"Correctif","x":"Une faille zero-day d'iOS et d'iPadOS exploitée dans des attaques ciblées est corrigée par iOS 27.3.1; à déployer sur les appareils mobiles gérés.","i":3},
-    {"t":"CISA signale 21 failles sous attaque active, dont PingAM, Barracuda ESG et Drupal","u":"https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html","s":"The Hacker News","d":"2026-12-20","k":"Urgent","x":"Des failles exploitées touchent PingAM, Barracuda ESG et Drupal Core, déjà ajoutées au catalogue KEV de la CISA. Il faut vérifier si ces produits sont exposés et les corriger rapidement.","i":5},
-    {"t":"Mitel détaille huit failles MiCollab exploitées, la CISA tire la sonnette d'alarme","u":"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/","s":"SecurityWeek","d":"2026-12-20","k":"Urgent","x":"Huit failles MiCollab et MiVB SVI exploitées sont désormais nommées et au catalogue KEV de la CISA : un correctif rapide s'impose si ces produits sont présents.","i":5}
+    {"t":"Apple corrige une faille zero-day de MobileBackup exploitée dans des attaques","u":"https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/","s":"BleepingComputer","d":"2026-12-22","k":"Correctif","x":"Une faille zero-day d'iOS et d'iPadOS exploitée dans des attaques ciblées est corrigée par iOS 27.3.1; à déployer sur les appareils mobiles gérés.","i":3}
    ]},
   {"id":"cloud","label":"Cloud","color":"--cloud","count":"AWS, Azure, Google Cloud, cloud native",
    "sources":[
